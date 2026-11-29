@@ -6,7 +6,7 @@ import { serviceByPath } from '../../seo/services';
 import './ServiceSummary.css';
 
 const QUESTIONS: Record<string, string> = {
-  '/virtual-assistant': 'What are virtual assistant services?',
+  '/virtual-assistant': 'What is a virtual assistant for a small business?',
   '/cold-calling': 'What are B2B cold calling services?',
   '/personal-assistant': 'What does a personal virtual assistant do?',
   '/business-assistant': 'What is an executive virtual assistant?',

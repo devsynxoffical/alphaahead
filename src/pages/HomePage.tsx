@@ -40,7 +40,7 @@ const HomePage: React.FC = () => {
   const work = t('seeOurWork.clients', { returnObjects: true }) as WorkItem[];
   const industries = t('industries.list', { returnObjects: true }) as Industry[];
   const headline = String(t('hero.headline')).replace(/<br\s*\/?>/g, ' ');
-  const latest = [...CASE_STUDIES.slice(0, 1), ...BLOG_POSTS.slice(0, 2)];
+  const latest = [...BLOG_POSTS.slice(0, 5), ...CASE_STUDIES.slice(0, 1)];
 
   return (
     <>
@@ -288,7 +288,7 @@ const HomePage: React.FC = () => {
             </div>
             <div className="aa-grid">
               {latest.map((a, i) => (
-                <Link key={a.slug} to={articlePath(a)} className={`aa-card reveal reveal-d${i}`} style={{ padding: 0, overflow: 'hidden' }}>
+                <Link key={a.slug} to={articlePath(a)} className={`aa-card reveal reveal-d${i % 4}`} style={{ padding: 0, overflow: 'hidden' }}>
                   <div className="aa-zoom" style={{ height: 190 }}>
                     <img src={a.image} alt={a.imageAlt} loading="lazy" width={400} height={190} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                   </div>

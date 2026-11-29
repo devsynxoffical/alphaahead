@@ -37,6 +37,7 @@ export function resolveMeta(rawPath: string): ResolvedMeta {
       description: rich.metaDescription,
       type: 'service',
       breadcrumb: rich.serviceName,
+      dateModified: rich.dateModified || rich.datePublished,
       parent: rich.industry ? { name: 'Industries', path: '/industries' } : undefined,
       serviceName: rich.serviceName,
       serviceType: rich.primaryKeyword,

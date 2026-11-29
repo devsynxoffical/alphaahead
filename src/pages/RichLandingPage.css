@@ -49,3 +49,15 @@
 .rl-related a:hover { border-color: var(--aa-orange); color: var(--aa-orange); background: var(--aa-orange-50); }
 @media (max-width: 900px) { .rl-hero__inner, .rl-split { grid-template-columns: 1fr; } .rl-figure::before { inset: 12px -10px -12px 10px; } }
 @media (max-width: 480px) { .rl-hero__ctas .aa-btn { width: 100%; } }
+
+/* At a glance (AEO) */
+.rl-glance { background: #fff; border-bottom: 1px solid var(--aa-line, #e5e7eb); padding: clamp(1.5rem, 3vw, 2.25rem) 0; }
+.rl-glance__inner { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; }
+.rl-glance__answer { border-left: 4px solid var(--aa-orange, #DC520E); background: #fff7f2; border-radius: 10px; padding: 1rem 1.2rem; }
+.rl-glance__answer p { margin: 0; line-height: 1.7; color: #2a3140; }
+.rl-glance__label { font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--aa-orange, #DC520E) !important; margin: 0 0 .4rem !important; }
+.rl-glance__facts { margin: 0; display: grid; gap: .6rem; }
+.rl-glance__facts > div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: .75rem; font-size: .95rem; line-height: 1.5; }
+.rl-glance__facts dt { font-weight: 800; color: var(--aa-ink, #1f2937); }
+.rl-glance__facts dd { margin: 0; color: #4a5568; }
+@media (max-width: 860px) { .rl-glance__inner { grid-template-columns: 1fr; } .rl-glance__facts > div { grid-template-columns: 1fr; gap: .1rem; } }

@@ -14,6 +14,7 @@ export const RICH_LANDINGS: RichLanding[] = [
     metaDescription:
       "Outsourced appointment setting services: dedicated setters who call, email and follow up with your leads, qualify them and book meetings for you.",
     datePublished: "2026-11-20",
+    dateModified: "2026-11-29",
 
     hero: {
       eyebrow: "Outsourced appointment setting",
@@ -182,10 +183,11 @@ export const RICH_LANDINGS: RichLanding[] = [
     metaDescription:
       "Bookkeeping virtual assistants for small businesses: transactions, reconciliations, invoices and payables in QuickBooks Online or Xero, with secure access.",
     datePublished: "2026-11-20",
+    dateModified: "2026-11-29",
 
     hero: {
       eyebrow: "Remote bookkeeping support",
-      title: "Bookkeeping Virtual Assistant for QuickBooks and Xero",
+      title: "Bookkeeping Virtual Assistants Who Know QuickBooks and Xero",
       subtitle:
         "A bookkeeping virtual assistant keeps your books up to date: transaction entry, bank reconciliations, invoicing, bills and receipts in QuickBooks Online or Xero. Your accountant or CPA stays responsible for tax and sign-off; your VA does the daily work that keeps the books clean.",
       bullets: [
@@ -346,6 +348,7 @@ export const RICH_LANDINGS: RichLanding[] = [
     metaDescription:
       "Hire an offshore virtual assistant from Pakistan through a US-registered agency with its own Islamabad team: vetted, trained, supervised, US and UAE hours.",
     datePublished: "2026-11-19",
+    dateModified: "2026-11-29",
 
     hero: {
       eyebrow: "Managed offshore virtual assistants",
@@ -522,6 +525,7 @@ export const RICH_LANDINGS: RichLanding[] = [
     metaDescription:
       "A dedicated data entry virtual assistant for CRM updates, spreadsheets, order and invoice entry, data cleanup and research, on your US or UAE hours.",
     datePublished: "2026-11-27",
+    dateModified: "2026-11-29",
 
     hero: {
       eyebrow: "Remote data entry support",
@@ -691,6 +695,7 @@ export const RICH_LANDINGS: RichLanding[] = [
     metaDescription:
       "A dedicated executive virtual assistant for founders and executives: inbox, calendar, travel, meeting prep and follow-ups, on US or UAE hours.",
     datePublished: "2026-11-27",
+    dateModified: "2026-11-29",
 
     hero: {
       eyebrow: "Executive and virtual business assistants",

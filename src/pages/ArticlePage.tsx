@@ -123,9 +123,17 @@ const ArticlePage: React.FC = () => {
           )}
 
           <div className="art-body">
-            <div className="art-lede">
-              {article.intro.map((p, i) => <p key={i}><RichText text={p} /></p>)}
-            </div>
+            {article.intro.length > 0 && (
+              <div className="art-answer" id="quick-answer">
+                <p className="art-answer__label">In short</p>
+                <p><RichText text={article.intro[0]} /></p>
+              </div>
+            )}
+            {article.intro.length > 1 && (
+              <div className="art-lede">
+                {article.intro.slice(1).map((p, i) => <p key={i}><RichText text={p} /></p>)}
+              </div>
+            )}
 
             {article.sections.map((s, i) => (
               <React.Fragment key={i}>

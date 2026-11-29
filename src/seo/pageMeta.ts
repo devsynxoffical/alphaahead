@@ -10,6 +10,8 @@ export interface PageMeta {
   serviceType?: string;
   image?: string;
   noindex?: boolean;
+  /** Last substantive update (YYYY-MM-DD), shown in WebPage schema */
+  dateModified?: string;
   /** Breadcrumb parent (defaults to Services for service pages) */
   parent?: { name: string; path: string };
 }
@@ -114,9 +116,9 @@ export const PAGE_META: Record<string, PageMeta> = {
 
   // Service pages
   '/virtual-assistant': {
-    title: 'Dedicated Virtual Assistant Services | US & UAE Hours',
+    title: 'Virtual Assistant Services for Small Business | Alpha Ahead',
     description:
-      'Virtual assistant services from a managed agency: a dedicated assistant for admin, inbox, calendar and CRM management, working your US or UAE hours.',
+      'Virtual assistant services for small businesses: a dedicated, managed assistant for admin, inbox, calendar and CRM management on your US or UAE hours.',
     type: 'service',
     breadcrumb: 'Virtual Assistant Services',
     serviceName: 'Virtual Assistant Services',

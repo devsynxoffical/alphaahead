@@ -132,6 +132,17 @@ function buildGraph(meta: ResolvedMeta): object[] {
       areaServed: ['United States', 'United Arab Emirates'],
       audience: { '@type': 'BusinessAudience', audienceType: 'Founders, executives and small businesses' },
     });
+    graph.push({
+      '@type': 'WebPage',
+      '@id': `${url}#webpage`,
+      url,
+      name: meta.title,
+      description: meta.description,
+      about: { '@id': `${url}#service` },
+      ...(meta.dateModified ? { dateModified: meta.dateModified } : {}),
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '#quick-answer'] },
+      inLanguage: 'en',
+    });
   }
   const a = meta.article;
   if (a && (a.kind === 'blog' || a.kind === 'case-study')) {
@@ -147,6 +158,8 @@ function buildGraph(meta: ResolvedMeta): object[] {
       publisher: { '@type': 'Organization', name: SITE_NAME, logo: { '@type': 'ImageObject', url: LOGO_URL } },
       mainEntityOfPage: url,
       keywords: a.primaryKeyword,
+      abstract: a.intro[0]?.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1'),
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '#quick-answer'] },
       inLanguage: 'en',
       about: a.relatedServices.filter(p => p.startsWith('/')).map(p => ({ '@type': 'Service', url: absUrl(p) })),
     });

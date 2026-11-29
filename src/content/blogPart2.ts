@@ -2,6 +2,111 @@ import { Article } from './types';
 
 export const BLOG_PART_2: Article[] = [
   {
+    slug: "startup-virtual-assistant-tasks",
+    kind: "blog",
+    title: "Startup Virtual Assistant: 25 Tasks to Delegate and How to Keep Costs Low",
+    metaTitle: "Startup Virtual Assistant: 25 Tasks to Delegate",
+    metaDescription: "25 tasks founders can hand to a startup virtual assistant, plus practical ways to keep the cost low: part-time hours, clear SOPs and the right first tasks.",
+    excerpt: "What a startup virtual assistant should do first, 25 tasks grouped by founder support, growth, people and back office, and how to keep the cost low without cutting quality.",
+    primaryKeyword: "startup virtual assistant",
+    datePublished: "2026-11-29",
+    image: "/Services/Software Development.jpg",
+    imageAlt: "Startup founder working with a remote virtual assistant",
+    readMinutes: 6,
+    intro: [
+      "A startup virtual assistant takes recurring admin off the founders: inbox and calendar, investor update prep, CRM upkeep, recruiting logistics and back-office tasks. The cheapest way to use one well is to start part-time with five clearly documented tasks, then add hours only when the first tasks run without your involvement.",
+      "Below are 25 tasks early-stage teams commonly delegate, grouped by area, followed by practical ways to keep the cost down. No prices are quoted here; what you pay depends on hours, role and hiring model, as our cost guide explains.",
+    ],
+    sections: [
+      {
+        heading: "Founder support (tasks 1 to 7)",
+        bullets: [
+          "1. Triage the founder inbox and draft routine replies",
+          "2. Schedule investor, customer and hiring calls across time zones",
+          "3. Prepare meeting agendas and send follow-ups with action items",
+          "4. Collect monthly metrics from the team for investor updates",
+          "5. Draft investor updates from your template for review",
+          "6. Keep the data room organized and named consistently",
+          "7. Book travel and build itineraries for conferences and fundraising trips",
+        ],
+      },
+      {
+        heading: "Growth and sales (tasks 8 to 14)",
+        bullets: [
+          "8. Keep the CRM current: new leads, notes, deal stages",
+          "9. Research target accounts and build prospect lists",
+          "10. Book demos and send reminders",
+          "11. Follow up on trials and inbound sign-ups",
+          "12. Schedule social posts and newsletters you approve",
+          "13. Collect customer testimonials and review requests",
+          "14. Track competitor pricing pages and changelogs in a simple sheet",
+        ],
+      },
+      {
+        heading: "People and recruiting (tasks 15 to 19)",
+        bullets: [
+          "15. Post job ads and screen applications against your must-haves",
+          "16. Schedule interviews and send candidate updates",
+          "17. Run onboarding checklists for new hires",
+          "18. Request accounts and equipment for new starters",
+          "19. Keep the team calendar and holiday tracker up to date",
+        ],
+      },
+      {
+        heading: "Back office (tasks 20 to 25)",
+        bullets: [
+          "20. Collect invoices and receipts for your bookkeeper",
+          "21. Prepare expense reports",
+          "22. Track SaaS subscriptions and renewal dates",
+          "23. Chase overdue customer invoices",
+          "24. File contracts and documents in the shared drive",
+          "25. Maintain SOPs as processes change",
+        ],
+      },
+      {
+        heading: "How to keep the cost of a startup VA low",
+        paragraphs: [
+          "Cheap is not the same as low cost. The total cost includes your time spent training, checking and re-explaining work. These habits keep both low:",
+        ],
+        bullets: [
+          "Start part-time: a few hours a day is often enough for the first five tasks",
+          "Write a one-page SOP or record a short video for every task before handing it over",
+          "Delegate frequent, easy-to-check tasks first (inbox, calendar, CRM updates)",
+          "Use one shared task board so nothing lives in DMs",
+          "Review daily in week one, then weekly; add hours only when tasks run without you",
+          "Choose a provider that handles vetting and cover, so you are not re-hiring when someone leaves",
+        ],
+      },
+      {
+        heading: "What to keep with the founders",
+        paragraphs: [
+          "Keep decisions with the founders: fundraising conversations, hiring decisions, pricing, contracts and anything that commits the company. Your assistant prepares the information; you decide.",
+        ],
+      },
+      {
+        heading: "Next steps",
+        paragraphs: [
+          "See how we set up the role on our [virtual assistant for startups](/virtual-assistant-for-startups) page, compare hiring models in our [virtual assistant cost guide](/blog/virtual-assistant-cost), and use the [7-day onboarding plan](/blog/onboard-virtual-assistant-7-days) for the first week.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What does a startup virtual assistant do?",
+        a: "A startup virtual assistant handles recurring admin for founders: inbox and calendar, investor update prep, CRM upkeep, recruiting logistics, expense reports and other back-office tasks.",
+      },
+      {
+        q: "How can a startup afford a virtual assistant?",
+        a: "Start part-time with a short list of documented tasks, delegate the most frequent work first and add hours only when those tasks run smoothly. The total cost includes your management time, so clear SOPs matter as much as the hourly rate.",
+      },
+      {
+        q: "When should a startup hire its first virtual assistant?",
+        a: "When founders spend several hours a week on recurring admin that someone else could do from a checklist, such as scheduling, inbox triage or CRM updates.",
+      },
+    ],
+    relatedServices: ["/virtual-assistant", "/business-assistant"]
+  },
+  {
     slug: "bookkeeping-virtual-assistant-vs-accountant",
     kind: "blog",
     title: "Bookkeeping Virtual Assistant vs Accountant: Who Does What?",

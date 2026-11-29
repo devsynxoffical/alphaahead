@@ -16,6 +16,8 @@ export interface RichLanding {
   metaTitle: string; // <= 60 chars
   metaDescription: string; // 140-155 chars
   datePublished: string;
+  /** Last substantive update (YYYY-MM-DD) */
+  dateModified?: string;
 
   hero: {
     eyebrow: string;

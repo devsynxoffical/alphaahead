@@ -58,6 +58,23 @@ const RichLandingPage: React.FC = () => {
         </div>
       </section>
 
+      {/* AT A GLANCE (AEO/GEO): short, extractable answer + facts taken from this page's own content */}
+      <section className="rl-glance" aria-label="At a glance">
+        <div className="aa-container rl-glance__inner">
+          <div className="rl-glance__answer" id="quick-answer">
+            <p className="rl-glance__label">In short</p>
+            <p><RichText text={hero.subtitle} /></p>
+          </div>
+          <dl className="rl-glance__facts">
+            <div><dt>Service</dt><dd>{page.serviceName}</dd></div>
+            <div><dt>Best for</dt><dd>{page.audiences.map(a => a.title).join(', ')}</dd></div>
+            <div><dt>Typical tasks</dt><dd>{page.tabs.items.map(t => t.points[0]).join('; ')}</dd></div>
+            <div><dt>Provider</dt><dd>Alpha Ahead LLC, a US-registered company (St. Petersburg, FL) with offices in Dubai and Islamabad</dd></div>
+            <div><dt>Updated</dt><dd><time dateTime={page.dateModified || page.datePublished}>{new Date((page.dateModified || page.datePublished) + 'T00:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}</time></dd></div>
+          </dl>
+        </div>
+      </section>
+
       {/* TRUST STRIP */}
       <section className="rl-trust" aria-label="Brands we have built and supported">
         <div className="aa-container">

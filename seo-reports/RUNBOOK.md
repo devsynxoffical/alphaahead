@@ -23,7 +23,7 @@ and the live site. Never invent metrics, rankings, indexing or AI-citation resul
 
 ## 0b. Plan v2 (DEVSYNX detailed plan, 23 Nov 2026): rules and schedule
 - Style: no em dashes anywhere; American English; titles <= 60 chars, descriptions <= 155; one H1; FAQ schema = visible FAQs.
-- **7-day rule:** a page edited in the last 7 days gets only title/meta/FAQ changes; schedule the rest.
+- ~~7-day rule~~: **dropped by the owner on 29 Nov 2026.** Pages may be improved whenever the data or the plan calls for it.
 - Indexing: IndexNow (deploy step) and Bing only; do **not** use the Google Indexing API.
 - Lanes: Alpha Ahead = general business VAs (US small business + executives), bookkeeping VA, executive/personal VA,
   offshore VA (Pakistan), B2B cold calling, CRM management, Dubai/UAE VAs. Real estate + property management = Zingo Assist;
@@ -84,6 +84,57 @@ Queue (update as items ship):
 
 ## 0e. Owner facts (27 Nov 2026)
 The owner has no access to management facts (pricing, contracts, vetting, backup cover, founding year, team size) and only has website + Search Console access. Skip every item that needs those facts; never ask again unless the owner offers them. Owner actions are limited to Search Console (request indexing, live URL test, manual actions) and Bing Webmaster Tools.
+
+## 0f. Daily content + indexing + AEO/GEO plan (owner, 29 Nov 2026)
+**Daily blog (every day, 19:17 UTC scheduled task):** publish ONE post per day from the queue below (or a real GSC query with
+2+ impressions and no dedicated page). Rules: answer-first first paragraph (it becomes the "In short" box and the speakable
+schema), sourced facts only, no prices/results/tools the owner has not confirmed (section 0e), no real estate/medical topics,
+no em dashes, 3 FAQs, link to 1-2 service or industry pages, add the post to that page's related links, and to llms.txt.
+**Indexing loop for every new page/post:**
+1. Prerender + sitemap.xml (automatic) and IndexNow ping to Bing/Yandex/Seznam (automatic in deploy).
+2. Homepage "Guides" block shows the 5 newest posts (Googlebot recrawls the homepage often), plus /blog and /sitemap.
+3. A contextual link from the most related already-indexed service/industry page (new posts linked from indexed pages were
+   indexed in 4-28 h; posts without such a link sat in "Discovered" for 7 days).
+4. Next 12-hour run: URL Inspection; if still "unknown/Discovered" after 48 h, add one more link from an indexed page and ask the
+   owner to Request indexing.
+5. Owner: Bing Webmaster Tools (import from Search Console, submit sitemap); Bing's index feeds ChatGPT search and Copilot.
+**AEO/GEO checklist (all pages):** answer-first "In short" box (articles: first intro paragraph; landing pages: "At a glance"
+with facts drawn from the page), speakable + dateModified schema, FAQPage schema matching visible FAQs, Organization/Service
+schema, llms.txt entry, sourced facts with links to primary sources, clear entity facts (company, offices, founder) on /about.
+AI citation tracking: OpenSEO AI-visibility checks cost credits (account had 2 credits on 18 Nov), so measure GEO by
+(a) Bing Webmaster Tools AI performance/citations once verified, (b) referrals from chatgpt.com / perplexity.ai / copilot in GA4
+once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Perplexity/Gemini by the owner.
+
+**Daily queue (tick as published):**
+- [x] 29 Nov: /blog/startup-virtual-assistant-tasks (C55)
+- [ ] Virtual assistant cost in Dubai (sourced; supports /virtual-assistant-dubai)
+- [ ] Virtual staff for accounting firms in tax season (supports /virtual-assistant-for-accountants; GSC "virtual staff for accounting firms" 6 impr)
+- [ ] Virtual assistant for entrepreneurs: what to delegate first (GSC 4+2 impr; supports startups page)
+- [ ] Virtual assistant vs freelancer vs employee
+- [ ] How many hours a week does a virtual assistant need?
+- [ ] How to write SOPs for a virtual assistant (with template)
+- [ ] Virtual assistant weekly report template
+- [ ] 20 interview questions for hiring a virtual assistant
+- [ ] Signs your small business needs a virtual assistant
+- [ ] Legal virtual assistant tasks for solo lawyers (GSC "virtual assistant for solo lawyers")
+- [ ] Coaching business admin: what a VA handles
+- [ ] Data entry VA tasks and accuracy checks (supports /data-entry-virtual-assistant)
+- [ ] Appointment setter KPIs to track (supports /appointment-setting)
+- [ ] Cold calling vs cold email for B2B (supports /cold-calling)
+- [ ] CRM hygiene checklist for small teams (supports /virtual-assistant CRM section)
+- [ ] US and Pakistan time zone overlap for remote teams (sourced)
+- [ ] Executive assistant vs personal assistant: differences
+- [ ] Insurance agency renewal checklist (supports insurance page; no licensed tasks)
+- [ ] Inbox zero for founders with an assistant
+- [ ] How to delegate email to a virtual assistant safely
+- [ ] Virtual assistant for UAE SMEs: WhatsApp Business workflows
+- [ ] Month-end close checklist for small businesses (bookkeeping VA)
+- [ ] QuickBooks Online vs Xero: what a bookkeeping VA needs from you
+- [ ] How to measure a virtual assistant's performance
+- [ ] Remote assistant onboarding checklist (security first)
+- [ ] Virtual assistant for consultants
+- [ ] Startup investor update template and how a VA prepares it
+- [ ] Lead list building: sources and data quality checks (supports /lead-generation)
 
 ## 1. Collect
 - Index status for all sitemap URLs is printed by the "Submit sitemap to Google Search Console" step of each deploy run (service account, Search Console API).
