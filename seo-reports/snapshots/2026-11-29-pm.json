@@ -1,0 +1,17 @@
+{
+  "taken": "2026-11-29T12:50Z",
+  "fresh_2026-11-10..29": { "clicks": 14, "impressions": 590, "by_date": { "2026-11-16": [2, 4, 3.0], "2026-11-17": [1, 3, 12.0], "2026-11-18": [0, 8, 37.9], "2026-11-19": [0, 29, 28.7], "2026-11-20": [0, 27, 22.7], "2026-11-21": [1, 21, 19.6], "2026-11-22": [2, 31, 10.4], "2026-11-23": [4, 51, 16.0], "2026-11-24": [0, 44, 17.9], "2026-11-25": [2, 99, 22.4], "2026-11-26": [1, 93, 22.8], "2026-11-27": [0, 92, 18.4], "2026-11-28": [1, 88, 28.8] } },
+  "pages_5plus_impr": {
+    "/": [9, 57, 10.4], "/team": [2, 44, 8.4], "/blog/is-real-estate-cold-calling-legal (301 to Zingo, not yet recrawled)": [0, 106, 14.5], "/blog/is-cold-calling-illegal": [0, 71, 13.0],
+    "/virtual-assistant-for-startups": [0, 44, 45.5], "/virtual-assistant-for-accountants": [0, 39, 55.9], "/blog/virtual-assistant-cost": [0, 32, 19.0], "/blog/appointment-setter-vs-sdr": [0, 29, 15.2],
+    "/blog/hiring-virtual-assistant-dubai": [1, 27, 17.9], "/home": [0, 26, 7.2], "/contact": [0, 24, 2.4], "/business-assistant": [0, 20, 6.9], "/blog/pakistan-vs-philippines-virtual-assistant": [1, 19, 9.1],
+    "/appointment-setting": [0, 17, 15.8], "/case-studies/zingo-assist": [0, 17, 9.3], "/services": [0, 15, 1.5], "/virtual-assistant-dubai": [0, 14, 45.2], "/blog/executive-assistant-tasks": [0, 9, 5.8], "/cold-calling": [1, 7, 9.3]
+  },
+  "index_status_checked_this_run": {
+    "/about": "Crawled - currently not indexed (last crawl 18 Nov)",
+    "/blog/is-real-estate-cold-calling-legal": "Still indexed; last crawl 18 Nov (before the 20 Nov 301 to Zingo)",
+    "/transaction-coordinator": "Still indexed; last crawl 20 Nov 02:39 (before the 301)",
+    "/seo": "Still indexed; last crawl 18 Nov (before the 23 Nov 301 to /other-services)"
+  },
+  "changes_this_run": []
+}
