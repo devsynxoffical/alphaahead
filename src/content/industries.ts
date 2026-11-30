@@ -420,6 +420,7 @@ export const INDUSTRY_PAGES: RichLanding[] = [
       { q: 'How much does a legal virtual assistant cost?', a: 'It depends on hours and tasks. [Contact us](/contact) or use the form on this page for a quote, and see our [virtual assistant cost guide](/blog/virtual-assistant-cost).' },
     ],
     related: [
+      ['25 tasks for solo lawyers', '/blog/virtual-assistant-for-solo-lawyers'],
       ['Virtual assistant services', '/virtual-assistant'],
       ['Executive virtual assistant', '/business-assistant'],
       ...RELATED_INDUSTRIES('/virtual-assistant-for-lawyers'),

@@ -134,6 +134,10 @@ export const SERVICE_FAQS: Record<string, Faq[]> = {
 
   "/cold-calling": [
     {
+      q: "Should I use cold calling or cold email?",
+      a: "Usually both. Calling gets faster answers and suits complex offers; email scales and suits large markets. Most B2B campaigns combine them in one sequence. See [cold calling vs cold email for B2B](/blog/cold-calling-vs-cold-email).",
+    },
+    {
       q: "Is cold calling legal?",
       a: "Yes, cold calling is legal in the US when it follows the rules: calling hours, Do Not Call requirements for consumer numbers, consent rules for autodialed or prerecorded calls to cell phones, honest disclosures and state laws. Our guide [Is cold calling illegal? US rules in 2026](/blog/is-cold-calling-illegal) explains each one. This is not legal advice.",
     },
@@ -164,6 +168,10 @@ export const SERVICE_FAQS: Record<string, Faq[]> = {
   ],
 
   "/personal-assistant": [
+    {
+      q: "What is the difference between a personal assistant and an executive assistant?",
+      a: "A personal assistant supports your personal life (appointments, travel, household admin), while an executive assistant supports your business work (inbox, meetings, documents). See [executive assistant vs personal assistant](/blog/executive-assistant-vs-personal-assistant), or our [executive virtual assistant](/business-assistant) service.",
+    },
     {
       q: "What does a personal assistant from Alpha Ahead do?",
       a: "Our personal assistants handle tasks such as inbox management, scheduling and calendar management, travel planning and coordination, reminders and general admin. The aim is to take routine personal and professional tasks off your plate. We tailor the task list to your routine during onboarding.",

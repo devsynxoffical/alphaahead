@@ -163,6 +163,7 @@ export const RICH_LANDINGS: RichLanding[] = [
     ],
 
     related: [
+      ["Appointment setter KPIs", "/blog/appointment-setter-kpis"],
       ["Cold calling services", "/cold-calling"],
       ["Lead generation services", "/lead-generation"],
       ["Virtual assistant services", "/virtual-assistant"],
@@ -502,6 +503,7 @@ export const RICH_LANDINGS: RichLanding[] = [
     ],
 
     related: [
+      ["VA interview questions", "/blog/virtual-assistant-interview-questions"],
       ["Virtual assistant services", "/virtual-assistant"],
       ["Executive virtual assistant", "/business-assistant"],
       ["Pakistan vs Philippines VAs", "/blog/pakistan-vs-philippines-virtual-assistant"],
@@ -674,6 +676,7 @@ export const RICH_LANDINGS: RichLanding[] = [
     ],
 
     related: [
+      ["VA SOP template", "/blog/virtual-assistant-sop-template"],
       ["Virtual assistant for small business", "/virtual-assistant"],
       ["Bookkeeping virtual assistant", "/bookkeeping-virtual-assistant"],
       ["Executive virtual assistant", "/business-assistant"],
@@ -848,6 +851,7 @@ export const RICH_LANDINGS: RichLanding[] = [
     ],
 
     related: [
+      ["Executive vs personal assistant", "/blog/executive-assistant-vs-personal-assistant"],
       ["30 executive assistant tasks", "/blog/executive-assistant-tasks"],
       ["Personal virtual assistant", "/personal-assistant"],
       ["Virtual assistant for startups", "/virtual-assistant-for-startups"],

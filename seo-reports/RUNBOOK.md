@@ -108,22 +108,22 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 **Daily queue (tick as published):**
 - [x] 29 Nov: /blog/startup-virtual-assistant-tasks (C55)
 - [ ] Virtual assistant cost in Dubai (sourced; supports /virtual-assistant-dubai)
-- [ ] Virtual staff for accounting firms in tax season (supports /virtual-assistant-for-accountants; GSC "virtual staff for accounting firms" 6 impr)
+- [x] 30 Nov: covered on /virtual-assistant-for-accountants (C57); no separate post (would cannibalize)
 - [ ] Virtual assistant for entrepreneurs: what to delegate first (GSC 4+2 impr; supports startups page)
-- [ ] Virtual assistant vs freelancer vs employee
-- [ ] How many hours a week does a virtual assistant need?
-- [ ] How to write SOPs for a virtual assistant (with template)
+- [x] 30 Nov: /blog/virtual-assistant-vs-freelancer-vs-employee (C59)
+- [x] 30 Nov: /blog/how-many-hours-virtual-assistant (C59)
+- [x] 30 Nov: /blog/virtual-assistant-sop-template (C59)
 - [ ] Virtual assistant weekly report template
-- [ ] 20 interview questions for hiring a virtual assistant
+- [x] 30 Nov: /blog/virtual-assistant-interview-questions (C59)
 - [ ] Signs your small business needs a virtual assistant
-- [ ] Legal virtual assistant tasks for solo lawyers (GSC "virtual assistant for solo lawyers")
+- [x] 30 Nov: /blog/virtual-assistant-for-solo-lawyers (C59)
 - [ ] Coaching business admin: what a VA handles
 - [ ] Data entry VA tasks and accuracy checks (supports /data-entry-virtual-assistant)
-- [ ] Appointment setter KPIs to track (supports /appointment-setting)
-- [ ] Cold calling vs cold email for B2B (supports /cold-calling)
+- [x] 30 Nov: /blog/appointment-setter-kpis (C59)
+- [x] 30 Nov: /blog/cold-calling-vs-cold-email (C59)
 - [ ] CRM hygiene checklist for small teams (supports /virtual-assistant CRM section)
 - [ ] US and Pakistan time zone overlap for remote teams (sourced)
-- [ ] Executive assistant vs personal assistant: differences
+- [x] 30 Nov: /blog/executive-assistant-vs-personal-assistant (C59)
 - [ ] Insurance agency renewal checklist (supports insurance page; no licensed tasks)
 - [ ] Inbox zero for founders with an assistant
 - [ ] How to delegate email to a virtual assistant safely
