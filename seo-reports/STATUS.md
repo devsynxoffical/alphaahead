@@ -1,0 +1,31 @@
+# SEO status: what is done, what is remaining, what to do next
+
+Updated: 30 Nov 2026. Every SEO run and every update to the owner must refresh this file.
+
+## Done
+- Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
+- On-page: homepage, 10 service pages, 5 industry pages + hub, About, Services, executive VA page (priority)
+- Content: 23 blog posts + free VA cost calculator (54 indexable pages)
+- AEO/GEO: Organization/Service/FAQ schema, llms.txt, llms-full.txt
+- Keyword research, competitor analysis, directory listing kit (seo-reports/directory-kit.md)
+
+## Remaining (automatic, no owner action)
+- Daily post: 20 topics left in RUNBOOK section 0f queue (one per day)
+- Ranking tuning from GSC data, twice a day (needs 3 to 8 weeks of data)
+
+## Remaining (blocked, needs someone with accounts or management facts)
+- Directory listings: Clutch, GoodFirms, DesignRush, Crunchbase, Trustpilot, LinkedIn (kit ready)
+- Reviews from clients, case studies with results, pricing, GA4
+
+## Owner: next steps
+1. Search Console > Sitemaps: submit `sitemap.xml` again (one time, no daily limit)
+2. Bing Webmaster Tools: import from Search Console, submit the new URLs (one time)
+3. Request indexing (max 10 per day) for any URL below not yet done:
+   - /virtual-assistant-cost-calculator, /business-assistant, /virtual-assistant-for-accountants
+   - /blog/bookkeeping-virtual-assistant-vs-accountant, /blog/give-virtual-assistant-secure-access,
+     /blog/hire-virtual-assistant-from-pakistan-safely, /blog/virtual-assistant-for-solo-lawyers,
+     /blog/appointment-setter-kpis, /blog/cold-calling-vs-cold-email, /blog/executive-assistant-vs-personal-assistant
+   - /blog/virtual-assistant-vs-freelancer-vs-employee, /blog/how-many-hours-virtual-assistant,
+     /blog/virtual-assistant-sop-template, /blog/virtual-assistant-interview-questions
+4. Daily after that: do the "Owner action" list at the bottom of the newest report in seo-reports/
+5. Check-in around 14 Dec: compare Search Console impressions with 636 (30 Nov)

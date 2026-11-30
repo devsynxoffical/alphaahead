@@ -161,6 +161,9 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - Commit and push to `main` as **devsynx** (see CLAUDE.md, no AI attribution lines). The deploy workflow verifies the live site; confirm it is green.
 
 ## 5. Report
+- **Owner rule (30 Nov 2026):** every report and every message to the owner must end with two sections:
+  **"Remaining"** (what is still left, split into automatic vs blocked) and **"Next steps"** (exactly what the owner should do next,
+  with URLs). Also refresh `seo-reports/STATUS.md` (Done / Remaining / Owner next steps) in the same commit.
 - Save `seo-reports/snapshots/<YYYY-MM-DD>-<am|pm>.json` (raw numbers) and `seo-reports/<YYYY-MM-DD>-<am|pm>.md`
   (summary, deltas, what changed, what needs the owner). Report-only commits don't trigger a deploy.
 - Post a short summary to the owner: key numbers vs last run, changes shipped, manual actions needed.
