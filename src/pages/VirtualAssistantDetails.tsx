@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { initialWidth } from '../utils/hydration';
 import ServiceSummary from '../components/seo/ServiceSummary';
 import CrmSection from '../components/seo/CrmSection';
+import SmallBusinessSection from '../components/seo/SmallBusinessSection';
 import { useNavigate } from 'react-router-dom';
 
 const VirtualAssistantDetails: React.FC = () => {
@@ -104,6 +105,7 @@ const VirtualAssistantDetails: React.FC = () => {
       </section>
 
       <ServiceSummary />
+      <SmallBusinessSection />
       <CrmSection />
 
       {/* Main Content */}

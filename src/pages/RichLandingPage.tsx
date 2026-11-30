@@ -127,6 +127,25 @@ const RichLandingPage: React.FC = () => {
         </div>
       </section>
 
+      {/* EXTRA SECTIONS */}
+      {page.extraSections?.map(sec => (
+        <section key={sec.id} id={sec.id} className="aa-section">
+          <div className="aa-container" style={{ maxWidth: 860 }}>
+            <div className="aa-head aa-center reveal">
+              <p className="aa-eyebrow">{sec.eyebrow}</p>
+              <h2 className="aa-h2">{sec.title}</h2>
+              {sec.intro && <p className="aa-lead"><RichText text={sec.intro} /></p>}
+            </div>
+            <ul className="rl-checks reveal">
+              {sec.points.map((pt, i) => {
+                const m = pt.match(/^\*\*(.+?)\*\*\s*(.*)$/);
+                return <li key={i}><FaCheckCircle aria-hidden="true" /> <span>{m ? <><strong>{m[1]}</strong> <RichText text={m[2]} /></> : <RichText text={pt} />}</span></li>;
+              })}
+            </ul>
+          </div>
+        </section>
+      ))}
+
       {/* INTERACTIVE TABS */}
       <section className="aa-section">
         <div className="aa-container">

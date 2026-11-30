@@ -32,6 +32,8 @@ export interface RichLanding {
   solution: { title: string; paragraphs: string[]; image: string; imageAlt: string };
   /** 6 feature cards */
   features: { icon: IconKey; title: string; text: string }[];
+  /** Optional extra content sections rendered after the feature cards (points support [text](/link)) */
+  extraSections?: { id: string; eyebrow: string; title: string; intro?: string; points: string[] }[];
   /** Interactive tabs: e.g. tasks by role/stage/list type */
   tabs: { title: string; intro?: string; items: { label: string; heading: string; points: string[] }[] };
   /** 4 process steps */

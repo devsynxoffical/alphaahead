@@ -1,0 +1,4 @@
+.cc-steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; counter-reset: cc; }
+.cc-steps > li { position: relative; }
+.cc-steps__num { position: absolute; top: 1rem; right: 1.1rem; font-size: 1.6rem; font-weight: 900; color: var(--aa-orange, #DC520E); opacity: .25; }
+.cc-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.5rem; margin-top: 1.75rem; }

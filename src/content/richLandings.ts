@@ -232,6 +232,34 @@ export const RICH_LANDINGS: RichLanding[] = [
       { icon: "shield", title: "Controlled access", text: "Your VA uses their own login with the permissions you choose." },
     ],
 
+    extraSections: [
+      {
+        id: "bookkeeping-va-vs-cpa",
+        eyebrow: "Who does what",
+        title: "Bookkeeping VA vs CPA: how the work is split",
+        intro: "A bookkeeping virtual assistant and a CPA do different jobs. Most small businesses need both: the VA for the daily records, the CPA for review, tax and advice.",
+        points: [
+          "**Bookkeeping VA:** categorizes transactions, matches receipts, reconciles bank and card accounts, enters bills and raises invoices, every day or week.",
+          "**Bookkeeping VA:** chases missing receipts and overdue invoices, and prepares the month-end reports your accountant asks for.",
+          "**CPA or accountant:** sets the chart of accounts and categorization rules, reviews the books, makes adjusting entries and closes the year.",
+          "**CPA or accountant:** files tax returns, gives tax and financial advice and signs off financial statements. A VA does none of these.",
+          "Read [bookkeeping virtual assistant vs accountant](/blog/bookkeeping-virtual-assistant-vs-accountant) for the full comparison and the [bookkeeping VA checklist](/blog/bookkeeping-virtual-assistant-checklist) for the routine.",
+        ],
+      },
+      {
+        id: "bookkeeping-security",
+        eyebrow: "Security",
+        title: "How we keep your financial data secure",
+        intro: "Your books stay in your own software and under your control. These are the access rules we set up with you before any work starts.",
+        points: [
+          "**Individual logins:** your VA gets their own user in QuickBooks Online or Xero. No shared passwords, so every change is traceable to one person.",
+          "**Two-factor authentication:** 2FA is turned on for the VA's accounting, email and bank-feed logins.",
+          "**Least access:** the user role covers only the tasks on the checklist. You decide whether payroll, reports or settings are visible.",
+          "**No payment approval:** your VA can prepare bills and payment batches, but you or your accountant approve and release payments.",
+          "**Easy offboarding:** because access is per user, removing it takes one click in your software and nothing else needs to change.",
+        ],
+      },
+    ],
     tabs: {
       title: "Bookkeeping tasks by frequency",
       intro: "A typical checklist, adjusted to your business.",

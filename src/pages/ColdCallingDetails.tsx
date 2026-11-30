@@ -1,844 +1,135 @@
-import React, { useEffect, useState } from 'react';
-import { initialWidth } from '../utils/hydration';
+import React from 'react';
+import { Link } from 'react-router-dom';
+import {
+  FaCheckCircle, FaLaptopCode, FaBullhorn, FaShieldAlt, FaSolarPanel, FaTools,
+  FaListUl, FaFileAlt, FaPhoneAlt, FaChartBar, FaBalanceScale,
+} from 'react-icons/fa';
 import ServiceSummary from '../components/seo/ServiceSummary';
-import { useNavigate } from 'react-router-dom';
+import './AboutPage.css';
+import './ColdCallingDetails.css';
 
-const ColdCallingDetails: React.FC = () => {
-  const navigate = useNavigate();
-  const [screenWidth, setScreenWidth] = useState<number>(initialWidth);
-  const isMobile = screenWidth < 768;
-  const isTablet = screenWidth >= 768 && screenWidth < 1024;
-  const isLargeScreen = screenWidth >= 1440;
-  const paddingSection = isMobile ? "2rem 1rem" : isTablet ? "3rem 2rem" : isLargeScreen ? "5rem 3rem" : "4rem 2rem";
-  const headingFontSize = isMobile ? "1.5rem" : isTablet ? "2rem" : isLargeScreen ? "3rem" : "2.5rem";
+/** B2B cold calling service page (rewritten 30 Nov 2026: B2B only, no real estate, no unsupported claims). */
+const INDUSTRIES = [
+  { icon: <FaLaptopCode />, title: 'SaaS and software', text: 'Book demos with operations, finance or IT leads from your target accounts, and follow up trial sign-ups by phone.' },
+  { icon: <FaBullhorn />, title: 'Marketing and creative agencies', text: 'Reach founders and marketing managers who fit your niche and book discovery calls for your account team.' },
+  { icon: <FaShieldAlt />, title: 'Insurance agencies', text: 'Commercial lines prospecting and renewal outreach. Callers book meetings; quoting and advice stay with your licensed producers.' },
+  { icon: <FaSolarPanel />, title: 'Solar and energy', text: 'Commercial solar and energy-efficiency outreach to building owners and facility managers, booking site assessments.' },
+  { icon: <FaTools />, title: 'Home and commercial services', text: 'Property managers, facility teams and business owners for cleaning, HVAC, IT and maintenance contracts.' },
+];
 
-  useEffect(() => {
-    const handleResize = () => setScreenWidth(window.innerWidth);
-    handleResize();
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, []);
+const STEPS = [
+  { icon: <FaListUl />, title: 'Lists', text: 'Use your own lists or have our lead generation team build them from the account criteria you set. Lists with personal or mobile numbers are scrubbed against Do Not Call lists before calling.' },
+  { icon: <FaFileAlt />, title: 'Scripts', text: 'We draft an opener, discovery questions, a meeting ask, objection answers and a voicemail with you. See our free B2B cold calling scripts for a starting point.' },
+  { icon: <FaPhoneAlt />, title: 'Calling', text: 'Live callers dial during your prospects\' business hours in their own time zone, inside your dialer and CRM, logging every attempt and conversation.' },
+  { icon: <FaChartBar />, title: 'Reporting', text: 'Dials, conversations, qualified leads and meetings booked, sent daily or weekly, with notes on objections so the script keeps improving.' },
+];
 
-  const goBack = () => navigate('/services');
+const REPORT = [
+  'Dials and connect rate per list',
+  'Conversations with decision-makers',
+  'Qualified leads against your criteria',
+  'Meetings booked and held',
+  'Top objections and script changes',
+  'Do-not-call requests honored',
+];
 
-  return (
-    <>
-      {/* Hero Section */}
-      <section style={{ 
-        background: 'linear-gradient(120deg, #0f1f3a 0%, #18305a 100%)', 
-        padding: '6rem 2rem 4rem', 
-        textAlign: 'center',
-        position: 'relative',
-        overflow: 'hidden'
-      }}>
-        <div style={{ 
-          position: 'absolute', 
-          top: 0, 
-          left: 0, 
-          right: 0, 
-          bottom: 0, 
-          background: 'rgba(0,0,0,0.1)' 
-        }} />
-        <div style={{ maxWidth: 1200, margin: '0 auto', position: 'relative', zIndex: 1 }}>
-          <button
-            onClick={goBack}
-            style={{
-              position: 'absolute',
-              top: '-2rem',
-              left: '0',
-              background: 'rgba(255,255,255,0.2)',
-              color: '#fff',
-              border: '1px solid rgba(255,255,255,0.3)',
-              padding: '0.75rem 1.5rem',
-              borderRadius: '8px',
-              fontSize: '1rem',
-              fontWeight: 600,
-              cursor: 'pointer',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '0.5rem',
-              transition: 'all 0.3s ease',
-              backdropFilter: 'blur(10px)'
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.background = 'rgba(255,255,255,0.3)';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.background = 'rgba(255,255,255,0.2)';
-            }}
-          >
-            ← Back to Services
-          </button>
-          
-          <h1 style={{ 
-            fontSize: 'clamp(1.5rem, 1rem + 1.8vw, 3rem)', 
-            fontWeight: 700, 
-            color: '#fff', 
-            marginBottom: '1.5rem',
-            textShadow: '0 2px 4px rgba(0,0,0,0.3)'
-          }}>
-            B2B Cold Calling Services
-          </h1>
-          <h2 style={{ 
-            fontSize: 'clamp(1.2rem, 0.95rem + 1vw, 1.8rem)', 
-            fontWeight: 600, 
-            color: '#fff', 
-            marginBottom: '2rem',
-            opacity: 0.95,
-            textShadow: '0 1px 2px rgba(0,0,0,0.3)'
-          }}>
-            Transform Conversations into Opportunities with Alpha Ahead LLC
-          </h2>
-          <p style={{ 
-            fontSize: '1.1rem', 
-            lineHeight: 1.6, 
-            color: '#fff', 
-            maxWidth: 800, 
-            margin: '0 auto', 
-            opacity: 0.9 
-          }}>
-            In the fast-paced world of sales, connecting with potential clients is crucial to business growth. Yet, the process can often be time-consuming and complex.
+const ColdCallingDetails: React.FC = () => (
+  <>
+    <section className="about-hero">
+      <div className="aa-container about-hero__inner">
+        <p className="aa-eyebrow" style={{ color: '#ffb48c' }}>Outsourced B2B cold calling</p>
+        <h1>B2B Cold Calling Services</h1>
+        <p className="about-hero__lead">
+          Trained callers who prospect your target accounts, qualify interest and book meetings for your sales team, working
+          your US or UAE business hours inside your CRM and dialer. We work with SaaS companies, agencies, insurance agencies,
+          solar installers and service businesses. Real estate calling is handled by our sister brand{' '}
+          <a href="https://zingoassist.us/" style={{ color: '#ffb48c' }}>Zingo Assist</a>.
+        </p>
+        <div style={{ display: 'flex', gap: '.8rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
+          <Link to="/contact" className="aa-btn aa-btn--primary">Get a free quote <span className="aa-arrow" aria-hidden="true">→</span></Link>
+          <a href="tel:+14245427170" className="aa-btn aa-btn--ghost"><FaPhoneAlt aria-hidden="true" /> +1 424-542-7170</a>
+        </div>
+      </div>
+    </section>
+
+    <ServiceSummary />
+
+    <section className="aa-section">
+      <div className="aa-container">
+        <div className="aa-head aa-center reveal">
+          <p className="aa-eyebrow">Who it is for</p>
+          <h2 className="aa-h2">B2B cold calling for these industries</h2>
+          <p className="aa-lead">Outbound calling works best when a booked conversation is the step before a sale.</p>
+        </div>
+        <div className="aa-grid">
+          {INDUSTRIES.map((it, i) => (
+            <div key={it.title} className={`aa-card reveal reveal-d${i % 4}`}>
+              <span className="aa-icon" aria-hidden="true">{it.icon}</span>
+              <h3 className="aa-card__title">{it.title}</h3>
+              <p className="aa-card__text">{it.text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section className="aa-section aa-section--soft">
+      <div className="aa-container">
+        <div className="aa-head aa-center reveal">
+          <p className="aa-eyebrow">How it works</p>
+          <h2 className="aa-h2">Lists, scripts, calling and reporting</h2>
+        </div>
+        <ol className="cc-steps">
+          {STEPS.map((s, i) => (
+            <li key={s.title} className="aa-card reveal">
+              <span className="cc-steps__num" aria-hidden="true">{i + 1}</span>
+              <span className="aa-icon" aria-hidden="true">{s.icon}</span>
+              <h3 className="aa-card__title">{s.title}</h3>
+              <p className="aa-card__text">{s.text}</p>
+            </li>
+          ))}
+        </ol>
+        <p className="aa-center cc-links">
+          <Link to="/blog/b2b-cold-calling-scripts" className="about-link">Free B2B cold calling scripts →</Link>
+          <Link to="/lead-generation" className="about-link">Lead list building →</Link>
+          <Link to="/appointment-setting" className="about-link">Appointment setting →</Link>
+        </p>
+      </div>
+    </section>
+
+    <section className="aa-section">
+      <div className="aa-container about-grid">
+        <div className="reveal">
+          <p className="aa-eyebrow">Calls and reporting</p>
+          <h2 className="aa-h2">What you see every week</h2>
+          <p className="aa-lead">
+            Call volume depends on your dialer, list quality and how deep each qualification goes, so we agree targets with you
+            after the first week of calling rather than promising a number up front. You always see the full activity.
+          </p>
+          <ul className="about-list" style={{ marginTop: '1rem' }}>
+            {REPORT.map(r => <li key={r}><FaCheckCircle aria-hidden="true" /> <span>{r}</span></li>)}
+          </ul>
+          <p style={{ marginTop: '1rem' }}>
+            Deciding between channels? Read <Link to="/blog/cold-calling-vs-cold-email" className="about-link">cold calling vs cold email</Link> and
+            the <Link to="/blog/appointment-setter-kpis" className="about-link">appointment setter KPIs</Link> we track.
           </p>
         </div>
-      </section>
-
-      <ServiceSummary />
-
-      {/* Main Content */}
-      <section style={{ background: '#f8fafc', padding: paddingSection }}>
-        <div style={{ maxWidth: 1200, margin: '0 auto' }}>
-          
-          {/* Introduction */}
-          <div style={{
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            marginBottom: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)',
-            border: '1px solid #e2e8f0'
-          }}>
-            <p style={{
-              fontSize: '1.1rem',
-              lineHeight: 1.8,
-              color: '#4a5568',
-              marginBottom: '2rem',
-              textAlign: 'justify'
-            }}>
-              At Alpha Ahead LLC, we understand the challenges of reaching the right audience, which is why our comprehensive Cold Calling Services are tailored to meet your needs, enabling you to generate qualified leads, set appointments, and propel your business forward.
-            </p>
-          </div>
-
-          {/* Why Choose Us */}
-          <div style={{
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            marginBottom: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)',
-            border: '1px solid #e2e8f0'
-          }}>
-            <h3 style={{
-              fontSize: '2rem',
-              fontWeight: 700,
-              color: '#2d3748',
-              marginBottom: '1.5rem',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '1rem'
-            }}>
-              <span style={{
-                width: '4px',
-                height: '40px',
-                background: '#DC520E',
-                borderRadius: '2px'
-              }} />
-              Why Choose Alpha Ahead's Cold Calling Services?
-            </h3>
-          </div>
-
-          {/* Expert Team */}
-          <div style={{
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            marginBottom: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)',
-            border: '1px solid #e2e8f0'
-          }}>
-            <h3 style={{
-              fontSize: '1.8rem',
-              fontWeight: 700,
-              color: '#2d3748',
-              marginBottom: '1.5rem',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '1rem'
-            }}>
-              <span style={{
-                width: '4px',
-                height: '40px',
-                background: '#DC520E',
-                borderRadius: '2px'
-              }} />
-              Expert Team with Proven Track Record
-            </h3>
-            <p style={{
-              fontSize: '1.1rem',
-              lineHeight: 1.8,
-              color: '#4a5568',
-              marginBottom: '2rem',
-              textAlign: 'justify'
-            }}>
-              Our calling team specializes in B2B cold calling services and outbound prospecting for service businesses. Each team member undergoes rigorous training to master the art of engaging prospects effectively. With years of experience across industries, our callers are adept at navigating conversations, building rapport, and transforming a simple call into a productive business opportunity. We pride ourselves on a track record of delivering measurable results, helping businesses like yours achieve their sales goals with precision.
-            </p>
-          </div>
-
-          {/* Services Grid */}
-          <div style={{
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            marginBottom: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)',
-            border: '1px solid #e2e8f0'
-          }}>
-            <h3 style={{
-              fontSize: '2rem',
-              fontWeight: 700,
-              color: '#2d3748',
-              marginBottom: '2rem',
-              textAlign: 'center'
-            }}>
-              Our Comprehensive Services
-            </h3>
-
-            <div style={{
-              display: 'grid',
-              gridTemplateColumns: isMobile ? '1fr' : isTablet ? '1fr' : 'repeat(2, 1fr)',
-              gap: '2rem',
-              marginBottom: '2rem'
-            }}>
-              {/* Tailored Script Writing */}
-              <div style={{
-                background: '#f7fafc',
-                borderRadius: '12px',
-                padding: '2rem',
-                border: '1px solid #e2e8f0',
-                transition: 'transform 0.3s ease, box-shadow 0.3s ease'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.transform = 'translateY(-4px)';
-                e.currentTarget.style.boxShadow = '0 12px 40px rgba(0,0,0,0.15)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
-              }}>
-                <h4 style={{
-                  fontSize: '1.3rem',
-                  fontWeight: 600,
-                  color: '#2d3748',
-                  marginBottom: '1rem',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '0.75rem'
-                }}>
-                  <span style={{
-                    width: '8px',
-                    height: '8px',
-                    background: '#DC520E',
-                    borderRadius: '50%'
-                  }} />
-                  Tailored Script Writing and Optimization
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  color: '#4a5568'
-                }}>
-                  We believe in maintaining the uniqueness of each client. Our script development is not just off the shelf; it's crafted, customized, and optimized to match your brand voice. Our team collaborates closely with you to understand your business objectives, target audience, and value proposition.
-                </p>
-              </div>
-
-              {/* Lead Qualification */}
-              <div style={{
-                background: '#f7fafc',
-                borderRadius: '12px',
-                padding: '2rem',
-                border: '1px solid #e2e8f0',
-                transition: 'transform 0.3s ease, box-shadow 0.3s ease'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.transform = 'translateY(-4px)';
-                e.currentTarget.style.boxShadow = '0 12px 40px rgba(0,0,0,0.15)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
-              }}>
-                <h4 style={{
-                  fontSize: '1.3rem',
-                  fontWeight: 600,
-                  color: '#2d3748',
-                  marginBottom: '1rem',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '0.75rem'
-                }}>
-                  <span style={{
-                    width: '8px',
-                    height: '8px',
-                    background: '#DC520E',
-                    borderRadius: '50%'
-                  }} />
-                  Efficient Lead Qualification and Appointment Setting
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  color: '#4a5568'
-                }}>
-                  Time is money, and the quicker you can identify a qualified lead, the sooner you can work towards closing the deal. Our cold calling services don't just stop at making the call we qualify leads based on your specific criteria and set appointments that align with your sales team's schedule.
-                </p>
-              </div>
-
-              {/* CRM Integration */}
-              <div style={{
-                background: '#f7fafc',
-                borderRadius: '12px',
-                padding: '2rem',
-                border: '1px solid #e2e8f0',
-                transition: 'transform 0.3s ease, box-shadow 0.3s ease'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.transform = 'translateY(-4px)';
-                e.currentTarget.style.boxShadow = '0 12px 40px rgba(0,0,0,0.15)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
-              }}>
-                <h4 style={{
-                  fontSize: '1.3rem',
-                  fontWeight: 600,
-                  color: '#2d3748',
-                  marginBottom: '1rem',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '0.75rem'
-                }}>
-                  <span style={{
-                    width: '8px',
-                    height: '8px',
-                    background: '#DC520E',
-                    borderRadius: '50%'
-                  }} />
-                  Seamless CRM Integration and Transparent Reporting
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  color: '#4a5568'
-                }}>
-                  You'll never miss a beat with our efficient CRM integration, which allows for comprehensive tracking of results. We integrate seamlessly with popular CRM platforms, ensuring all lead data is organized and accessible in real time.
-                </p>
-              </div>
-
-              {/* Flexible Plans */}
-              <div style={{
-                background: '#f7fafc',
-                borderRadius: '12px',
-                padding: '2rem',
-                border: '1px solid #e2e8f0',
-                transition: 'transform 0.3s ease, box-shadow 0.3s ease'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.transform = 'translateY(-4px)';
-                e.currentTarget.style.boxShadow = '0 12px 40px rgba(0,0,0,0.15)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
-              }}>
-                <h4 style={{
-                  fontSize: '1.3rem',
-                  fontWeight: 600,
-                  color: '#2d3748',
-                  marginBottom: '1rem',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '0.75rem'
-                }}>
-                  <span style={{
-                    width: '8px',
-                    height: '8px',
-                    background: '#DC520E',
-                    borderRadius: '50%'
-                  }} />
-                  Flexible Outsourcing Plans for All Needs
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  color: '#4a5568'
-                }}>
-                  Whether you need cold calling for a short-term push or ongoing B2B outbound support, our flexible outsourcing plans cater to your specific timeline and objectives. We customize solutions that suit any business size from startups to established companies.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Benefits Grid */}
-          <div style={{
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            marginBottom: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)',
-            border: '1px solid #e2e8f0'
-          }}>
-            <h3 style={{
-              fontSize: '2rem',
-              fontWeight: 700,
-              color: '#2d3748',
-              marginBottom: '2rem',
-              textAlign: 'center'
-            }}>
-              Benefits That Make a Difference
-            </h3>
-
-            <div style={{
-              display: 'grid',
-              gridTemplateColumns: isMobile ? '1fr' : isTablet ? '1fr' : 'repeat(2, 1fr)',
-              gap: '2rem'
-            }}>
-              <div style={{
-                background: '#DC520E',
-                borderRadius: '12px',
-                padding: '2rem',
-                color: '#fff'
-              }}>
-                <h4 style={{
-                  fontSize: '1.3rem',
-                  fontWeight: 600,
-                  marginBottom: '1rem',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '0.75rem'
-                }}>
-                  <span style={{
-                    width: '8px',
-                    height: '8px',
-                    background: '#fff',
-                    borderRadius: '50%'
-                  }} />
-                  Boost Your Pipeline
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  opacity: 0.95
-                }}>
-                  Maintain a steady flow of qualified leads to keep your sales funnel full and thriving. Our cold calling services ensure that your pipeline is always bustling with activity, providing a consistent stream of opportunities to fuel your growth.
-                </p>
-              </div>
-
-              <div style={{
-                background: '#DC520E',
-                borderRadius: '12px',
-                padding: '2rem',
-                color: '#fff'
-              }}>
-                <h4 style={{
-                  fontSize: '1.3rem',
-                  fontWeight: 600,
-                  marginBottom: '1rem',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '0.75rem'
-                }}>
-                  <span style={{
-                    width: '8px',
-                    height: '8px',
-                    background: '#fff',
-                    borderRadius: '50%'
-                  }} />
-                  Save Time and Resources
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  opacity: 0.95
-                }}>
-                  By outsourcing cold calling services to professionals, you can focus your internal resources on closing deals rather than prospecting. Leave the initial outreach to us and watch as we transform cold leads into hot prospects, saving you valuable time and operational costs.
-                </p>
-              </div>
-
-              <div style={{
-                background: '#DC520E',
-                borderRadius: '12px',
-                padding: '2rem',
-                color: '#fff'
-              }}>
-                <h4 style={{
-                  fontSize: '1.3rem',
-                  fontWeight: 600,
-                  marginBottom: '1rem',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '0.75rem'
-                }}>
-                  <span style={{
-                    width: '8px',
-                    height: '8px',
-                    background: '#fff',
-                    borderRadius: '50%'
-                  }} />
-                  Increase Conversions
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  opacity: 0.95
-                }}>
-                  With proven scripts and the expert touch of our trained cold callers, your conversion rates are sure to see a noticeable improvement. Our team's expertise takes your outreach efforts to the next level, turning conversations into tangible results.
-                </p>
-              </div>
-
-              <div style={{
-                background: '#DC520E',
-                borderRadius: '12px',
-                padding: '2rem',
-                color: '#fff'
-              }}>
-                <h4 style={{
-                  fontSize: '1.3rem',
-                  fontWeight: 600,
-                  marginBottom: '1rem',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '0.75rem'
-                }}>
-                  <span style={{
-                    width: '8px',
-                    height: '8px',
-                    background: '#fff',
-                    borderRadius: '50%'
-                  }} />
-                  Scale Your Outreach Efforts
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  opacity: 0.95
-                }}>
-                  Our scalable solutions mean you can expand your reach without the cost of hiring in-house staff. Whether you're targeting a new market or increasing call volume, we can seamlessly grow with your business to match demand as you expand.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Who Can Benefit */}
-          <div style={{
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            marginBottom: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)',
-            border: '1px solid #e2e8f0'
-          }}>
-            <h3 style={{
-              fontSize: '2rem',
-              fontWeight: 700,
-              color: '#2d3748',
-              marginBottom: '2rem',
-              textAlign: 'center'
-            }}>
-              Who Can Benefit from Our Cold Calling Services?
-            </h3>
-
-            <div style={{
-              display: 'grid',
-              gridTemplateColumns: isMobile ? '1fr' : isTablet ? '1fr' : 'repeat(2, 1fr)',
-              gap: '2rem'
-            }}>
-              <div style={{
-                background: '#f7fafc',
-                borderRadius: '12px',
-                padding: '2rem',
-                border: '1px solid #e2e8f0'
-              }}>
-                <h4 style={{
-                  fontSize: '1.2rem',
-                  fontWeight: 600,
-                  color: '#2d3748',
-                  marginBottom: '1rem'
-                }}>
-                  Agencies and Service Businesses
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  color: '#4a5568'
-                }}>
-                  Marketing agencies, consultancies, IT providers and home service companies use our callers to reach decision-makers, qualify interest and book discovery calls with their sales team. Real estate agents and investors are served by our real estate division, Zingo Assist.
-                </p>
-              </div>
-
-              <div style={{
-                background: '#f7fafc',
-                borderRadius: '12px',
-                padding: '2rem',
-                border: '1px solid #e2e8f0'
-              }}>
-                <h4 style={{
-                  fontSize: '1.2rem',
-                  fontWeight: 600,
-                  color: '#2d3748',
-                  marginBottom: '1rem'
-                }}>
-                  B2B Companies
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  color: '#4a5568'
-                }}>
-                  When it comes to B2B cold calling services, we excel in lead generation and appointment setting. Our team understands the nuances of B2B sales cycles and tailors outreach to decision-makers in your target industries.
-                </p>
-              </div>
-
-              <div style={{
-                background: '#f7fafc',
-                borderRadius: '12px',
-                padding: '2rem',
-                border: '1px solid #e2e8f0'
-              }}>
-                <h4 style={{
-                  fontSize: '1.2rem',
-                  fontWeight: 600,
-                  color: '#2d3748',
-                  marginBottom: '1rem'
-                }}>
-                  Small and Medium Businesses
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  color: '#4a5568'
-                }}>
-                  Affordability meets excellence with our services tailored for SMBs needing effective prospecting solutions. Whether you're entering the market or seeking to grow, we offer cost-effective plans that align with your budget.
-                </p>
-              </div>
-
-              <div style={{
-                background: '#f7fafc',
-                borderRadius: '12px',
-                padding: '2rem',
-                border: '1px solid #e2e8f0'
-              }}>
-                <h4 style={{
-                  fontSize: '1.2rem',
-                  fontWeight: 600,
-                  color: '#2d3748',
-                  marginBottom: '1rem'
-                }}>
-                  Startups
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  color: '#4a5568'
-                }}>
-                  Quick market outreach is vital for startups, and without the cost of building an in-house team, you can gain the needed traction to make your mark in the industry with our services.
-                </p>
-              </div>
-
-              <div style={{
-                background: '#f7fafc',
-                borderRadius: '12px',
-                padding: '2rem',
-                border: '1px solid #e2e8f0',
-                gridColumn: isMobile ? '1' : isTablet ? '1' : '1 / -1'
-              }}>
-                <h4 style={{
-                  fontSize: '1.2rem',
-                  fontWeight: 600,
-                  color: '#2d3748',
-                  marginBottom: '1rem'
-                }}>
-                  Established Companies
-                </h4>
-                <p style={{
-                  fontSize: '1rem',
-                  lineHeight: 1.7,
-                  color: '#4a5568'
-                }}>
-                  For companies aiming to scale up, our cold calling services provide a pathway to expand your sales pipeline efficiently and effectively. Whether you're entering new markets or increasing outreach to existing ones, we deliver scalable solutions that support your growth objectives without compromising quality.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Advanced Strategies */}
-          <div style={{
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            marginBottom: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)',
-            border: '1px solid #e2e8f0'
-          }}>
-            <h3 style={{
-              fontSize: '2rem',
-              fontWeight: 700,
-              color: '#2d3748',
-              marginBottom: '1.5rem',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '1rem'
-            }}>
-              <span style={{
-                width: '4px',
-                height: '40px',
-                background: '#DC520E',
-                borderRadius: '2px'
-              }} />
-              Advanced Strategies for Maximum Impact
-            </h3>
-            <p style={{
-              fontSize: '1.1rem',
-              lineHeight: 1.8,
-              color: '#4a5568',
-              marginBottom: '2rem',
-              textAlign: 'justify'
-            }}>
-              At Alpha Ahead LLC, we go beyond basic cold calling by incorporating advanced strategies to enhance your outreach. Our team leverages data analytics to identify high-potential prospects, ensuring every call is targeted and effective. We also employ A/B testing for scripts and call strategies to optimize performance continuously. By staying ahead of industry trends, we adapt our approach to align with evolving market dynamics, giving you a competitive edge.
-            </p>
-          </div>
-
-          {/* Why Cold Calling Remains Effective */}
-          <div style={{
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            marginBottom: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)',
-            border: '1px solid #e2e8f0'
-          }}>
-            <h3 style={{
-              fontSize: '2rem',
-              fontWeight: 700,
-              color: '#2d3748',
-              marginBottom: '1.5rem',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '1rem'
-            }}>
-              <span style={{
-                width: '4px',
-                height: '40px',
-                background: '#DC520E',
-                borderRadius: '2px'
-              }} />
-              Why Cold Calling Remains Effective
-            </h3>
-            <p style={{
-              fontSize: '1.1rem',
-              lineHeight: 1.8,
-              color: '#4a5568',
-              marginBottom: '2rem',
-              textAlign: 'justify'
-            }}>
-              In an era of digital marketing, cold calling remains a powerful tool for building personal connections. Our services combine the human touch with data-driven precision, ensuring every call is an opportunity to create a lasting impression. By engaging prospects directly, we help you cut through the noise of crowded inboxes and social media feeds, delivering your message straight to decision-makers.
-            </p>
-          </div>
-
-          {/* Call to Action */}
-          <div style={{
-            background: '#DC520E',
-            borderRadius: '16px',
-            padding: '4rem 3rem',
-            textAlign: 'center',
-            color: '#fff',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)'
-          }}>
-            <h3 style={{
-              fontSize: '2.5rem',
-              fontWeight: 700,
-              marginBottom: '1.5rem'
-            }}>
-              Let Alpha Ahead Guide Your Sales Journey
-            </h3>
-            <p style={{
-              fontSize: '1.2rem',
-              lineHeight: 1.6,
-              marginBottom: '2rem',
-              opacity: 0.95
-            }}>
-              Imagine the freedom of focusing on closing deals while having a skilled team manage your prospecting. Alpha Ahead LLC is here to support your growth, offering the expertise and dedication needed to achieve your sales goals.
-            </p>
-            <div style={{
-              display: 'flex',
-              gap: '1rem',
-              justifyContent: 'center',
-              flexWrap: 'wrap'
-            }}>
-              <button
-                onClick={() => navigate('/contact')}
-                style={{
-                  background: '#DC520E',
-                  color: '#fff',
-                  padding: '1rem 2rem',
-                  border: 'none',
-                  borderRadius: '8px',
-                  fontSize: '1.1rem',
-                  fontWeight: 600,
-                  cursor: 'pointer',
-                  transition: 'all 0.3s ease',
-                  boxShadow: '0 4px 15px rgba(0,0,0,0.2)'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.transform = 'translateY(-2px)';
-                  e.currentTarget.style.boxShadow = '0 8px 25px rgba(0,0,0,0.3)';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.transform = 'translateY(0)';
-                  e.currentTarget.style.boxShadow = '0 4px 15px rgba(0,0,0,0.2)';
-                }}
-              >
-                Contact Us Today
-              </button>
-              <button
-                onClick={goBack}
-                style={{
-                  background: 'rgba(255,255,255,0.2)',
-                  color: '#fff',
-                  padding: '1rem 2rem',
-                  border: '1px solid rgba(255,255,255,0.3)',
-                  borderRadius: '8px',
-                  fontSize: '1.1rem',
-                  fontWeight: 600,
-                  cursor: 'pointer',
-                  transition: 'all 0.3s ease',
-                  backdropFilter: 'blur(10px)'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.background = 'rgba(255,255,255,0.3)';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.background = 'rgba(255,255,255,0.2)';
-                }}
-              >
-                View All Services
-              </button>
-            </div>
-          </div>
-
-        </div>
-      </section>
-    </>
-  );
-};
+        <aside className="about-facts reveal reveal-d1" aria-label="Compliance">
+          <h2><FaBalanceScale aria-hidden="true" /> Compliance basics</h2>
+          <dl>
+            <div><dt>Calling hours</dt><dd>8 a.m. to 9 p.m. in the prospect's local time under federal rules; some states are stricter.</dd></div>
+            <div><dt>Do Not Call</dt><dd>Personal and mobile numbers are scrubbed against the National Do Not Call Registry; every opt-out is honored.</dd></div>
+            <div><dt>Live calls</dt><dd>Live callers with manual or click-to-call dialing; no prerecorded calls to cell phones without written consent.</dd></div>
+            <div><dt>Honest disclosure</dt><dd>Callers say who they are, who they call for and that it is a sales call.</dd></div>
+          </dl>
+          <p style={{ marginTop: '1rem' }}>
+            <Link to="/blog/is-cold-calling-illegal" style={{ color: '#ffb48c', fontWeight: 700 }}>Is cold calling illegal? US rules in 2026 →</Link>
+          </p>
+          <p style={{ fontSize: '.85rem', opacity: .8, marginTop: '.5rem' }}>General information, not legal advice.</p>
+        </aside>
+      </div>
+    </section>
+  </>
+);
 
 export default ColdCallingDetails;
