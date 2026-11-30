@@ -20,12 +20,12 @@ Updated: 30 Nov 2026. Every SEO run and every update to the owner must refresh t
 ## Owner: next steps
 1. Search Console > Sitemaps: submit `sitemap.xml` again (one time, no daily limit)
 2. Bing Webmaster Tools: import from Search Console, submit the new URLs (one time)
-3. Request indexing (max 10 per day) for any URL below not yet done:
-   - /virtual-assistant-cost-calculator, /business-assistant, /virtual-assistant-for-accountants
-   - /blog/bookkeeping-virtual-assistant-vs-accountant, /blog/give-virtual-assistant-secure-access,
-     /blog/hire-virtual-assistant-from-pakistan-safely, /blog/virtual-assistant-for-solo-lawyers,
-     /blog/appointment-setter-kpis, /blog/cold-calling-vs-cold-email, /blog/executive-assistant-vs-personal-assistant
-   - /blog/virtual-assistant-vs-freelancer-vs-employee, /blog/how-many-hours-virtual-assistant,
-     /blog/virtual-assistant-sop-template, /blog/virtual-assistant-interview-questions
+3. Request indexing (max 10 per day). Done 30 Nov: /business-assistant, /virtual-assistant, /virtual-assistant-cost-calculator,
+   /virtual-assistant-for-accountants, /blog/bookkeeping-virtual-assistant-vs-accountant, /blog/give-virtual-assistant-secure-access
+   (earlier: /services, /industries, /about, /blog/startup-virtual-assistant-tasks, /data-entry-virtual-assistant, /blog/b2b-cold-calling-scripts).
+   Still to do (9):
+   - /blog/hire-virtual-assistant-from-pakistan-safely, /blog/virtual-assistant-for-solo-lawyers, /blog/appointment-setter-kpis,
+     /blog/cold-calling-vs-cold-email, /blog/executive-assistant-vs-personal-assistant, /blog/virtual-assistant-vs-freelancer-vs-employee,
+     /blog/how-many-hours-virtual-assistant, /blog/virtual-assistant-sop-template, /blog/virtual-assistant-interview-questions
 4. Daily after that: do the "Owner action" list at the bottom of the newest report in seo-reports/
 5. Check-in around 14 Dec: compare Search Console impressions with 636 (30 Nov)
