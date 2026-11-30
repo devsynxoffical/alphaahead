@@ -51,9 +51,9 @@ export const PAGE_META: Record<string, PageMeta> = {
     breadcrumb: 'About Us',
   },
   '/services': {
-    title: 'Outsourcing & Digital Services | Alpha Ahead LLC',
+    title: 'Virtual Assistant & Sales Support Services | Alpha Ahead',
     description:
-      'Outsourced services for US & UAE businesses: virtual assistants, appointment setting, cold calling, bookkeeping VAs, lead generation and more.',
+      'All Alpha Ahead services: executive, small business, bookkeeping and data entry virtual assistants, plus appointment setting and B2B cold calling.',
     type: 'listing',
     breadcrumb: 'Services',
   },

@@ -558,7 +558,7 @@ export const BLOG_PART_2: Article[] = [
     slug: "executive-assistant-tasks",
     kind: "blog",
     title: "30 Tasks to Delegate to an Executive Assistant",
-    metaTitle: "30 Tasks to Delegate to an Executive Assistant",
+    metaTitle: "30 Executive Assistant Tasks to Delegate (Checklist)",
     metaDescription: "30 tasks founders and executives can delegate to an executive assistant, from inbox and calendar to travel, meeting prep, board materials and follow-ups.",
     excerpt: "A practical list of 30 tasks a founder or executive can hand to an executive assistant, in-house or virtual, grouped by inbox, calendar, meetings, travel, projects and personal admin.",
     primaryKeyword: "executive assistant tasks",

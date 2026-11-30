@@ -57,7 +57,7 @@ const Footer: React.FC = () => {
           {SERVICES.map(s => (
             <Link key={s.path} to={s.path}>{s.name}</Link>
           ))}
-          {RICH_LANDINGS.filter(r => !r.industry).map(r => (
+          {RICH_LANDINGS.filter(r => !r.industry && !SERVICES.some(s => s.path === `/${r.slug}`)).map(r => (
             <Link key={r.slug} to={`/${r.slug}`}>{r.serviceName.replace(/ \(.*\)$/, '')}</Link>
           ))}
         </nav>

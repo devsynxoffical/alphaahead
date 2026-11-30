@@ -21,7 +21,6 @@ import Footer from './components/Footer';
 import ChatWidgetEmbed from './components/ChatWidgetEmbed';
 import Seo from './seo/Seo';
 import ServiceExtras from './components/seo/ServiceExtras';
-import CtaBanner from './components/seo/CtaBanner';
 import ArticlePage from './pages/ArticlePage';
 import ArticleListing from './pages/ArticleListing';
 import NotFound from './pages/NotFound';
@@ -76,7 +75,7 @@ function App() {
           <Route path="/other-services" element={<OtherServicesPage />} />
           <Route path="/sitemap" element={<SitemapPage />} />
           <Route path="/industries" element={<IndustriesPage />} />
-          <Route path="/services" element={<><ServicesPage /><CtaBanner /></>} />
+          <Route path="/services" element={<ServicesPage />} />
           <Route path="/projects" element={<ProjectPage />} />
           <Route path="/clients" element={<Clients />} />
           <Route path="/team" element={<OurTeam />} />

@@ -24,7 +24,7 @@ const SitemapPage: React.FC = () => {
       title: 'Services',
       links: [
         ...SERVICES.filter(s => indexable(s.path)).map(s => [s.name, s.path] as [string, string]),
-        ...RICH_LANDINGS.filter(r => !r.industry).map(r => [r.serviceName, `/${r.slug}`] as [string, string]),
+        ...RICH_LANDINGS.filter(r => !r.industry && !SERVICES.some(s => s.path === `/${r.slug}`)).map(r => [r.serviceName, `/${r.slug}`] as [string, string]),
       ],
     },
     { title: 'Industries', links: [['All industries', '/industries'] as [string, string], ...RICH_LANDINGS.filter(r => r.industry).map(r => [r.serviceName, `/${r.slug}`] as [string, string])] },

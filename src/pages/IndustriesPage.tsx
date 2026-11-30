@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { FaArrowRight } from 'react-icons/fa';
 import { RICH_LANDINGS } from '../content/richLandings';
 import CtaBanner from '../components/seo/CtaBanner';
+import FaqSection from '../components/seo/FaqSection';
+import { SERVICE_FAQS } from '../seo/faqs';
 import './AboutPage.css';
 
 /** Hub for industry pages (structure plan 24 Nov 2026). */
@@ -32,6 +34,19 @@ const IndustriesPage: React.FC = () => {
           ))}
         </div>
       </section>
+      <section className="aa-section">
+        <div className="aa-container">
+          <div className="aa-head aa-center reveal">
+            <h2 className="aa-h2">How we set up an industry virtual assistant</h2>
+          </div>
+          <ul className="about-list" style={{ maxWidth: 820, margin: '0 auto' }}>
+            <li><span><strong>Your tools first.</strong> The assistant works in the agency management system, practice software, CRM or accounting tool you already use, with their own login.</span></li>
+            <li><span><strong>Clear limits.</strong> Licensed or regulated work (quoting insurance, legal advice, signing tax returns) stays with your team; the assistant prepares, schedules and follows up.</span></li>
+            <li><span><strong>Busy seasons planned.</strong> Renewal periods, tax season and launches are planned ahead, with extra hours agreed in advance.</span></li>
+            <li><span><strong>Written processes.</strong> Each task is documented in the first week so quality stays consistent (see our <Link className="about-link" to="/blog/onboard-virtual-assistant-7-days">7-day onboarding plan</Link>).</span></li>
+          </ul>
+        </div>
+      </section>
       <section className="aa-section aa-section--soft">
         <div className="aa-container">
           <div className="aa-head aa-center">
@@ -45,6 +60,7 @@ const IndustriesPage: React.FC = () => {
           </div>
         </div>
       </section>
+      {SERVICE_FAQS['/industries'] && <FaqSection faqs={SERVICE_FAQS['/industries']} title="Industry Virtual Assistants: Common Questions" />}
       <CtaBanner />
     </>
   );

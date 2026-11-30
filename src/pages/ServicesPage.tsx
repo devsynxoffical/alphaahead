@@ -1,446 +1,105 @@
-import React, { useEffect, useState } from 'react';
-import { initialWidth } from '../utils/hydration';
+import React from 'react';
 import { Link } from 'react-router-dom';
+import {
+  FaArrowRight, FaUserTie, FaLaptop, FaUserClock, FaCalculator, FaKeyboard, FaGlobeAsia, FaCalendarCheck, FaHeadset, FaBullseye,
+} from 'react-icons/fa';
+import CtaBanner from '../components/seo/CtaBanner';
+import FaqSection from '../components/seo/FaqSection';
+import { SERVICE_FAQS } from '../seo/faqs';
+import './AboutPage.css';
 
-  const ServicesPage: React.FC = () => {
-  const [screenWidth, setScreenWidth] = useState<number>(initialWidth);
-  const isMobile = screenWidth < 768;
-  const isTablet = screenWidth >= 768 && screenWidth < 1024;
-  const headingFont = isMobile ? '1.5rem' : isTablet ? '2rem' : '2.5rem';
+interface Svc { path: string; name: string; text: string; icon: React.ReactNode }
 
-  useEffect(() => {
-    const handleResize = () => setScreenWidth(window.innerWidth);
-    handleResize();
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, []);
+const ASSISTANTS: Svc[] = [
+  { path: '/business-assistant', name: 'Executive Virtual Assistant', text: 'Inbox, calendar, travel, meeting prep and follow-ups for founders and executives.', icon: <FaUserTie /> },
+  { path: '/virtual-assistant', name: 'Virtual Assistant for Small Business', text: 'Admin, customer emails, CRM updates and research for small teams.', icon: <FaLaptop /> },
+  { path: '/personal-assistant', name: 'Personal Virtual Assistant', text: 'Calendar, travel, bookings and life admin for busy professionals.', icon: <FaUserClock /> },
+  { path: '/bookkeeping-virtual-assistant', name: 'Bookkeeping Virtual Assistant', text: 'QuickBooks Online and Xero entry and reconciliations, reviewed by your accountant.', icon: <FaCalculator /> },
+  { path: '/data-entry-virtual-assistant', name: 'Data Entry Virtual Assistant', text: 'CRM, spreadsheet, order and invoice entry, product listings and data cleanup.', icon: <FaKeyboard /> },
+  { path: '/hire-virtual-assistant-pakistan', name: 'Offshore Virtual Assistant (Pakistan)', text: 'A managed assistant from our Islamabad team with a US company contract.', icon: <FaGlobeAsia /> },
+];
 
-  return (
-    <>
-      {/* Our Services Header */}
-      <section style={{ background: '#DC520E', padding: '4rem 2rem', textAlign: 'center' }}>
-        <div style={{ maxWidth: 1200, margin: '0 auto' }}>
-          <h1 style={{ fontSize: headingFont, fontWeight: 700, color: '#fff', marginBottom: '1rem' }}>
-            Our Services
-          </h1>
-          <p style={{ fontSize: '1.1rem', lineHeight: 1.6, color: '#fff', maxWidth: 800, margin: '0 auto', opacity: 0.95 }}>
-            We provide tailored digital solutions, tech consulting, and marketing services to help your business thrive.
-          </p>
+const SALES: Svc[] = [
+  { path: '/appointment-setting', name: 'Appointment Setting Services', text: 'Leads followed up, qualified and booked as meetings on your calendar.', icon: <FaCalendarCheck /> },
+  { path: '/cold-calling', name: 'B2B Cold Calling Services', text: 'Trained callers working your scripts and lists during US business hours.', icon: <FaHeadset /> },
+  { path: '/lead-generation', name: 'Lead Generation Services', text: 'Targeted list building, outreach and qualification for your sales team.', icon: <FaBullseye /> },
+];
+
+const Grid: React.FC<{ items: Svc[] }> = ({ items }) => (
+  <div className="aa-grid">
+    {items.map((s, i) => (
+      <Link key={s.path} to={s.path} className={`aa-card reveal reveal-d${i % 4}`}>
+        <span className="aa-icon" aria-hidden="true">{s.icon}</span>
+        <h3 className="aa-card__title">{s.name}</h3>
+        <span className="aa-card__text">{s.text}</span>
+        <span className="aa-card__link">Learn more <FaArrowRight aria-hidden="true" /></span>
+      </Link>
+    ))}
+  </div>
+);
+
+/** Services hub: every core service, grouped, with keyword anchors (on-page plan 30 Nov 2026). */
+const ServicesPage: React.FC = () => (
+  <>
+    <section className="about-hero">
+      <div className="aa-container about-hero__inner">
+        <p className="aa-eyebrow" style={{ color: '#ffb48c' }}>Services</p>
+        <h1>Virtual Assistant and Sales Support Services</h1>
+        <p className="about-hero__lead">
+          Alpha Ahead provides dedicated, managed assistants for founders, executives and small teams in the US and UAE: executive and
+          administrative support, bookkeeping and data entry, plus appointment setting and B2B cold calling. Every assistant works your US
+          (EST/PST) or UAE business hours, inside your own tools.
+        </p>
+      </div>
+    </section>
+
+    <section className="aa-section">
+      <div className="aa-container">
+        <div className="aa-head aa-center reveal">
+          <p className="aa-eyebrow">Assistants</p>
+          <h2 className="aa-h2">Virtual Assistant Services</h2>
+          <p className="aa-lead">One dedicated assistant for your time, your team or a specific function.</p>
         </div>
-      </section>
+        <Grid items={ASSISTANTS} />
+      </div>
+    </section>
 
-      {/* Services Grid */}
-      <section style={{ background: '#f9f9f9', padding: '4rem 2rem' }}>
-        <div style={{ maxWidth: 1200, margin: '0 auto' }}>
-          
-          {/* Virtual Assistant Services */}
-          <div style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: '3rem',
-            marginBottom: '4rem',
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)'
-          }}>
-            <div style={{ flex: '1 1 400px', display: 'flex', justifyContent: 'center' }}>
-              <div style={{
-                width: '100%',
-                maxWidth: isMobile ? '100%' : isTablet ? '450px' : '500px',
-                height: isMobile ? '250px' : isTablet ? '350px' : '400px',
-                background: 'url("/Services/Virtual Assistant.jpg") center/cover',
-                borderRadius: '16px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                position: 'relative',
-                overflow: 'hidden',
-                boxShadow: '0 8px 25px rgba(0,0,0,0.15)'
-              }}>
-              </div>
-            </div>
-            <div style={{ flex: '1 1 500px', maxWidth: 600 }}>
-
-              <h2 style={{
-                fontSize: '2.5rem',
-                fontWeight: 700,
-                color: '#333',
-                marginBottom: '1.5rem'
-              }}>
-                Virtual Assistant Services
-              </h2>
-              <p style={{
-                fontSize: '1.1rem',
-                lineHeight: 1.7,
-                color: '#666',
-                marginBottom: '2rem',
-                textAlign: 'justify'
-              }}>
-                Free up your time and scale smarter with dedicated virtual assistants. Our trained remote teams specialize in lead intake, CRM management, calendar coordination, and administrative support, bringing efficiency and cost-effectiveness to your business operations.
-              </p>
-              <Link
-                to="/virtual-assistant"
-                style={{
-                  background: '#8B5CF6',
-                  color: '#fff',
-                  padding: '1rem 2rem',
-                  border: 'none',
-                  borderRadius: '8px',
-                  fontSize: '1rem',
-                  fontWeight: 600,
-                  cursor: 'pointer',
-                  textDecoration: 'none',
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.5rem',
-                  transition: 'background 0.3s ease'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.background = '#7C3AED';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.background = '#8B5CF6';
-                }}
-              >
-                Explore VA Solutions
-              </Link>
-            </div>
-          </div>
-
-          {/* Cold Calling Services */}
-          <div style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: '3rem',
-            marginBottom: '4rem',
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)'
-          }}>
-            <div style={{ flex: '1 1 500px', maxWidth: 600, order: isMobile ? 2 : 1 }}>
-              <h2 style={{
-                fontSize: '2.5rem',
-                fontWeight: 700,
-                color: '#333',
-                marginBottom: '1.5rem'
-              }}>
-                Cold Calling Services
-              </h2>
-              <p style={{
-                fontSize: '1.1rem',
-                lineHeight: 1.7,
-                color: '#666',
-                marginBottom: '2rem',
-                textAlign: 'justify'
-              }}>
-                Professional cold calling services to expand your business reach and generate qualified leads. Our experienced team specializes in targeted outreach campaigns that deliver results and help you connect with potential customers effectively.
-              </p>
-              <Link
-                to="/cold-calling"
-                style={{
-                  background: '#3B82F6',
-                  color: '#fff',
-                  padding: '1rem 2rem',
-                  border: 'none',
-                  borderRadius: '8px',
-                  fontSize: '1rem',
-                  fontWeight: 600,
-                  cursor: 'pointer',
-                  textDecoration: 'none',
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.5rem',
-                  transition: 'background 0.3s ease'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.background = '#2563EB';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.background = '#3B82F6';
-                }}
-              >
-                Explore Cold Calling Solutions
-              </Link>
-            </div>
-            <div style={{ flex: '1 1 400px', display: 'flex', justifyContent: 'center', order: isMobile ? 1 : 2 }}>
-              <div style={{
-                width: '100%',
-                maxWidth: isMobile ? '100%' : isTablet ? '450px' : '500px',
-                height: isMobile ? '250px' : isTablet ? '350px' : '400px',
-                background: 'url("/cCalling.avif") center/cover',
-                borderRadius: '16px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                position: 'relative',
-                overflow: 'hidden',
-                boxShadow: '0 8px 25px rgba(0,0,0,0.15)'
-              }}>
-              </div>
-            </div>
-          </div>
-
-          {/* Personal Assistance Services */}
-          <div style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: '3rem',
-            marginBottom: '4rem',
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)'
-          }}>
-            <div style={{ flex: '1 1 400px', display: 'flex', justifyContent: 'center' }}>
-              <div style={{
-                width: '100%',
-                maxWidth: isMobile ? '100%' : isTablet ? '450px' : '500px',
-                height: isMobile ? '250px' : isTablet ? '350px' : '400px',
-                background: 'url("/PAS.jpg") center/cover',
-                borderRadius: '16px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                position: 'relative',
-                overflow: 'hidden',
-                boxShadow: '0 8px 25px rgba(0,0,0,0.15)'
-              }}>
-              </div>
-            </div>
-            <div style={{ flex: '1 1 500px', maxWidth: 600 }}>
-              <h2 style={{
-                fontSize: '2.5rem',
-                fontWeight: 700,
-                color: '#333',
-                marginBottom: '1.5rem'
-              }}>
-                Personal Assistance Services
-              </h2>
-              <p style={{
-                fontSize: '1.1rem',
-                lineHeight: 1.7,
-                color: '#666',
-                marginBottom: '2rem',
-                textAlign: 'justify'
-              }}>
-                Comprehensive personal assistance services to help you manage your daily tasks and business operations efficiently. Our dedicated assistants provide support with scheduling, research, data entry, and administrative tasks to keep you focused on what matters most.
-              </p>
-              <Link
-                to="/personal-assistant"
-                style={{
-                  background: '#10B981',
-                  color: '#fff',
-                  padding: '1rem 2rem',
-                  border: 'none',
-                  borderRadius: '8px',
-                  fontSize: '1rem',
-                  fontWeight: 600,
-                  cursor: 'pointer',
-                  textDecoration: 'none',
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.5rem',
-                  transition: 'background 0.3s ease'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.background = '#059669';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.background = '#10B981';
-                }}
-              >
-                Explore Personal Assistance
-              </Link>
-            </div>
-          </div>
-
-          {/* Virtual Business Assistant */}
-          <div style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: '3rem',
-            marginBottom: '4rem',
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)'
-          }}>
-            <div style={{ flex: '1 1 500px', maxWidth: 600, order: isMobile ? 2 : 1 }}>
-              <div style={{
-                width: '4px',
-                height: '40px',
-                background: '#333',
-                marginBottom: '1rem'
-              }} />
-              <h2 style={{
-                fontSize: '2.5rem',
-                fontWeight: 700,
-                color: '#333',
-                marginBottom: '1.5rem'
-              }}>
-                Virtual Business Assistant
-              </h2>
-              <p style={{
-                fontSize: '1.1rem',
-                lineHeight: 1.7,
-                color: '#666',
-                marginBottom: '2rem',
-                textAlign: 'justify'
-              }}>
-                Professional virtual business assistants to streamline your operations and boost productivity. Our skilled team handles complex business tasks, project management, client communication, and strategic support to help your business grow efficiently.
-              </p>
-              <Link
-                to="/business-assistant"
-                style={{
-                  background: '#F59E0B',
-                  color: '#fff',
-                  padding: '1rem 2rem',
-                  border: 'none',
-                  borderRadius: '8px',
-                  fontSize: '1rem',
-                  fontWeight: 600,
-                  cursor: 'pointer',
-                  textDecoration: 'none',
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.5rem',
-                  transition: 'background 0.3s ease'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.background = '#D97706';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.background = '#F59E0B';
-                }}
-              >
-                Explore Business Assistant Solutions
-              </Link>
-            </div>
-            <div style={{ flex: '1 1 400px', display: 'flex', justifyContent: 'center', order: isMobile ? 1 : 2 }}>
-              <div style={{
-                width: '100%',
-                maxWidth: isMobile ? '100%' : isTablet ? '450px' : '500px',
-                height: isMobile ? '250px' : isTablet ? '350px' : '400px',
-                background: 'url("/Services/Lead Gen.jpg") center/cover',
-                borderRadius: '16px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                position: 'relative',
-                overflow: 'hidden',
-                boxShadow: '0 8px 25px rgba(0,0,0,0.15)'
-              }}>
-              </div>
-            </div>
-          </div>
-
-          {/* Lead Generation */}
-          <div style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: '3rem',
-            marginBottom: '4rem',
-            background: '#fff',
-            borderRadius: '16px',
-            padding: '3rem',
-            boxShadow: '0 8px 30px rgba(0,0,0,0.1)'
-          }}>
-            <div style={{ flex: '1 1 500px', maxWidth: 600, order: isMobile ? 2 : 1 }}>
-              <div style={{
-                width: '4px',
-                height: '40px',
-                background: '#333',
-                marginBottom: '1rem'
-              }} />
-              <h2 style={{
-                fontSize: '2.5rem',
-                fontWeight: 700,
-                color: '#333',
-                marginBottom: '1.5rem'
-              }}>
-                Lead Generation
-              </h2>
-              <p style={{
-                fontSize: '1.1rem',
-                lineHeight: 1.7,
-                color: '#666',
-                marginBottom: '2rem',
-                textAlign: 'justify'
-              }}>
-                Fuel your pipeline with qualified, conversion-ready leads. We specialize in creating high-quality lead generation strategies for any industry, employing data-driven insights and advanced tools to develop campaigns that effectively capture and nurture prospects.
-              </p>
-              <Link
-                to="/lead-generation"
-                style={{
-                  background: '#8B5CF6',
-                  color: '#fff',
-                  padding: '1rem 2rem',
-                  border: 'none',
-                  borderRadius: '8px',
-                  fontSize: '1rem',
-                  fontWeight: 600,
-                  cursor: 'pointer',
-                  textDecoration: 'none',
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.5rem',
-                  transition: 'background 0.3s ease'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.background = '#7C3AED';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.background = '#8B5CF6';
-                }}
-              >
-                Grow with Lead Gen
-              </Link>
-            </div>
-            <div style={{ flex: '1 1 400px', display: 'flex', justifyContent: 'center', order: isMobile ? 1 : 2 }}>
-              <div style={{
-                width: '100%',
-                maxWidth: isMobile ? '100%' : isTablet ? '450px' : '500px',
-                height: isMobile ? '250px' : isTablet ? '350px' : '400px',
-                background: 'url("/leadG.jpg") center/cover',
-                borderRadius: '16px',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                position: 'relative',
-                overflow: 'hidden',
-                boxShadow: '0 8px 25px rgba(0,0,0,0.15)'
-              }}>
-              </div>
-            </div>
-          </div>
-
-          {/* Other services (merged 23 Nov 2026) */}
-          <div style={{ background: '#fff', borderRadius: '16px', padding: isMobile ? '2rem 1.5rem' : '3rem', boxShadow: '0 8px 30px rgba(0,0,0,0.1)', marginBottom: '4rem' }}>
-            <h2 style={{ fontSize: headingFont, fontWeight: 700, color: '#333', marginBottom: '1rem' }}>Other Services</h2>
-            <p style={{ fontSize: '1.1rem', lineHeight: 1.7, color: '#666', marginBottom: '1.5rem' }}>
-              We also run SEO, web development, digital marketing, graphic design, video editing and remote IT support for our clients.
-            </p>
-            <Link to="/other-services" style={{ background: '#DC520E', color: '#fff', padding: '1rem 2rem', borderRadius: '8px', fontSize: '1rem', fontWeight: 600, textDecoration: 'none', display: 'inline-flex' }}>
-              See other services
-            </Link>
-          </div>
-
+    <section className="aa-section aa-section--soft">
+      <div className="aa-container">
+        <div className="aa-head aa-center reveal">
+          <p className="aa-eyebrow">Sales support</p>
+          <h2 className="aa-h2">Appointment Setting, Cold Calling and Lead Generation</h2>
+          <p className="aa-lead">Callers and setters who fill your sales calendar with qualified meetings.</p>
         </div>
-      </section>
-    </>
-  );
-};
+        <Grid items={SALES} />
+      </div>
+    </section>
+
+    <section className="aa-section">
+      <div className="aa-container">
+        <div className="aa-head aa-center reveal">
+          <h2 className="aa-h2">How to choose the right service</h2>
+        </div>
+        <ul className="about-list" style={{ maxWidth: 820, margin: '0 auto' }}>
+          <li><span><strong>Your own time is the bottleneck:</strong> start with an <Link className="about-link" to="/business-assistant">executive virtual assistant</Link> for inbox, calendar and follow-ups.</span></li>
+          <li><span><strong>Admin is spread across the team:</strong> a <Link className="about-link" to="/virtual-assistant">virtual assistant for small business</Link> covers email, CRM and research.</span></li>
+          <li><span><strong>The books or records are behind:</strong> a <Link className="about-link" to="/bookkeeping-virtual-assistant">bookkeeping</Link> or <Link className="about-link" to="/data-entry-virtual-assistant">data entry</Link> assistant catches up and keeps them current.</span></li>
+          <li><span><strong>You need more sales meetings:</strong> <Link className="about-link" to="/appointment-setting">appointment setting</Link> for warm leads, <Link className="about-link" to="/cold-calling">B2B cold calling</Link> for new prospects.</span></li>
+          <li><span><strong>You work in a specific industry:</strong> see our pages for <Link className="about-link" to="/industries">insurance agents, startups, coaches, lawyers and accountants</Link>.</span></li>
+        </ul>
+        <p className="aa-center" style={{ marginTop: '2rem' }}>
+          UAE businesses: <Link className="about-link" to="/virtual-assistant-dubai">virtual assistant services in Dubai</Link> and{' '}
+          <Link className="about-link" to="/real-estate-virtual-assistant-dubai">real estate virtual assistants for Dubai brokers</Link>.
+          Also available: <Link className="about-link" to="/other-services">web, design and IT services</Link>. US real estate teams:{' '}
+          <a className="about-link" href="https://zingoassist.us/">Zingo Assist</a>. Medical practices:{' '}
+          <a className="about-link" href="https://alphamediassist.com/">Alpha Medi Assist</a>.
+        </p>
+      </div>
+    </section>
+
+    {SERVICE_FAQS['/services'] && <FaqSection faqs={SERVICE_FAQS['/services']} title="Services: Common Questions" />}
+    <CtaBanner />
+  </>
+);
 
 export default ServicesPage;

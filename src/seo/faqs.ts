@@ -2,6 +2,36 @@ import { Faq } from '../content/types';
 
 // Visible FAQ blocks + FAQPage schema per page path. Filled from keyword research.
 export const SERVICE_FAQS: Record<string, Faq[]> = {
+  "/industries": [
+    {
+      q: "Which industries do your virtual assistants support?",
+      a: "Insurance agencies, startups and entrepreneurs, coaches and consultants, law firms and accounting firms, plus general small businesses. US real estate is served by our sister brand Zingo Assist and medical practices by Alpha Medi Assist.",
+    },
+    {
+      q: "Can a virtual assistant do licensed work in my industry?",
+      a: "No. Licensed work such as quoting or binding insurance, giving legal advice or preparing tax returns stays with your licensed team. The assistant handles the admin around it: scheduling, documents, data entry and follow-ups.",
+    },
+    {
+      q: "Do industry assistants know my software?",
+      a: "We match assistants to the tools you use and document your processes in the first week. Tell us your agency management system, practice software or CRM on the discovery call.",
+    },
+  ],
+
+  "/services": [
+    {
+      q: "What services does Alpha Ahead offer?",
+      a: "Dedicated virtual assistants (executive, small business, personal, bookkeeping, data entry and offshore assistants from Pakistan) and sales support (appointment setting, B2B cold calling and lead generation) for US and UAE businesses.",
+    },
+    {
+      q: "Can one assistant cover more than one service?",
+      a: "Yes. Many small teams start with one assistant who covers inbox and calendar plus CRM or data entry, then add bookkeeping or a second assistant as the work grows.",
+    },
+    {
+      q: "Which service should I start with?",
+      a: "If your own time is the bottleneck, start with an [executive virtual assistant](/business-assistant). If you need more sales meetings, start with [appointment setting](/appointment-setting). If the books are behind, start with a [bookkeeping virtual assistant](/bookkeeping-virtual-assistant).",
+    },
+  ],
+
   "/about": [
     {
       q: "Who founded Alpha Ahead LLC?",

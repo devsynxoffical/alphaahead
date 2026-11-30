@@ -331,7 +331,8 @@ export const RICH_LANDINGS: RichLanding[] = [
       ["Executive virtual assistant", "/business-assistant"],
       ["Virtual assistant services", "/virtual-assistant"],
       ["Bookkeeping VA checklist", "/blog/bookkeeping-virtual-assistant-checklist"],
-      ["Offshore virtual assistant", "/hire-virtual-assistant-pakistan"],
+      ["Bookkeeping VA vs accountant", "/blog/bookkeeping-virtual-assistant-vs-accountant"],
+      ["Data entry virtual assistant", "/data-entry-virtual-assistant"],
       ["Contact us", "/contact"],
     ],
   },
@@ -691,7 +692,7 @@ export const RICH_LANDINGS: RichLanding[] = [
     servicePath: "/business-assistant",
     serviceName: "Executive Virtual Assistant",
     primaryKeyword: "executive virtual assistant",
-    metaTitle: "Executive & Virtual Business Assistant | Alpha Ahead",
+    metaTitle: "Executive Virtual Assistant | Virtual Business Assistant",
     metaDescription:
       "A dedicated executive virtual assistant for founders and executives: inbox, calendar, travel, meeting prep and follow-ups, on US or UAE hours.",
     datePublished: "2026-11-27",

@@ -526,6 +526,8 @@ export const INDUSTRY_PAGES: RichLanding[] = [
     related: [
       ['Bookkeeping virtual assistant', '/bookkeeping-virtual-assistant'],
       ['Bookkeeping VA checklist', '/blog/bookkeeping-virtual-assistant-checklist'],
+      ['Bookkeeping VA vs accountant', '/blog/bookkeeping-virtual-assistant-vs-accountant'],
+      ['Data entry virtual assistant', '/data-entry-virtual-assistant'],
       ...RELATED_INDUSTRIES('/virtual-assistant-for-accountants'),
       ['Virtual assistant cost', '/blog/virtual-assistant-cost'],
       ['All industries', '/industries'],
