@@ -10,7 +10,10 @@ Updated: 30 Nov 2026 (landing-page update, C60-C62). Every SEO run and every upd
 - AEO/GEO: Organization/Service/FAQ schema, llms.txt, llms-full.txt
 - Keyword research, competitor analysis, directory listing kit (seo-reports/directory-kit.md)
 
-## Remaining (automatic, no owner action)
+## Automation
+- PAUSED by the owner on 30 Nov 2026: 12-hour monitor, daily post, 7 Dec and 4 Jan runs are all disabled. Nothing runs automatically until the owner asks to resume.
+
+## Remaining (paused, was automatic)
 - Daily post: 20 topics left in RUNBOOK section 0f queue (one per day)
 - Ranking tuning from GSC data, twice a day (needs 3 to 8 weeks of data)
 
