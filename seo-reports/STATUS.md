@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 30 Nov 2026. Every SEO run and every update to the owner must refresh this file.
+Updated: 30 Nov 2026 (12:50 UTC run). Every SEO run and every update to the owner must refresh this file.
 
 ## Done
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
@@ -28,4 +28,4 @@ Updated: 30 Nov 2026. Every SEO run and every update to the owner must refresh t
      /blog/cold-calling-vs-cold-email, /blog/executive-assistant-vs-personal-assistant, /blog/virtual-assistant-vs-freelancer-vs-employee,
      /blog/how-many-hours-virtual-assistant, /blog/virtual-assistant-sop-template, /blog/virtual-assistant-interview-questions
 4. Daily after that: do the "Owner action" list at the bottom of the newest report in seo-reports/
-5. Check-in around 14 Dec: compare Search Console impressions with 636 (30 Nov)
+5. Check-in around 14 Dec: compare Search Console impressions with 712 (10-30 Nov; record day 116 on 29 Nov). /about indexed 30 Nov.

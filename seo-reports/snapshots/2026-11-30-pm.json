@@ -1,0 +1,14 @@
+{
+  "taken": "2026-11-30T12:50Z",
+  "fresh_2026-11-10..30": { "clicks": 16, "impressions": 712, "by_date": { "2026-11-16": [2, 4, 3.0], "2026-11-17": [1, 3, 12.0], "2026-11-18": [0, 8, 37.9], "2026-11-19": [0, 29, 28.7], "2026-11-20": [0, 27, 22.7], "2026-11-21": [1, 21, 19.6], "2026-11-22": [2, 31, 10.4], "2026-11-23": [4, 51, 16.0], "2026-11-24": [0, 44, 17.9], "2026-11-25": [2, 99, 22.4], "2026-11-26": [1, 93, 22.8], "2026-11-27": [0, 92, 18.4], "2026-11-28": [1, 92, 28.8], "2026-11-29": [2, 116, 34.2] } },
+  "new_queries": { "virtual assistant solutions for startups": [4, 64.8], "virtual assistant solutions for accountants": [2, 66.5], "accounting virtual assistant": [5, 69.6] },
+  "index_status_checked_this_run": {
+    "/about": "INDEXED (crawled 30 Nov 05:40) - first time since relaunch",
+    "/blog/startup-virtual-assistant-tasks": "Indexed (30 Nov 07:29, ~14 h after publish)",
+    "/virtual-assistant": "Indexed; last crawl 18 Nov (owner requested indexing 30 Nov)",
+    "/appointment-setting": "Indexed; last crawl 21 Nov"
+  },
+  "other_session_30_nov": "C56 services hub + industries, C57 accountants wording, C58 VA cost calculator, C59 eight posts, CLAUDE.md owner rule (Remaining + Next steps), STATUS.md",
+  "deploy": "run #48 success (b52d339)",
+  "changes_this_run": []
+}
