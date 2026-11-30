@@ -441,7 +441,7 @@ export const INDUSTRY_PAGES: RichLanding[] = [
     metaDescription:
       'Virtual assistants for accountants, CPAs and CPA firms: client document collection, bookkeeping data entry, scheduling and tax season support.',
     datePublished: '2026-11-24',
-    dateModified: '2026-11-29',
+    dateModified: '2026-11-30',
     hero: {
       eyebrow: 'Support for accounting firms',
       title: 'Virtual Assistants for Accountants and CPA Firms',
@@ -467,7 +467,7 @@ export const INDUSTRY_PAGES: RichLanding[] = [
       ],
     },
     solution: {
-      title: 'Volume work off your accountants',
+      title: 'Virtual staff for accounting firms',
       paragraphs: [
         'Your assistant handles document collection, organization and data entry so your team spends its time on review and advice. For day-to-day client bookkeeping, our [bookkeeping virtual assistants](/bookkeeping-virtual-assistant) work in QuickBooks Online or Xero under your review.',
         'Roles are kept clear: the assistant does not sign returns, give tax advice or take responsibility for filings. Anyone who prepares or assists in preparing federal tax returns for pay needs an IRS PTIN ([IRS PTIN requirements](https://www.irs.gov/tax-professionals/ptin-requirements-for-tax-return-preparers)); we agree with you which tasks each assistant may do. This is not tax or legal advice.',
@@ -484,7 +484,7 @@ export const INDUSTRY_PAGES: RichLanding[] = [
       { icon: 'shield', title: 'Secure access', text: 'Individual logins, limited permissions and two-factor authentication.' },
     ],
     tabs: {
-      title: 'What an accounting VA does',
+      title: 'What a virtual accounting assistant does',
       intro: 'Support around your review and advisory work.',
       items: [
         { label: 'Clients', heading: 'Client admin', points: ['Document request and reminder emails', 'Portal and folder organization', 'Engagement letters and signatures', 'Status update emails'] },
@@ -520,7 +520,8 @@ export const INDUSTRY_PAGES: RichLanding[] = [
       { q: 'Can a virtual assistant prepare tax returns?', a: 'Return preparation and sign-off stay with your credentialed team. Anyone who prepares or assists in preparing federal returns for pay needs an IRS PTIN, so we agree with you exactly which tasks the assistant handles.' },
       { q: 'Which software can the assistant use?', a: 'QuickBooks Online and Xero for bookkeeping, plus the practice management, portal and email tools you already use, each with their own login.' },
       { q: 'Do you provide virtual assistants for solo CPAs?', a: 'Yes. A solo CPA or small practice can start with a part-time assistant for client reminders, document collection, scheduling and bookkeeping data entry, then add hours in busy season. For bookkeeping-only support, see our [bookkeeping virtual assistant](/bookkeeping-virtual-assistant) service.' },
-      { q: 'Can we add hours for tax season?', a: 'Yes. Many firms keep a steady base of hours and add more during busy season.' },
+      { q: 'What is a virtual accounting assistant (accounting VA)?', a: 'A virtual accounting assistant is a remote assistant who supports an accountant or accounting firm with client document collection, bookkeeping data entry, reconciliation prep, scheduling and engagement admin. Review, tax advice and signing returns stay with your accountants.' },
+      { q: 'Can you provide virtual staff for accounting firms in tax season?', a: 'Yes. Many firms keep a steady base of hours with the same assistant all year and add hours during busy season, so the person who helps in tax season already knows your clients and processes.' },
       { q: 'How much does a virtual assistant for accountants cost?', a: 'It depends on hours and tasks. [Contact us](/contact) or use the form on this page for a quote, and see our [virtual assistant cost guide](/blog/virtual-assistant-cost).' },
     ],
     related: [
