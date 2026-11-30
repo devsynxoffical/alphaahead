@@ -2,6 +2,21 @@ import { Faq } from '../content/types';
 
 // Visible FAQ blocks + FAQPage schema per page path. Filled from keyword research.
 export const SERVICE_FAQS: Record<string, Faq[]> = {
+  "/virtual-assistant-cost-calculator": [
+    {
+      q: "How much does an in-house administrative assistant cost per year?",
+      a: "At the US median wage of $22.82 per hour (BLS, May 2024), a full-time assistant earns about $47,460 a year before benefits. Benefits were 29.7% of total compensation for private employers in March 2025, which adds roughly $20,000, before equipment, software and office costs.",
+    },
+    {
+      q: "How much does a virtual assistant cost per hour?",
+      a: "Upwork lists a median of $10 to $20 per hour for freelance virtual assistants. Managed agencies, specialist roles and US-based assistants usually cost more. Our [virtual assistant cost guide](/blog/virtual-assistant-cost) compares the options.",
+    },
+    {
+      q: "Is a virtual assistant cheaper than hiring in-house?",
+      a: "For the same hours it usually is, because you pay for working hours only and avoid benefits, equipment and office space. Use the calculator with your own quotes, and weigh in the management time and onboarding either option needs.",
+    },
+  ],
+
   "/industries": [
     {
       q: "Which industries do your virtual assistants support?",

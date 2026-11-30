@@ -5,6 +5,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import Header from './components/Header';
 import HomePage from './pages/HomePage';
 import useReveal from './hooks/useReveal';
+import CostCalculatorPage from './pages/CostCalculatorPage';
 import ServicesPage from './pages/ServicesPage';
 import ProjectPage from './pages/ProjectPage';
 import Clients from './pages/Clients';
@@ -76,6 +77,7 @@ function App() {
           <Route path="/sitemap" element={<SitemapPage />} />
           <Route path="/industries" element={<IndustriesPage />} />
           <Route path="/services" element={<ServicesPage />} />
+          <Route path="/virtual-assistant-cost-calculator" element={<CostCalculatorPage />} />
           <Route path="/projects" element={<ProjectPage />} />
           <Route path="/clients" element={<Clients />} />
           <Route path="/team" element={<OurTeam />} />

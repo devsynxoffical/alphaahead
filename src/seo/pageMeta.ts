@@ -50,6 +50,13 @@ export const PAGE_META: Record<string, PageMeta> = {
     type: 'about',
     breadcrumb: 'About Us',
   },
+  '/virtual-assistant-cost-calculator': {
+    title: 'Virtual Assistant Cost Calculator: In-House vs VA',
+    description:
+      'Free calculator: compare the yearly cost of an in-house assistant (wages plus benefits) with a virtual assistant for the same hours, using BLS data.',
+    type: 'page',
+    breadcrumb: 'VA Cost Calculator',
+  },
   '/services': {
     title: 'Virtual Assistant & Sales Support Services | Alpha Ahead',
     description:

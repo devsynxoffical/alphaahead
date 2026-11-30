@@ -88,6 +88,7 @@ const ServicesPage: React.FC = () => (
           <li><span><strong>You work in a specific industry:</strong> see our pages for <Link className="about-link" to="/industries">insurance agents, startups, coaches, lawyers and accountants</Link>.</span></li>
         </ul>
         <p className="aa-center" style={{ marginTop: '2rem' }}>
+          Comparing costs? Try our <Link className="about-link" to="/virtual-assistant-cost-calculator">virtual assistant cost calculator</Link>.{' '}
           UAE businesses: <Link className="about-link" to="/virtual-assistant-dubai">virtual assistant services in Dubai</Link> and{' '}
           <Link className="about-link" to="/real-estate-virtual-assistant-dubai">real estate virtual assistants for Dubai brokers</Link>.
           Also available: <Link className="about-link" to="/other-services">web, design and IT services</Link>. US real estate teams:{' '}

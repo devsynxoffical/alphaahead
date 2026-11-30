@@ -916,7 +916,7 @@ export const BLOG_PART_2: Article[] = [
           "Philippines: the Metro Manila (NCR) minimum wage for non-agricultural workers is PHP 755 per day from 26 September 2026 under Wage Order NCR-28 ([GMA News, DOLE announcement](https://www.gmanetwork.com/news/money/economy/1003769/dole-p60-wage-hike-in-ncr-takes-effect-sept-26/story/)). Other regions set their own, mostly lower, rates.",
           "Pakistan: the Islamabad Capital Territory minimum wage is PKR 40,700 per month from 1 July 2026 ([WageIndicator](https://wageindicator.org/ai/work/minimum-wage/updates/2026/minimum-wage-increased-in-islamabad-pakistan-from-01-july-2026-august-20-2026/)).",
           "What you pay a VA is usually well above these floors: experienced, English-fluent assistants serving US or UAE clients command more, and agencies add vetting, supervision and cover on top.",
-          "For a like-for-like number, compare a freelance marketplace rate (Upwork's median for VAs is $10 to $20 per hour) against quotes from agencies for the same task list and hours.",
+          "For a like-for-like number, compare a freelance marketplace rate (Upwork's median for VAs is $10 to $20 per hour) against quotes from agencies for the same task list and hours. Our free [virtual assistant cost calculator](/virtual-assistant-cost-calculator) compares an in-house hire with a VA for your hours.",
         ],
       },
       {
