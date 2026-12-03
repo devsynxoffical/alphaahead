@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 3 Dec 2026 (new post C63). Every SEO run and every update to the owner must refresh this file.
+Updated: 3 Dec 2026 (new post C63, /virtual-assistant redesign C64). Every SEO run and every update to the owner must refresh this file.
 
 ## Done
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
@@ -22,6 +22,7 @@ Updated: 3 Dec 2026 (new post C63). Every SEO run and every update to the owner 
 - In progress: Crunchbase. Then: LinkedIn refresh, GoodFirms, DesignRush, Trustpilot, Outsource Accelerator, TechBehemoths (kit: seo-reports/directory-kit.md)
 
 ## Design note (3 Dec)
+- /virtual-assistant redesigned with two unique images, benefits and who-we-help cards (C64). Other service pages (/personal-assistant, /business-assistant etc.) still use the old text-only layout; same treatment possible on request.
 - 22 older posts share 8 stock images (teamwork.webp and Virtual Assistant.jpg on 4 posts each). New posts get their own designed image; older posts can be given unique images one by one if the owner wants.
 
 ## Remaining (blocked, needs management facts)
