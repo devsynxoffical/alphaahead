@@ -1,0 +1,68 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 860px; overflow: hidden; background: transparent; }
+  body { font-family: "Segoe UI", Arial, sans-serif; position: relative; }
+  .win { position: absolute; left: 40px; top: 70px; width: 900px; height: 600px; background: #fff; border-radius: 26px;
+    box-shadow: 0 50px 100px rgba(0,0,0,.45); overflow: hidden; }
+  .bar { height: 58px; background: #f2f4f8; display: flex; align-items: center; gap: 10px; padding: 0 24px; border-bottom: 1px solid #e6e9ef; }
+  .bar i { width: 14px; height: 14px; border-radius: 50%; display: block; }
+  .bar span { margin-left: 18px; font-size: 18px; color: #6b7487; font-weight: 600; }
+  .body { display: flex; height: 542px; }
+  .side { width: 210px; background: #0f1f3a; padding: 28px 22px; color: #9fb0d0; font-size: 18px; }
+  .side b { display: block; color: #fff; font-size: 20px; margin-bottom: 26px; }
+  .side p { padding: 12px 14px; border-radius: 10px; margin-bottom: 6px; }
+  .side p.on { background: rgba(220,82,14,.2); color: #ffb27a; font-weight: 700; }
+  .main { flex: 1; padding: 30px 34px; color: #1f2430; }
+  .main h3 { font-size: 26px; color: #0f1f3a; font-weight: 800; }
+  .main .date { font-size: 17px; color: #6b7487; margin-top: 4px; }
+  .stats { display: flex; gap: 16px; margin: 24px 0 22px; }
+  .stat { flex: 1; border-radius: 16px; padding: 18px; background: #f7f8fa; border: 1px solid #eceff4; }
+  .stat b { display: block; font-size: 34px; color: #0f1f3a; }
+  .stat span { font-size: 16px; color: #6b7487; font-weight: 600; }
+  .stat.hot { background: #fdeee6; border-color: #f8d5c1; } .stat.hot b { color: #DC520E; }
+  .task { display: flex; align-items: center; gap: 16px; padding: 15px 0; border-top: 1px solid #eef0f4; font-size: 19px; font-weight: 600; }
+  .task small { margin-left: auto; font-size: 15px; font-weight: 700; padding: 6px 14px; border-radius: 20px; }
+  .done { background: #e7f6ee; color: #1d7a4a; } .prog { background: #fdeee6; color: #b2420b; }
+  .chk { flex: 0 0 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+  .chk.y { background: #16a34a; } .chk.n { border: 3px solid #DC520E; }
+  .chk svg { width: 17px; height: 17px; }
+  .chat { position: absolute; right: 20px; top: 20px; width: 360px; background: #fff; border-radius: 22px; padding: 22px;
+    box-shadow: 0 30px 70px rgba(0,0,0,.4); }
+  .who { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .av { width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg,#ff8a3d,#DC520E); color: #fff;
+    font-weight: 800; font-size: 20px; display: flex; align-items: center; justify-content: center; }
+  .who b { font-size: 19px; color: #0f1f3a; display: block; } .who small { font-size: 15px; color: #16a34a; font-weight: 600; }
+  .msg { background: #f2f4f8; border-radius: 16px 16px 16px 4px; padding: 14px 16px; font-size: 17px; color: #1f2430; line-height: 1.4; }
+  .cal { position: absolute; right: 40px; bottom: 30px; width: 330px; background: #0f1f3a; color: #fff; border-radius: 22px; padding: 22px 24px;
+    box-shadow: 0 30px 70px rgba(0,0,0,.45); border: 1px solid rgba(255,255,255,.12); }
+  .cal p { font-size: 16px; color: #9fb0d0; font-weight: 600; }
+  .cal b { display: block; font-size: 22px; margin-top: 6px; }
+  .cal .tm { display: inline-block; margin-top: 12px; background: #DC520E; border-radius: 10px; padding: 6px 14px; font-size: 16px; font-weight: 700; }
+</style></head>
+<body>
+  <div class="win">
+    <div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>Assistant workspace</span></div>
+    <div class="body">
+      <div class="side"><b>Alpha Ahead</b><p class="on">Today</p><p>Inbox</p><p>Calendar</p><p>CRM</p><p>Invoices</p><p>Reports</p></div>
+      <div class="main">
+        <h3>Today's handoffs</h3><p class="date">Example day with a virtual assistant</p>
+        <div class="stats">
+          <div class="stat hot"><b>0</b><span>Unread emails</span></div>
+          <div class="stat"><b>4</b><span>Calls booked</span></div>
+          <div class="stat"><b>12</b><span>Leads followed up</span></div>
+        </div>
+        <div class="task"><span class="chk y"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Inbox sorted, replies drafted<small class="done">Done</small></div>
+        <div class="task"><span class="chk y"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>CRM updated after yesterday's calls<small class="done">Done</small></div>
+        <div class="task"><span class="chk y"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Invoices sent, reminders scheduled<small class="done">Done</small></div>
+        <div class="task"><span class="chk n"></span>End-of-day report<small class="prog">5:30 PM</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="chat">
+    <div class="who"><span class="av">VA</span><div><b>Your assistant</b><small>● Online, your time zone</small></div></div>
+    <p class="msg">Morning! Inbox is clear and your 2 PM call is confirmed. Two quotes need your OK.</p>
+  </div>
+  <div class="cal"><p>NEXT ON YOUR CALENDAR</p><b>Client call: New proposal</b><span class="tm">2:00 PM, confirmed</span></div>
+</body></html>

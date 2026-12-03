@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 3 Dec 2026 (new post C63, /virtual-assistant redesign C64, /personal-assistant redesign + weekly report post + 5 post images C65). Every SEO run and every update to the owner must refresh this file.
+Updated: 3 Dec 2026 (new post C63, /virtual-assistant redesign C64, /personal-assistant redesign + weekly report post + 5 post images C65, C66 real photos; handoff in seo-reports/HANDOFF.md). Every SEO run and every update to the owner must refresh this file.
 
 ## Done
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks

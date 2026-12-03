@@ -1,0 +1,72 @@
+"""Blog hero 1800x880: real photo on the right, title on the left, small fact card over the photo."""
+import os
+OUT = os.path.dirname(os.path.abspath(__file__))
+PH = 'file:///' + OUT.replace('\\', '/') + '/photos/'
+TICK = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'
+
+BASE = """<!doctype html><html><head><meta charset="utf-8"><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1800px; height: 880px; overflow: hidden; }
+body { font-family: "Segoe UI", Arial, sans-serif; color: #fff; position: relative; background: #0b1730; }
+.photo { position: absolute; right: 0; top: 0; width: 1180px; height: 880px; background: url('%(img)s') %(pos)s / cover no-repeat; }
+.fade { position: absolute; right: 0; top: 0; width: 1180px; height: 880px;
+  background: linear-gradient(90deg, #0b1730 0%%, rgba(11,23,48,.92) 14%%, rgba(11,23,48,.35) 38%%, rgba(11,23,48,0) 58%%); }
+.left { position: absolute; left: 90px; top: 100px; width: 780px; }
+.kicker { display: inline-flex; align-items: center; gap: 14px; font-size: 22px; letter-spacing: 3px; font-weight: 700; color: #ffb27a;
+  background: rgba(220,82,14,.18); border: 2px solid rgba(255,178,122,.5); border-radius: 40px; padding: 10px 24px; }
+.dot { width: 12px; height: 12px; border-radius: 50%%; background: #DC520E; box-shadow: 0 0 0 6px rgba(220,82,14,.25); }
+h1 { margin-top: 34px; font-size: %(fs)spx; line-height: 1.05; font-weight: 800; letter-spacing: -2px; text-shadow: 0 4px 30px rgba(0,0,0,.35); }
+h1 em { font-style: normal; color: #ff8a3d; }
+.sub { margin-top: 26px; font-size: 29px; line-height: 1.42; color: #d3d9e8; max-width: 640px; }
+.brand { position: absolute; left: 90px; bottom: 52px; font-size: 24px; color: #9aa6c0; letter-spacing: 1px; }
+.brand b { color: #fff; }
+.card { position: absolute; %(cardpos)s width: 470px; background: rgba(255,255,255,.97); color: #1f2430; border-radius: 26px; padding: 26px 30px;
+  box-shadow: 0 30px 70px rgba(0,0,0,.45); }
+.card h2 { font-size: 21px; letter-spacing: 1.5px; color: #DC520E; font-weight: 800; margin-bottom: 8px; }
+.row { display: flex; align-items: center; gap: 16px; padding: 11px 0; border-top: 2px solid #eef0f4; font-size: 22px; font-weight: 700; color: #0f1f3a; }
+.row:first-of-type { border-top: 0; }
+.tick { flex: 0 0 34px; height: 34px; border-radius: 50%%; background: #16a34a; display: flex; align-items: center; justify-content: center; }
+.tick svg { width: 18px; height: 18px; }
+.row i { flex: 0 0 34px; height: 34px; border-radius: 10px; background: #fdeee6; color: #DC520E; font-style: normal; font-size: 18px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.row small { margin-left: auto; font-size: 16px; color: #6b7487; font-weight: 600; }
+</style></head><body>
+<div class="photo"></div><div class="fade"></div>
+<div class="left"><span class="kicker"><i class="dot"></i>%(kicker)s</span><h1>%(h1)s</h1><p class="sub">%(sub)s</p></div>
+<p class="brand"><b>Alpha Ahead</b> · alphaaheadllc.com</p>
+<div class="card"><h2>%(ctitle)s</h2>%(rows)s</div>
+</body></html>"""
+
+def ticks(items):
+    return ''.join(f'<div class="row"><span class="tick">{TICK}</span>{t}</div>' for t in items)
+
+def nums(items):
+    return ''.join(f'<div class="row"><i>{n}</i>{t}<small>{s}</small></div>' for n, t, s in items)
+
+POSTS = {
+  'b2b-cold-calling-scripts': dict(img='wnpf3Q5pkXA.jpg', pos='70% 30%', fs=82, cardpos='right: 60px; bottom: 50px;',
+    kicker='FREE TEMPLATES', h1='B2B Cold Calling <em>Scripts</em> That Book Meetings',
+    sub='Opener, gatekeeper, discovery, booking, objections and voicemail.',
+    ctitle='EVERY SCRIPT FOLLOWS', rows=nums([('1', 'Opener', '10 seconds'), ('2', 'Permission', 'Ask first'), ('3', 'Discovery', '2-3 questions'), ('4', 'Book the meeting', 'Day and time')])),
+  'is-cold-calling-illegal': dict(img='5skDrjF5EMw_clean.jpg', pos='60% 35%', fs=96, cardpos='right: 50px; bottom: 50px;',
+    kicker='US RULES IN 2026', h1='Is Cold Calling <em>Illegal?</em>',
+    sub='No. But live B2B calls still have to follow federal and state rules.',
+    ctitle='COMPLIANCE CHECKLIST', rows=ticks(['Consumer calls 8 a.m. to 9 p.m.', 'Personal numbers scrubbed vs DNC', 'Live callers, no robocalls', 'No misleading claims (TSR)'])),
+  'onboard-virtual-assistant-7-days': dict(img='wGlgRXVax5c.jpg', pos='35% 40%', fs=86, cardpos='right: 50px; bottom: 50px;',
+    kicker='ONBOARDING PLAN', h1='Onboard a Virtual Assistant in <em>7 Days</em>',
+    sub='A day-by-day plan: from access and shadowing to owning the work.',
+    ctitle='YOUR FIRST WEEK', rows=nums([('1', 'Welcome and access', 'Day 1'), ('2', 'Shadow, then review', 'Day 2-3'), ('3', 'Own the tasks', 'Day 4-5'), ('4', 'Review and rhythm', 'Day 7')])),
+  'virtual-assistant-weekly-report-template': dict(img='YHQfr1E2bJE.jpg', pos='75% 40%', fs=84, cardpos='left: 700px; bottom: 50px;',
+    kicker='FREE TEMPLATE', h1='Virtual Assistant <em>Weekly Report</em> Template',
+    sub='Done, in progress, waiting on you, numbers and next week.',
+    ctitle='WEEKLY REPORT', rows=nums([('1', 'Done this week', '18 tasks'), ('2', 'In progress', '3 tasks'), ('3', 'Waiting on you', '2 approvals'), ('4', 'Next week: top 3', 'Planned')])),
+  'executive-assistant-tasks': dict(img='Jeg0c4gnpOM.jpg', pos='40% 40%', fs=80, cardpos='right: 50px; bottom: 50px;',
+    kicker='DELEGATION LIST', h1='<em>30 Tasks</em> to Delegate to an Executive Assistant',
+    sub='Inbox, calendar, meetings, travel, documents and personal admin.',
+    ctitle='TASKS BY AREA', rows=nums([('6', 'Inbox and communication', ''), ('6', 'Calendar and scheduling', ''), ('6', 'Meetings', ''), ('12', 'Travel, documents, personal', '')])),
+}
+
+for slug, p in POSTS.items():
+    p = dict(p); p['img'] = PH + p['img']
+    with open(os.path.join(OUT, f'p_{slug}.html'), 'w', encoding='utf8') as f:
+        f.write(BASE % p)
+    print(slug)

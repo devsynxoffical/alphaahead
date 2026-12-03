@@ -1,0 +1,79 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1800px; height: 880px; overflow: hidden; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #fff; position: relative;
+    background: linear-gradient(120deg, #0a1529 0%, #0f1f3a 45%, #1a315c 100%); }
+  .grid { position: absolute; inset: 0; opacity: .06;
+    background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px);
+    background-size: 56px 56px; }
+  .orb1 { position: absolute; width: 760px; height: 760px; border-radius: 50%; right: -160px; top: -220px;
+    background: radial-gradient(circle, rgba(220,82,14,.42), rgba(220,82,14,0) 68%); }
+  .orb2 { position: absolute; width: 600px; height: 600px; border-radius: 50%; left: -220px; bottom: -300px;
+    background: radial-gradient(circle, rgba(80,130,255,.25), rgba(80,130,255,0) 70%); }
+
+  .left { position: absolute; left: 100px; top: 112px; width: 780px; }
+  .kicker { display: inline-flex; align-items: center; gap: 14px; font-size: 23px; letter-spacing: 3px; font-weight: 700;
+    color: #ffb27a; background: rgba(220,82,14,.14); border: 2px solid rgba(255,178,122,.45); border-radius: 40px; padding: 10px 26px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; background: #DC520E; box-shadow: 0 0 0 6px rgba(220,82,14,.25); }
+  h1 { margin-top: 38px; font-size: 92px; line-height: 1.02; font-weight: 800; letter-spacing: -2px; }
+  h1 em { font-style: normal; background: linear-gradient(90deg, #ff8a3d, #DC520E); -webkit-background-clip: text; color: transparent; }
+  .sub { margin-top: 30px; font-size: 31px; line-height: 1.42; color: #c4cce0; max-width: 700px; }
+  .chips { margin-top: 38px; display: flex; gap: 14px; }
+  .chip { font-size: 22px; font-weight: 600; padding: 10px 20px; border-radius: 14px; background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.16); color: #e3e8f3; }
+  .brand { position: absolute; left: 100px; bottom: 60px; font-size: 24px; color: #8e9ab5; letter-spacing: 1px; }
+  .brand b { color: #fff; }
+
+  .stage { position: absolute; right: 100px; top: 86px; width: 790px; height: 720px; }
+  .card { position: absolute; left: 0; top: 110px; width: 700px; background: #fff; color: #1f2430; border-radius: 30px;
+    padding: 40px 44px 36px; box-shadow: 0 50px 90px rgba(0,0,0,.5); }
+  .card h2 { font-size: 28px; font-weight: 800; color: #0f1f3a; margin-bottom: 18px; }
+  .row { display: flex; align-items: center; gap: 20px; padding: 16px 0; border-top: 2px solid #eef0f4; font-size: 26px; font-weight: 600; }
+  .ic { flex: 0 0 58px; height: 58px; border-radius: 16px; display: flex; align-items: center; justify-content: center; background: #fdeee6; }
+  .ic svg { width: 30px; height: 30px; }
+  .row small { display: block; font-size: 19px; font-weight: 500; color: #6b7487; margin-top: 2px; }
+  .tick { margin-left: auto; width: 40px; height: 40px; border-radius: 50%; background: #DC520E; display: flex; align-items: center; justify-content: center; }
+  .tick svg { width: 22px; height: 22px; }
+  .meter { margin-top: 22px; }
+  .meter .lbl { display: flex; justify-content: space-between; font-size: 21px; font-weight: 700; color: #0f1f3a; margin-bottom: 10px; }
+  .meter .lbl span { color: #DC520E; }
+  .bar { height: 16px; border-radius: 10px; background: #eef0f4; overflow: hidden; display: flex; gap: 4px; }
+  .seg { flex: 1; background: #e3e6ec; }
+  .seg.on { background: linear-gradient(90deg, #ff8a3d, #DC520E); }
+
+  .badge { position: absolute; right: 10px; top: -30px; width: 230px; background: #DC520E; border-radius: 24px; padding: 24px 26px;
+    box-shadow: 0 30px 60px rgba(0,0,0,.4); transform: rotate(4deg); }
+  .badge b { display: block; font-size: 64px; line-height: 1; font-weight: 800; }
+  .badge span { font-size: 21px; font-weight: 600; line-height: 1.3; display: block; margin-top: 8px; }
+  .va { position: absolute; right: 0; top: 600px; width: 330px; background: #0f1f3a; border: 2px solid rgba(255,255,255,.14);
+    border-radius: 22px; padding: 20px 22px; display: flex; align-items: center; gap: 16px; box-shadow: 0 30px 60px rgba(0,0,0,.45); }
+  .avatar { flex: 0 0 62px; height: 62px; border-radius: 50%; background: linear-gradient(135deg, #ff8a3d, #DC520E);
+    display: flex; align-items: center; justify-content: center; font-size: 26px; font-weight: 800; }
+  .va p { font-size: 21px; font-weight: 700; } .va small { display: block; font-size: 17px; color: #9fb0d0; font-weight: 500; margin-top: 3px; }
+  .online { width: 12px; height: 12px; border-radius: 50%; background: #2ecc71; display: inline-block; margin-right: 6px; }
+</style></head>
+<body>
+  <div class="grid"></div><div class="orb1"></div><div class="orb2"></div>
+  <div class="left">
+    <span class="kicker"><span class="dot"></span>SMALL BUSINESS SELF-CHECK</span>
+    <h1>Do you need a <em>virtual assistant?</em></h1>
+    <p class="sub">10 signs it is time to hire one, and the first task to hand off for each.</p>
+    <div class="chips"><span class="chip">Inbox</span><span class="chip">Leads</span><span class="chip">Invoices</span><span class="chip">Calendar</span><span class="chip">CRM</span></div>
+  </div>
+  <p class="brand"><b>Alpha Ahead</b> &nbsp;·&nbsp; alphaaheadllc.com</p>
+
+  <div class="stage">
+    <div class="card">
+      <h2>Signs this week</h2>
+      <div class="row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#DC520E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></span><div>Inbox eats 2+ hours a day<small>Delegate: inbox triage</small></div><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div>
+      <div class="row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#DC520E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div>Leads wait a day for a reply<small>Delegate: lead replies</small></div><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div>
+      <div class="row"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#DC520E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10v18l-2.5-1.5L12 21l-2.5-1.5L7 21z"/><path d="M10 8h4M10 12h4"/></svg></span><div>Invoices go out late<small>Delegate: billing reminders</small></div><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div>
+      <div class="meter"><div class="lbl">Your score <span>6 of 10: ready to delegate</span></div>
+        <div class="bar"><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg on"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i><i class="seg"></i></div></div>
+    </div>
+    <div class="badge"><b>10</b><span>signs to check in 2 minutes</span></div>
+    <div class="va"><span class="avatar">VA</span><div><p>Your assistant</p><small><span class="online"></span>Working your hours</small></div></div>
+  </div>
+</body></html>
