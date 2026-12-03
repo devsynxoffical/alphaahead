@@ -762,8 +762,8 @@ export const RICH_LANDINGS: RichLanding[] = [
         "Executive assistant or virtual business assistant? An executive assistant supports one leader's time: inbox, calendar, travel and meetings. A virtual business assistant supports business operations: CRM updates, reports, customer emails and back-office tasks. For a small team, one assistant often covers both.",
         "For general admin across a team, see our [virtual assistant for small business](/virtual-assistant). For finance, see our [bookkeeping virtual assistant](/bookkeeping-virtual-assistant). For a full list of what to hand off, read [30 tasks to delegate to an executive assistant](/blog/executive-assistant-tasks).",
       ],
-      image: "/about-team.webp",
-      imageAlt: "Executive assistant planning a founder's week",
+      image: "/services-ba/executive-assistant-day.webp",
+      imageAlt: "Executive virtual assistant dashboard: inbox triage, calendar across New York, London and Dubai, board meeting prep and a travel approval",
     },
 
     features: [

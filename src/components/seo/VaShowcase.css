@@ -51,6 +51,19 @@
 .vac .aa-btn--white { background: #fff; color: var(--aa-navy); }
 .vac .aa-btn--outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.7); }
 
+/* "What they handle" cards (/personal-assistant) */
+.vah3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; }
+.vah3__card { background: #fff; border: 1px solid var(--aa-line); border-radius: 22px; padding: 1.7rem; position: relative; overflow: hidden;
+  transition: transform .25s ease, box-shadow .25s ease; }
+.vah3__card::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: linear-gradient(90deg, #ff8a3d, var(--aa-orange)); }
+.vah3__card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(15,31,58,.12); }
+.vah3__ic { width: 54px; height: 54px; border-radius: 16px; background: var(--aa-navy); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 1.35rem; margin-bottom: 1rem; }
+.vah3__card h3 { font-size: 1.2rem; margin: 0 0 .35rem; color: var(--aa-ink); }
+.vah3__card p { margin: 0 0 1rem; color: var(--aa-muted); line-height: 1.55; }
+.vah3__card ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .55rem; }
+.vah3__card li { display: flex; gap: .55rem; align-items: flex-start; color: var(--aa-ink); font-size: .96rem; line-height: 1.5; }
+.vah3__card li svg { color: var(--aa-orange); margin-top: .25rem; flex-shrink: 0; }
+
 @media (max-width: 960px) {
   .vah__inner { grid-template-columns: 1fr; padding: 3rem 0 2.5rem; gap: 2rem; }
   .vad { grid-template-columns: 1fr; gap: 2rem; }

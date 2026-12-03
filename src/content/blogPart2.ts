@@ -2,6 +2,113 @@ import { Article } from './types';
 
 export const BLOG_PART_2: Article[] = [
   {
+    slug: "virtual-assistant-weekly-report-template",
+    kind: "blog",
+    title: "Virtual Assistant Weekly Report Template (Free, Copy and Paste)",
+    metaTitle: "Virtual Assistant Weekly Report Template (Free Copy-Paste)",
+    metaDescription: "A free virtual assistant weekly report template with a daily end-of-day version, what each section should include, and how to review it in 15 minutes.",
+    excerpt: "Copy a simple weekly report template for your virtual assistant, plus a 5-line end-of-day version, so you always know what was done, what is waiting on you and what comes next.",
+    primaryKeyword: "virtual assistant weekly report template",
+    datePublished: "2026-12-03",
+    image: "/blog/virtual-assistant-weekly-report-template.webp",
+    imageAlt: "Virtual assistant weekly report template with done, in progress, waiting on you, numbers and next week sections",
+    readMinutes: 6,
+    intro: [
+      "A virtual assistant weekly report is a one-page summary your VA sends at the end of each week with five parts: what was done, what is still in progress, what is waiting on you, a few key numbers, and the plan for next week. Pair it with a short end-of-day update, and you can review your assistant's whole week in about 15 minutes without checking every task yourself.",
+      "Below is a free template you can copy into an email, Google Doc or project tool, a 5-line daily version, and tips for making the report useful instead of a list of busy work. If you are still setting up the role, start with our [virtual assistant services](/virtual-assistant) page or the [7-day VA onboarding plan](/blog/onboard-virtual-assistant-7-days).",
+    ],
+    sections: [
+      {
+        heading: "Why a weekly report matters with a remote assistant",
+        paragraphs: [
+          "With a remote assistant you do not see the work happen, so the report is how you see it. A good weekly report shows progress without you asking, catches blocked tasks early, and gives you a record of how the role is growing. It also helps your assistant: decisions you need to make are listed in one place instead of scattered across chats.",
+        ],
+      },
+      {
+        heading: "Virtual assistant weekly report template",
+        paragraphs: [
+          "Copy these headings and ask your assistant to fill them in every Friday, or on the last working day of your week. Keep each line short and specific.",
+        ],
+        bullets: [
+          "Week of: [date range] | Assistant: [name] | Hours worked: [number]",
+          "1. Done this week: the completed tasks, grouped by area (inbox, calendar, leads, invoices, CRM)",
+          "2. In progress: tasks started but not finished, with the expected finish date",
+          "3. Waiting on you: approvals, answers or logins the assistant needs, with the date they were asked",
+          "4. Numbers: three to five figures you agreed on, such as emails handled, calls booked or invoices sent",
+          "5. Problems and ideas: anything that slowed the work down, and one suggestion to improve a process",
+          "6. Next week: the top three priorities, plus any deadlines or meetings coming up",
+        ],
+      },
+      {
+        heading: "End-of-day report: the 5-line daily version",
+        paragraphs: [
+          "For the first weeks with a new assistant, or for fast-moving work like [appointment setting](/appointment-setting), add a short end-of-day update in chat or email. It takes your assistant two minutes and saves you from asking \"how is it going?\".",
+        ],
+        bullets: [
+          "Done today: the main tasks finished",
+          "Tomorrow: what comes first",
+          "Blocked: anything stuck, and why",
+          "Needs your OK: drafts or decisions waiting on you",
+          "Hours today: time worked, if you pay by the hour",
+        ],
+      },
+      {
+        heading: "What to track in the numbers section",
+        paragraphs: [
+          "Pick numbers that match the tasks you delegated, not generic activity counts. An admin assistant might report emails handled, meetings booked and invoices sent. A [data entry virtual assistant](/data-entry-virtual-assistant) might report records entered and errors found during checks. For sales support roles, our guide to [appointment setter KPIs](/blog/appointment-setter-kpis) lists the metrics worth tracking each week. Keep it to three to five numbers so trends are easy to spot.",
+        ],
+      },
+      {
+        heading: "How to review the report in 15 minutes",
+        paragraphs: [
+          "Read \"Waiting on you\" first and clear those items, because they are what slows your assistant down. Then scan \"Done\" for anything that should have been finished but is missing, check whether the numbers moved, and agree on next week's top three priorities in a short call or reply. Any task that appears in the report every week and is done the same way is a good candidate for a written checklist; see our [virtual assistant SOP template](/blog/virtual-assistant-sop-template).",
+        ],
+      },
+      {
+        heading: "Common reporting mistakes to avoid",
+        bullets: [
+          "Listing every small action instead of outcomes, which makes the report long and hard to scan",
+          "No \"Waiting on you\" section, so blocked tasks stay hidden until a deadline is missed",
+          "Changing the format every week, which makes it hard to compare weeks",
+          "Numbers nobody agreed on, so they cannot show whether the work is improving",
+          "Reports that are sent but never answered, so the assistant stops flagging problems",
+        ],
+      },
+      {
+        heading: "Make reporting part of the role from day one",
+        paragraphs: [
+          "Agree on the report format in the first week and review it together on the first Friday. If you are not sure how much work to hand off, read [how many hours a week a virtual assistant needs](/blog/how-many-hours-virtual-assistant). With our managed assistants, a weekly review is part of the service; see our [executive virtual assistant](/business-assistant) and [personal virtual assistant](/personal-assistant) services.",
+        ],
+      },
+    ],
+    table: {
+      caption: "Weekly report vs end-of-day report",
+      columns: ["", "End-of-day report", "Weekly report"],
+      rows: [
+        ["When", "End of each working day", "Last working day of the week"],
+        ["Length", "5 short lines", "One page with 6 sections"],
+        ["Purpose", "Spot blocked tasks quickly", "See progress, numbers and priorities"],
+        ["Best for", "New assistants and fast-moving work", "Every assistant, every week"],
+        ["Your time to review", "About 1 minute", "About 15 minutes"],
+      ],
+    },
+    faqs: [
+      {
+        q: "What should a virtual assistant weekly report include?",
+        a: "Five parts: tasks done this week, tasks in progress, items waiting on you, three to five agreed numbers, and the top priorities for next week. Add a short line on problems or ideas to improve a process.",
+      },
+      {
+        q: "Should a virtual assistant send a daily report?",
+        a: "A short end-of-day update is useful in the first weeks and for fast-moving work. Five lines are enough: done today, first task tomorrow, anything blocked, items needing your OK, and hours worked.",
+      },
+      {
+        q: "How do I track my virtual assistant's work?",
+        a: "Agree on a weekly report format and a few numbers that match the delegated tasks, keep tasks in a shared tool or checklist, and review the report weekly, starting with the items waiting on you.",
+      },
+    ],
+    relatedServices: ["/virtual-assistant", "/business-assistant", "/personal-assistant"]
+  },
+  {
     slug: "signs-you-need-a-virtual-assistant",
     kind: "blog",
     title: "Do You Need a Virtual Assistant? 10 Signs It's Time to Hire One",
@@ -1232,8 +1339,8 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "Copy-and-adapt B2B cold calling scripts for every stage of the call: opener, gatekeeper, discovery questions, objections, voicemail, booking the meeting and the follow-up email.",
     primaryKeyword: "b2b cold calling scripts",
     datePublished: "2026-11-27",
-    image: "/Services/Lead Gen.jpg",
-    imageAlt: "Sales caller on a headset following a B2B call script",
+    image: "/blog/b2b-cold-calling-scripts.webp",
+    imageAlt: "B2B cold calling script structure: opener, permission, problem, discovery, next step and confirm",
     readMinutes: 7,
     intro: [
       "A good B2B cold calling script is not a speech. It is a short structure that gets you permission to talk, finds out whether there is a real problem and ends with a clear next step: a meeting on the calendar. The scripts below follow that structure. Replace the parts in [brackets] with your own offer, and keep each line short enough to say naturally.",
@@ -1360,8 +1467,8 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A practical list of 30 tasks a founder or executive can hand to an executive assistant, in-house or virtual, grouped by inbox, calendar, meetings, travel, projects and personal admin.",
     primaryKeyword: "executive assistant tasks",
     datePublished: "2026-11-26",
-    image: "/Services/Virtual Assistant.jpg",
-    imageAlt: "Executive reviewing a delegated task list with an assistant",
+    image: "/blog/executive-assistant-tasks.webp",
+    imageAlt: "30 tasks to delegate to an executive assistant, grouped by inbox, calendar, meetings, travel, documents and personal admin",
     readMinutes: 6,
     intro: [
       "An executive assistant can take over most of the coordination work around a founder or executive: inbox and calendar, meeting preparation and follow-up, travel, documents, project tracking and parts of personal admin. The goal is simple: you spend your hours on decisions, people and customers, and your assistant handles everything that can be done from a clear instruction or checklist.",
@@ -1572,8 +1679,8 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "Cold calling is legal in the US when you follow the rules on calling hours, Do Not Call lists, autodialers, honest disclosures and state law. Here is a plain-English checklist for B2B teams.",
     primaryKeyword: "is cold calling illegal",
     datePublished: "2026-11-23",
-    image: "/Coldcalling.png",
-    imageAlt: "Sales caller with a headset reviewing a calling checklist",
+    image: "/blog/is-cold-calling-illegal.webp",
+    imageAlt: "Is cold calling illegal? B2B cold calling compliance checklist with calling hours, Do Not Call and consent rules",
     readMinutes: 7,
     intro: [
       "No, cold calling is not illegal in the United States. A live person calling a prospect to start a sales conversation is allowed, but the call has to follow federal and state rules: calling hours, Do Not Call requirements for consumer numbers, consent rules for autodialed or prerecorded calls to cell phones, and honest disclosures. Most problems come from calling the wrong numbers, at the wrong time, with the wrong technology.",
@@ -1668,8 +1775,8 @@ export const BLOG_PART_2: Article[] = [
     primaryKeyword: "virtual assistant cost",
     datePublished: "2026-11-20",
     dateModified: "2026-11-23",
-    image: "/Services/Virtual Assistant.jpg",
-    imageAlt: "Business owner comparing the cost of hiring a virtual assistant",
+    image: "/blog/virtual-assistant-cost.webp",
+    imageAlt: "Virtual assistant cost in 2026: hourly benchmarks for a US admin assistant, freelance VAs and managed offshore agencies",
     readMinutes: 7,
     intro: [
       "A virtual assistant can cost anywhere from a few dollars to well over $25 an hour, depending on where they live, how you hire them and what they do. As reference points: the median US administrative assistant earned $22.82 an hour in May 2024 before benefits, and Upwork lists a median of $10 to $20 an hour for freelance virtual assistants on its marketplace.",
@@ -2044,8 +2151,8 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A practical, day-by-day plan to get a new virtual assistant productive in their first week, without losing control of your tools or your time.",
     primaryKeyword: "how to onboard a virtual assistant",
     datePublished: "2026-11-20",
-    image: "/about-team.webp",
-    imageAlt: "Business owner onboarding a remote assistant over a video call",
+    image: "/blog/onboard-virtual-assistant-7-days.webp",
+    imageAlt: "7-day plan to onboard a virtual assistant, from day 1 access to a day 7 review",
     readMinutes: 7,
     intro: [
       "To onboard a virtual assistant in 7 days, decide the first tasks before day one, document how each is done, give secure access to only the tools needed, start with small assignments you can check, and review together every day of the first week. By day seven, your assistant should own a short list of recurring tasks end to end.",

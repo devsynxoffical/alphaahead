@@ -113,7 +113,7 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - [x] 30 Nov: /blog/virtual-assistant-vs-freelancer-vs-employee (C59)
 - [x] 30 Nov: /blog/how-many-hours-virtual-assistant (C59)
 - [x] 30 Nov: /blog/virtual-assistant-sop-template (C59)
-- [ ] Virtual assistant weekly report template
+- [x] 3 Dec: /blog/virtual-assistant-weekly-report-template (C65)
 - [x] 30 Nov: /blog/virtual-assistant-interview-questions (C59)
 - [x] 3 Dec: /blog/signs-you-need-a-virtual-assistant (C63)
 - [x] 30 Nov: /blog/virtual-assistant-for-solo-lawyers (C59)
