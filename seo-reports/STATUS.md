@@ -1,12 +1,12 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 30 Nov 2026 (landing-page update, C60-C62). Every SEO run and every update to the owner must refresh this file.
+Updated: 3 Dec 2026 (new post C63). Every SEO run and every update to the owner must refresh this file.
 
 ## Done
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
 - Landing pages 30 Nov: /cold-calling rewritten as B2B with compliance box; /virtual-assistant small-business section; bookkeeping VA vs CPA + security sections
 - On-page: homepage, 10 service pages, 5 industry pages + hub, About, Services, executive VA page (priority)
-- Content: 23 blog posts + free VA cost calculator (54 indexable pages)
+- Content: 24 blog posts + free VA cost calculator (55 indexable pages). 3 Dec: /blog/signs-you-need-a-virtual-assistant with its own designed image (C63)
 - AEO/GEO: Organization/Service/FAQ schema, llms.txt, llms-full.txt
 - Keyword research, competitor analysis, directory listing kit (seo-reports/directory-kit.md)
 
@@ -14,12 +14,15 @@ Updated: 30 Nov 2026 (landing-page update, C60-C62). Every SEO run and every upd
 - PAUSED by the owner on 30 Nov 2026: 12-hour monitor, daily post, 7 Dec and 4 Jan runs are all disabled. Nothing runs automatically until the owner asks to resume.
 
 ## Remaining (paused, was automatic)
-- Daily post: 20 topics left in RUNBOOK section 0f queue (one per day)
+- Daily post: 19 topics left in RUNBOOK section 0f queue (one per day)
 - Ranking tuning from GSC data, twice a day (needs 3 to 8 weeks of data)
 
 ## Off-page (owner has company email since 1 Dec)
 - Clutch: profile completed 3 Dec (info, locations, service lines, social, industries, team, portfolio, review invites); waiting for approval (7-10 business days), then add profile URL to Organization sameAs
 - In progress: Crunchbase. Then: LinkedIn refresh, GoodFirms, DesignRush, Trustpilot, Outsource Accelerator, TechBehemoths (kit: seo-reports/directory-kit.md)
+
+## Design note (3 Dec)
+- 22 older posts share 8 stock images (teamwork.webp and Virtual Assistant.jpg on 4 posts each). New posts get their own designed image; older posts can be given unique images one by one if the owner wants.
 
 ## Remaining (blocked, needs management facts)
 - Reviews from clients, case studies with results, pricing, GA4
@@ -30,6 +33,7 @@ Updated: 30 Nov 2026 (landing-page update, C60-C62). Every SEO run and every upd
 3. Request indexing (max 10 per day). Done 30 Nov: /business-assistant, /virtual-assistant, /virtual-assistant-cost-calculator,
    /virtual-assistant-for-accountants, /blog/bookkeeping-virtual-assistant-vs-accountant, /blog/give-virtual-assistant-secure-access
    (earlier: /services, /industries, /about, /blog/startup-virtual-assistant-tasks, /data-entry-virtual-assistant, /blog/b2b-cold-calling-scripts).
+   New 3 Dec: /blog/signs-you-need-a-virtual-assistant (request first).
    Still to do (9, then the 3 updated landing pages /cold-calling, /bookkeeping-virtual-assistant, /virtual-assistant):
    - /blog/hire-virtual-assistant-from-pakistan-safely, /blog/virtual-assistant-for-solo-lawyers, /blog/appointment-setter-kpis,
      /blog/cold-calling-vs-cold-email, /blog/executive-assistant-vs-personal-assistant, /blog/virtual-assistant-vs-freelancer-vs-employee,

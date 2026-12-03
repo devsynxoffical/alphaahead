@@ -115,7 +115,7 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - [x] 30 Nov: /blog/virtual-assistant-sop-template (C59)
 - [ ] Virtual assistant weekly report template
 - [x] 30 Nov: /blog/virtual-assistant-interview-questions (C59)
-- [ ] Signs your small business needs a virtual assistant
+- [x] 3 Dec: /blog/signs-you-need-a-virtual-assistant (C63)
 - [x] 30 Nov: /blog/virtual-assistant-for-solo-lawyers (C59)
 - [ ] Coaching business admin: what a VA handles
 - [ ] Data entry VA tasks and accuracy checks (supports /data-entry-virtual-assistant)

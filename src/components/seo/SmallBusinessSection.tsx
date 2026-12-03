@@ -68,6 +68,7 @@ const SmallBusinessSection: React.FC = () => (
             <li style={{ display: 'flex', gap: '.55rem' }}><FaCheckCircle aria-hidden="true" style={{ color: '#16a34a', marginTop: '.3rem', flexShrink: 0 }} /> <span>Your assistant works in your own tools with their own logins, so access stays under your control.</span></li>
           </ul>
           <p className="aa-card__text" style={{ marginTop: '1rem', marginBottom: 0 }}>
+            Not sure yet? Check the <Link to="/blog/signs-you-need-a-virtual-assistant" style={linkStyle}>10 signs you need a virtual assistant</Link>.{' '}
             See <Link to="/blog/virtual-assistant-cost" style={linkStyle}>what a virtual assistant costs</Link> and how to{' '}
             <Link to="/blog/onboard-virtual-assistant-7-days" style={linkStyle}>onboard a virtual assistant in 7 days</Link>.
           </p>

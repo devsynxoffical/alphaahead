@@ -103,6 +103,10 @@ export const SERVICE_FAQS: Record<string, Faq[]> = {
 
   "/virtual-assistant": [
     {
+      q: "How do I know if my business needs a virtual assistant?",
+      a: "Common signs: admin takes hours you meant for clients or sales, leads or emails wait a day for a reply, invoices and follow-ups slip, and you work evenings on routine tasks. If three or more fit, start with one task area. See [10 signs you need a virtual assistant](/blog/signs-you-need-a-virtual-assistant).",
+    },
+    {
       q: "Is my data safe with an overseas virtual assistant?",
       a: "We treat confidentiality as a core part of the service, and access to your systems is limited to what each task needs. We recommend giving your assistant their own logins rather than sharing yours, and using a password manager so access can be removed at any time. If you need an NDA or want us to follow your own security policies, we can discuss that during onboarding.",
     },
