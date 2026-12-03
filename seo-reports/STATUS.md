@@ -17,8 +17,11 @@ Updated: 30 Nov 2026 (landing-page update, C60-C62). Every SEO run and every upd
 - Daily post: 20 topics left in RUNBOOK section 0f queue (one per day)
 - Ranking tuning from GSC data, twice a day (needs 3 to 8 weeks of data)
 
-## Remaining (blocked, needs someone with accounts or management facts)
-- Directory listings: Clutch, GoodFirms, DesignRush, Crunchbase, Trustpilot, LinkedIn (kit ready)
+## Off-page (owner has company email since 1 Dec)
+- Clutch: onboarding done 3 Dec (company info, locations, service lines); remaining: social media, industries, about the team, portfolio, reviews; approval 7-10 business days, then add profile URL to Organization sameAs
+- Next listings: Crunchbase, LinkedIn refresh, GoodFirms, DesignRush, Trustpilot, Outsource Accelerator, TechBehemoths (kit: seo-reports/directory-kit.md)
+
+## Remaining (blocked, needs management facts)
 - Reviews from clients, case studies with results, pricing, GA4
 
 ## Owner: next steps
