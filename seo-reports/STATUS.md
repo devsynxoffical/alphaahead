@@ -23,7 +23,7 @@ Updated: 3 Dec 2026 (new post C63, /virtual-assistant redesign C64, /personal-as
 
 ## Design note (3 Dec)
 - /virtual-assistant (C64) and /personal-assistant (C65) redesigned with unique images. /business-assistant has its own solution image (C65). Other rich landings (appointment-setting, bookkeeping, data-entry, hire-pakistan) still share /about-team.webp and /aheadteam.jpg.
-- 6 posts now have unique designed images (C63, C65); 17 older posts still share stock images. Owner wants real human photos in post images (3 Dec): use free-license stock photos (Unsplash/Pexels), next batch.
+- 6 posts now have unique designed images (C63, C65); 17 older posts still share stock images. Owner wants real human photos in post images (3 Dec): 5 posts done with free Unsplash photos (C66); template: scratchpad gen_photo.py style (photo right, title left, fact card). Next batch: 17 older posts.
 
 ## Remaining (blocked, needs management facts)
 - Reviews from clients, case studies with results, pricing, GA4
