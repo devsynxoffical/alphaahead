@@ -18,8 +18,8 @@ Updated: 30 Nov 2026 (landing-page update, C60-C62). Every SEO run and every upd
 - Ranking tuning from GSC data, twice a day (needs 3 to 8 weeks of data)
 
 ## Off-page (owner has company email since 1 Dec)
-- Clutch: onboarding done 3 Dec (company info, locations, service lines); remaining: social media, industries, about the team, portfolio, reviews; approval 7-10 business days, then add profile URL to Organization sameAs
-- Next listings: Crunchbase, LinkedIn refresh, GoodFirms, DesignRush, Trustpilot, Outsource Accelerator, TechBehemoths (kit: seo-reports/directory-kit.md)
+- Clutch: profile completed 3 Dec (info, locations, service lines, social, industries, team, portfolio, review invites); waiting for approval (7-10 business days), then add profile URL to Organization sameAs
+- In progress: Crunchbase. Then: LinkedIn refresh, GoodFirms, DesignRush, Trustpilot, Outsource Accelerator, TechBehemoths (kit: seo-reports/directory-kit.md)
 
 ## Remaining (blocked, needs management facts)
 - Reviews from clients, case studies with results, pricing, GA4
