@@ -1887,7 +1887,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "UAE companies can hire a local assistant on a sponsored visa or use a remote virtual assistant based outside the country. Here is how the two options compare.",
     primaryKeyword: "hiring a virtual assistant in Dubai",
     datePublished: "2026-11-20",
-    image: "/teamwork.webp",
+    image: "/blog/hiring-virtual-assistant-dubai.webp",
     imageAlt: "Dubai business team working with a remote virtual assistant",
     readMinutes: 6,
     intro: [
@@ -1970,7 +1970,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A ready-to-use checklist of what a bookkeeping virtual assistant should do every day, week and month, plus how to set up access safely.",
     primaryKeyword: "bookkeeping virtual assistant checklist",
     datePublished: "2026-11-20",
-    image: "/finicialservice.jpeg",
+    image: "/blog/bookkeeping-virtual-assistant-checklist.webp",
     imageAlt: "Bookkeeping checklist next to a laptop with accounting software",
     readMinutes: 6,
     intro: [
@@ -2058,7 +2058,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "Appointment setters and SDRs both fill your sales calendar, but they are not the same job. Here is how the roles differ and how to choose the right one for your pipeline.",
     primaryKeyword: "appointment setter vs SDR",
     datePublished: "2026-11-20",
-    image: "/Coldcalling.png",
+    image: "/blog/appointment-setter-vs-sdr.webp",
     imageAlt: "Sales rep on a call booking a meeting",
     readMinutes: 6,
     intro: [
@@ -2240,8 +2240,8 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "Both Pakistan and the Philippines are strong places to hire a virtual assistant. Here is a balanced look at time zones, communication, skills, cost factors and reliability so you can choose well.",
     primaryKeyword: "Pakistan vs Philippines virtual assistant",
     datePublished: "2026-11-17",
-    image: "/Services/Virtual Assistant.jpg",
-    imageAlt: "Offshore virtual assistant working on real estate and admin tasks at a laptop",
+    image: "/blog/pakistan-vs-philippines-virtual-assistant.webp",
+    imageAlt: "Offshore virtual assistant working on admin tasks at a laptop",
     readMinutes: 7,
     intro: [
       "Pakistan vs Philippines virtual assistant: which is better? Both countries have deep pools of capable remote talent, and the right choice depends on the work you need done, the hours you need covered and how much management you want to take on, rather than on the country alone.",
