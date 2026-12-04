@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 4 Dec 2026 (C71: unique solution images for 4 rich landing pages; earlier C63-C70). Every SEO run and every update to the owner must refresh this file.
+Updated: 4 Dec 2026 (C72: BingSiteAuth.xml added; earlier C63-C71). Every SEO run and every update to the owner must refresh this file.
 
 ## Done
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
