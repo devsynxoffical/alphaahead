@@ -41,7 +41,7 @@ const WEEK = [
 const BENEFITS = [
   { icon: <FaClock />, title: 'Save time', text: 'Delegate routine tasks and free your schedule for high-value work and personal commitments.' },
   { icon: <FaListUl />, title: 'Stay organized', text: 'A structured calendar and a managed task list, so nothing falls through the cracks.' },
-  { icon: <FaLock />, title: 'Confidential by default', text: <>Your assistant only accesses what the task needs, with separate logins. Read our <Link to="/blog/give-virtual-assistant-secure-access">secure access guide</Link>.</> },
+  { icon: <FaLock />, title: 'Confidential by default', text: <>Your assistant only accesses what the task needs, with separate logins. Read our <Link to="/blog/give-virtual-assistant-secure-access">secure access guide</Link> and <Link to="/blog/how-to-delegate-email-to-virtual-assistant-safely">email delegation guide</Link>.</> },
   { icon: <FaSlidersH />, title: 'Flexible plans', text: <>Part-time, full-time or project-based, adjusted as your needs change. Try the <Link to="/virtual-assistant-cost-calculator">cost calculator</Link>.</> },
 ];
 

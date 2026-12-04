@@ -143,6 +143,10 @@ POSTS = {
     kicker='CRM CHECKLIST', h1='CRM <em>Hygiene Checklist</em> for Small Teams',
     sub='Weekly and monthly habits to keep contacts, deals and pipeline accurate.',
     ctitle='HYGIENE ROUTINE', rows=nums([('1', 'Daily / weekly', 'Log notes & next steps'), ('2', 'Deduplicate', 'Merge duplicate contacts'), ('3', 'Deal stages', 'Close or update stale deals'), ('4', 'Access rules', 'Own logins, no exports')])),
+  'how-to-delegate-email-to-virtual-assistant-safely': dict(img='WEdoxDZ8Pcg.jpg', pos='55% 20%', fs=78, cardpos='right: 50px; bottom: 50px;',
+    kicker='INBOX DELEGATION', h1='How to Delegate <em>Email</em> to a Virtual Assistant',
+    sub='Gmail and Outlook delegation, triage rules, drafts and approval limits.',
+    ctitle='SAFE INBOX SETUP', rows=nums([('1', 'Use delegation', 'Never share your password'), ('2', '4 inbox labels', 'Act, Read, Waiting, Archive'), ('3', 'Drafts first', 'Approve before sending'), ('4', 'Escalation rule', 'Money & legal stay yours')])),
 }
 
 for slug, p in POSTS.items():

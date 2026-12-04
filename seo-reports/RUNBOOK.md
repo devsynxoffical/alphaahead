@@ -126,7 +126,7 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - [x] 30 Nov: /blog/executive-assistant-vs-personal-assistant (C59)
 - [ ] Insurance agency renewal checklist (supports insurance page; no licensed tasks)
 - [ ] Inbox zero for founders with an assistant
-- [ ] How to delegate email to a virtual assistant safely
+- [x] 4 Dec: /blog/how-to-delegate-email-to-virtual-assistant-safely (C76)
 - [ ] Virtual assistant for UAE SMEs: WhatsApp Business workflows
 - [ ] Month-end close checklist for small businesses (bookkeeping VA)
 - [ ] QuickBooks Online vs Xero: what a bookkeeping VA needs from you

@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 4 Dec 2026 (C75: new post /blog/crm-hygiene-checklist-for-small-teams; C74 /blog/how-to-measure-virtual-assistant-performance; C73 /cold-calling & /lead-generation redesign; C72 Bing verified + sitemap submitted; earlier C63-C71). Every SEO run and every update to the owner must refresh this file.
+Updated: 4 Dec 2026 (C76: new post /blog/how-to-delegate-email-to-virtual-assistant-safely; C75 /blog/crm-hygiene-checklist-for-small-teams; C74 /blog/how-to-measure-virtual-assistant-performance; C73 /cold-calling & /lead-generation redesign; C72 Bing verified + sitemap submitted; earlier C63-C71). Every SEO run and every update to the owner must refresh this file.
 
 ## Done
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
@@ -14,7 +14,7 @@ Updated: 4 Dec 2026 (C75: new post /blog/crm-hygiene-checklist-for-small-teams; 
 - PAUSED by the owner on 30 Nov 2026: 12-hour monitor, daily post, 7 Dec and 4 Jan runs are all disabled. Nothing runs automatically until the owner asks to resume.
 
 ## Remaining (paused, was automatic)
-- Daily post: 16 topics left in RUNBOOK section 0f queue (one per day)
+- Daily post: 15 topics left in RUNBOOK section 0f queue (one per day)
 - Ranking tuning from GSC data, twice a day (needs 3 to 8 weeks of data)
 
 ## Off-page (owner has company email since 1 Dec)

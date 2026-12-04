@@ -2,6 +2,84 @@ import { Article } from './types';
 
 export const BLOG_PART_2: Article[] = [
   {
+    slug: "how-to-delegate-email-to-virtual-assistant-safely",
+    kind: "blog",
+    title: "How to Delegate Email to a Virtual Assistant Safely",
+    metaTitle: "How to Delegate Email to a Virtual Assistant Safely (2026)",
+    metaDescription: "Delegate your inbox without sharing your password: Gmail and Outlook delegation, 4 inbox labels, draft approvals and clear escalation rules for a VA.",
+    excerpt: "A step-by-step way to hand inbox management to a virtual assistant without giving away your password, using mailbox delegation, four labels, draft approvals and clear escalation rules.",
+    primaryKeyword: "delegate email to virtual assistant",
+    datePublished: "2026-12-04",
+    image: "/blog/how-to-delegate-email-to-virtual-assistant-safely.webp",
+    imageAlt: "How to delegate email to a virtual assistant safely: delegation, 4 inbox labels, drafts first and escalation rules",
+    readMinutes: 6,
+    intro: [
+      "The safest way to delegate email to a virtual assistant is to use Gmail or Outlook mailbox delegation instead of sharing your password, sort incoming messages into four labels (Act, Read, Waiting, Archive), and have your assistant write drafts for your review during the first two weeks. You keep full control over your account, approve sensitive replies, and can revoke access in one click.",
+      "Follow the four steps below to set up inbox delegation with an [executive virtual assistant](/business-assistant) or [personal virtual assistant](/personal-assistant).",
+    ],
+    sections: [
+      {
+        heading: "Step 1: use mailbox delegation, never your password",
+        paragraphs: [
+          "Both Google Workspace (Gmail) and Microsoft 365 (Outlook) let you grant delegate access so your assistant logs into their own account and manages your inbox from there. You never hand over your own password or two-factor codes.",
+          "If you have private threads such as banking alerts, HR or legal correspondence, route them to a separate private label or a separate address your assistant cannot see. See our full [secure access guide for virtual assistants](/blog/give-virtual-assistant-secure-access).",
+        ],
+      },
+      {
+        heading: "Step 2: set up four labels and a triage schedule",
+        bullets: [
+          "Act: messages that need a decision or personal reply from you",
+          "Read: FYIs and updates you should see, with no reply needed",
+          "Waiting: threads where someone owes you or your assistant a reply",
+          "Archive: newsletters, receipts and notifications moved out of the main inbox",
+        ],
+        paragraphs: [
+          "Agree on two fixed triage windows each day (for example, morning and mid-afternoon in your time zone) so you always know when the inbox will be clean. Pair this with a written [VA SOP template](/blog/virtual-assistant-sop-template).",
+        ],
+      },
+      {
+        heading: "Step 3: start with drafts before approved sending",
+        paragraphs: [
+          "In weeks one and two, ask your assistant to save replies as drafts in the Act folder. Review and tweak their tone for 10 minutes a day so they learn how you write.",
+          "Once drafts consistently sound like you, approve routine categories for direct sending (scheduling confirmations, document requests, standard client updates) while keeping everything else as a draft.",
+        ],
+      },
+      {
+        heading: "Step 4: set clear escalation rules",
+        bullets: [
+          "Money and payments: invoices, refunds, bank alerts and wire requests always require your sign-off",
+          "Contracts and legal: never reply or accept terms without your review",
+          "Complaints and sensitive HR: flag immediately on Slack or your main chat channel",
+          "Unknown attachments or login links: never click or forward without checking with you",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a virtual assistant manage my email without my password?",
+        a: "Yes. Gmail and Outlook both support mailbox delegation, which lets your assistant read, draft and send from their own separate user account with two-factor authentication.",
+      },
+      {
+        q: "How long does it take to train a VA on my inbox?",
+        a: "Most founders spend 10 to 15 minutes a day reviewing drafts for the first two weeks. By week three, routine scheduling and FAQ replies usually run without edits.",
+      },
+      {
+        q: "What emails should a virtual assistant never handle alone?",
+        a: "Keep financial approvals, payment requests, legal or contract threads, HR matters and sensitive client complaints strictly under your own review and sign-off.",
+      },
+    ],
+    relatedServices: ["/business-assistant", "/personal-assistant", "/virtual-assistant"],
+    table: {
+      caption: "Safe email delegation rollout",
+      columns: ["Stage", "What the VA does", "Your role"],
+      rows: [
+        ["Day 1", "Logs in via Gmail/Outlook delegation with 2FA", "Grant delegate access; set private filters"],
+        ["Weeks 1 to 2", "Sorts into 4 labels and writes draft replies", "Review drafts 10 min/day to align tone"],
+        ["Week 3+", "Sends approved routine replies; escalates money/legal", "Handle only Act items and approvals"],
+      ],
+    },
+  },
+  {
     slug: "crm-hygiene-checklist-for-small-teams",
     kind: "blog",
     title: "CRM Hygiene Checklist for Small Teams (Daily to Monthly)",
