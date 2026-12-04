@@ -490,7 +490,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A copy-and-use SOP template for virtual assistants, a worked example and practical tips for recording, reviewing and updating your processes.",
     primaryKeyword: "virtual assistant sop",
     datePublished: "2026-11-30",
-    image: "/about-team.webp",
+    image: "/blog/virtual-assistant-sop-template.webp",
     imageAlt: "Written standard operating procedure on a laptop screen",
     readMinutes: 6,
     intro: [
@@ -580,7 +580,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "Nine appointment setting metrics with formulas, what each one tells you and a weekly report layout you can give your setter.",
     primaryKeyword: "appointment setter kpis",
     datePublished: "2026-11-30",
-    image: "/Services/Lead Gen.jpg",
+    image: "/blog/appointment-setter-kpis.webp",
     imageAlt: "Sales dashboard showing appointment setting metrics",
     readMinutes: 6,
     intro: [
@@ -659,7 +659,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A practical comparison of B2B cold calling and cold email on reach, speed, cost, scale and compliance, and a simple way to combine both.",
     primaryKeyword: "cold calling vs cold email",
     datePublished: "2026-11-30",
-    image: "/Services/Lead Gen.jpg",
+    image: "/blog/cold-calling-vs-cold-email.webp",
     imageAlt: "Sales rep using phone and email for B2B outreach",
     readMinutes: 6,
     intro: [
@@ -747,7 +747,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "How an executive assistant and a personal assistant differ in focus, tasks and skills, with examples and a quick way to decide which one you need.",
     primaryKeyword: "executive assistant vs personal assistant",
     datePublished: "2026-11-30",
-    image: "/aheadteam.jpg",
+    image: "/blog/executive-assistant-vs-personal-assistant.webp",
     imageAlt: "Executive assistant and personal assistant tasks compared",
     readMinutes: 5,
     intro: [
@@ -820,7 +820,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "Twenty interview questions to ask a virtual assistant candidate, what to listen for in the answers and a paid trial task to finish the process.",
     primaryKeyword: "virtual assistant interview questions",
     datePublished: "2026-11-30",
-    image: "/teamwork.webp",
+    image: "/blog/virtual-assistant-interview-questions.webp",
     imageAlt: "Business owner interviewing a virtual assistant on a video call",
     readMinutes: 6,
     intro: [
