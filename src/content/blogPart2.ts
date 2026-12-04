@@ -219,7 +219,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A practical list of 25 administrative tasks a solo lawyer can hand to a virtual assistant, grouped by intake, calendar, documents, billing and marketing, plus the ethics limits to respect.",
     primaryKeyword: "virtual assistant for solo lawyers",
     datePublished: "2026-11-30",
-    image: "/aheadteam.jpg",
+    image: "/blog/virtual-assistant-for-solo-lawyers.webp",
     imageAlt: "Solo attorney delegating administrative tasks to a virtual assistant",
     readMinutes: 6,
     intro: [
@@ -315,7 +315,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A side-by-side comparison of a managed virtual assistant, a freelancer and an in-house employee on cost, control, continuity, management time and legal setup.",
     primaryKeyword: "virtual assistant vs employee",
     datePublished: "2026-11-30",
-    image: "/teamwork.webp",
+    image: "/blog/virtual-assistant-vs-freelancer-vs-employee.webp",
     imageAlt: "Business owner comparing hiring options for administrative support",
     readMinutes: 6,
     intro: [
@@ -403,7 +403,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A simple method to estimate how many hours of virtual assistant help you need, typical starting points by role and the signs it is time to add hours.",
     primaryKeyword: "how many hours virtual assistant",
     datePublished: "2026-11-30",
-    image: "/Services/Virtual Assistant.jpg",
+    image: "/blog/how-many-hours-virtual-assistant.webp",
     imageAlt: "Weekly planner showing hours of delegated tasks",
     readMinutes: 5,
     intro: [

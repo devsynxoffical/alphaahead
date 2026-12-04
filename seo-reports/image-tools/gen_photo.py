@@ -123,6 +123,18 @@ POSTS = {
     kicker='FREE TEMPLATE', h1='How to Write <em>SOPs</em> for a Virtual Assistant',
     sub='Copy-and-use SOP template, worked example and quick recording tips.',
     ctitle='EVERY SOP INCLUDES', rows=nums([('1', 'Purpose & timing', 'Why and when it runs'), ('2', 'Tools & access', 'Apps, folders, logins'), ('3', 'Numbered steps', 'One action per step'), ('4', 'Quality & escalate', 'Done check + when to ask')])),
+  'how-many-hours-virtual-assistant': dict(img='2AEIiYIchbI.jpg', pos='60% 35%', fs=78, cardpos='right: 50px; bottom: 50px;',
+    kicker='WORKLOAD GUIDE', h1='How Many <em>Hours</em> Does a Virtual Assistant Need?',
+    sub='A simple task audit, typical starting points and when to scale up.',
+    ctitle='ESTIMATING HOURS', rows=nums([('1', 'Typical start', '10-20 hours/week'), ('2', 'Task audit', 'List & time each task'), ('3', 'Onboarding buffer', '+20% in month 1'), ('4', 'Go full-time', 'When hours stay full')])),
+  'virtual-assistant-vs-freelancer-vs-employee': dict(img='yd_RKGH_RH4.jpg', pos='55% 25%', fs=74, cardpos='right: 50px; bottom: 50px;',
+    kicker='HIRING MODELS', h1='Virtual Assistant <em>vs</em> Freelancer <em>vs</em> Employee',
+    sub='Compare cost, control, continuity and management time side by side.',
+    ctitle='WHICH FITS BEST', rows=nums([('1', 'Employee', 'On-site & full payroll'), ('2', 'Freelancer', 'Short project or ad hoc'), ('3', 'Managed VA', 'Dedicated remote hours'), ('4', 'US benefits', '+29.7% comp (BLS)')])),
+  'virtual-assistant-for-solo-lawyers': dict(img='NWT8Hya-_WQ.jpg', pos='60% 25%', fs=80, cardpos='right: 50px; bottom: 50px;',
+    kicker='LEGAL ADMIN', h1='Virtual Assistant for <em>Solo Lawyers</em>: 25 Tasks',
+    sub='Intake, calendar, documents, billing and marketing within ethics rules.',
+    ctitle='NON-LAWYER ADMIN', rows=nums([('5', 'Client intake', 'Consults & engagement'), ('5', 'Calendar', 'Deadlines & agendas'), ('5', 'Documents', 'Formatting & binders'), ('10', 'Billing & admin', 'ABA Rule 5.3 supervised')])),
 }
 
 for slug, p in POSTS.items():
