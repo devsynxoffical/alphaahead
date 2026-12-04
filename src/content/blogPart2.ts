@@ -914,7 +914,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "What a startup virtual assistant should do first, 25 tasks grouped by founder support, growth, people and back office, and how to keep the cost low without cutting quality.",
     primaryKeyword: "startup virtual assistant",
     datePublished: "2026-11-29",
-    image: "/Services/Software Development.jpg",
+    image: "/blog/startup-virtual-assistant-tasks.webp",
     imageAlt: "Startup founder working with a remote virtual assistant",
     readMinutes: 6,
     intro: [
@@ -1019,7 +1019,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A clear split of tasks between a bookkeeping virtual assistant and your accountant or CPA, with a comparison table and a simple way to decide what you need.",
     primaryKeyword: "bookkeeping virtual assistant vs accountant",
     datePublished: "2026-11-27",
-    image: "/finicialservice.jpeg",
+    image: "/blog/bookkeeping-virtual-assistant-vs-accountant.webp",
     imageAlt: "Bookkeeping assistant and accountant reviewing financial reports",
     readMinutes: 6,
     intro: [
@@ -1115,7 +1115,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A step-by-step checklist for giving a virtual assistant access to email, calendar, files, CRM and finance tools without sharing your passwords, and for removing it cleanly.",
     primaryKeyword: "give virtual assistant access",
     datePublished: "2026-11-27",
-    image: "/teamwork.webp",
+    image: "/blog/give-virtual-assistant-secure-access.webp",
     imageAlt: "Business owner setting up secure tool access for a virtual assistant",
     readMinutes: 6,
     intro: [
@@ -1229,7 +1229,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "Where to hire, how to test, what to put in the contract, how to pay and how to protect your accounts when you hire a virtual assistant from Pakistan.",
     primaryKeyword: "hire virtual assistant from pakistan",
     datePublished: "2026-11-27",
-    image: "/aheadteam.jpg",
+    image: "/blog/hire-virtual-assistant-from-pakistan-safely.webp",
     imageAlt: "Remote virtual assistant team in Pakistan working on client tasks",
     readMinutes: 7,
     intro: [
@@ -1573,7 +1573,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A practical list of 25 non-licensed tasks insurance agents and agencies can delegate to a virtual assistant, grouped by service, renewals, data, sales support and admin.",
     primaryKeyword: "insurance virtual assistant tasks",
     datePublished: "2026-11-25",
-    image: "/finicialservice.jpeg",
+    image: "/blog/insurance-virtual-assistant-tasks.webp",
     imageAlt: "Insurance agency assistant working through a task list",
     readMinutes: 6,
     intro: [

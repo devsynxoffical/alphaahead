@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 3 Dec 2026 (C67: real human photos batch 1 for 5 older posts; earlier C63-C66). Every SEO run and every update to the owner must refresh this file.
+Updated: 4 Dec 2026 (C68: real human photos batch 2 for 5 older posts; earlier C63-C67). Every SEO run and every update to the owner must refresh this file.
 
 ## Done
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
@@ -23,7 +23,7 @@ Updated: 3 Dec 2026 (C67: real human photos batch 1 for 5 older posts; earlier C
 
 ## Design note (3 Dec)
 - /virtual-assistant (C64) and /personal-assistant (C65) redesigned with unique images. /business-assistant has its own solution image (C65). Other rich landings (appointment-setting, bookkeeping, data-entry, hire-pakistan) still share /about-team.webp and /aheadteam.jpg.
-- 11 posts now have unique real-photo/designed images (C63, C65, C66, C67); 13 older posts still share stock images. Template: `seo-reports/image-tools/gen_photo.py` (photo right, title left, fact card). Next: batch 2 of older posts.
+- 16 posts now have unique real-photo/designed images (C63, C65, C66, C67, C68); 8 older posts still share stock images. Template: `seo-reports/image-tools/gen_photo.py` (photo right, title left, fact card). Next: batch 3 (5 posts) and batch 4 (3 posts).
 
 ## Remaining (blocked, needs management facts)
 - Reviews from clients, case studies with results, pricing, GA4
