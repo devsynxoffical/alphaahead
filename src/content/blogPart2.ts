@@ -2,6 +2,90 @@ import { Article } from './types';
 
 export const BLOG_PART_2: Article[] = [
   {
+    slug: "crm-hygiene-checklist-for-small-teams",
+    kind: "blog",
+    title: "CRM Hygiene Checklist for Small Teams (Daily to Monthly)",
+    metaTitle: "CRM Hygiene Checklist for Small Teams (Free Guide)",
+    metaDescription: "A practical CRM hygiene checklist for small teams: daily, weekly and monthly habits to keep contacts, deal stages and pipeline reports accurate.",
+    excerpt: "Copy a simple daily, weekly and monthly CRM hygiene checklist for small teams, plus how a virtual assistant can keep contacts, deal stages and notes clean without exporting your database.",
+    primaryKeyword: "crm hygiene checklist",
+    datePublished: "2026-12-04",
+    image: "/blog/crm-hygiene-checklist-for-small-teams.webp",
+    imageAlt: "CRM hygiene checklist for small teams: daily notes, deduplication, deal stages and access rules",
+    readMinutes: 6,
+    intro: [
+      "CRM hygiene is the habit of keeping contacts, companies, deal stages and activity notes accurate every day and week so your team can trust pipeline reports and follow-ups. For most small teams, 15 minutes a day of logging notes and setting next steps plus a weekly cleanup of duplicates and stale deals prevents the database from falling apart.",
+      "Use the checklist below as a starting SOP for your sales team or a dedicated [virtual assistant](/virtual-assistant) who owns CRM upkeep.",
+    ],
+    sections: [
+      {
+        heading: "Why CRM hygiene breaks down in small teams",
+        paragraphs: [
+          "Salespeople and founders skip CRM updates when they are busy closing or answering clients. Within a few weeks, contacts have missing phone numbers, duplicate records appear from web forms, and open deals sit in the wrong stage.",
+          "Once the team stops trusting the pipeline, everyone keeps separate spreadsheets and the CRM becomes an expensive address book.",
+        ],
+      },
+      {
+        heading: "Daily CRM hygiene checklist",
+        bullets: [
+          "Log every call, email reply and meeting note the same day",
+          "Set a next-step date and owner on every active deal",
+          "Fill required fields for new leads (name, company, email, phone, source)",
+          "Check new inbound form entries for obvious typos or missing company names",
+        ],
+      },
+      {
+        heading: "Weekly CRM hygiene checklist",
+        bullets: [
+          "Merge duplicate contacts and companies using your CRM's built-in tool",
+          "Review deals with no activity in the last 14 days: update the stage or mark closed-lost",
+          "Standardize formatting for phone numbers, job titles and company names",
+          "Tag bounced emails and opt-outs so outreach lists stay clean",
+        ],
+      },
+      {
+        heading: "Monthly and quarterly audit",
+        bullets: [
+          "Archive dead or unengaged leads that no longer fit your criteria",
+          "Review custom fields and remove unused tags or dropdown options",
+          "Audit user permissions and remove logins for anyone who left the team",
+          "Check that lead sources and UTM fields are mapping correctly from your website forms",
+        ],
+      },
+      {
+        heading: "How a virtual assistant keeps your CRM clean safely",
+        paragraphs: [
+          "A [data entry virtual assistant](/data-entry-virtual-assistant) or [appointment setter](/appointment-setting) can run the daily and weekly checklist from a written [VA SOP template](/blog/virtual-assistant-sop-template) so your closers stay focused on conversations.",
+          "Always give your assistant their own user login with role-based permissions: able to add and edit contacts and deals, without permission to export the full database or change billing. Follow our [secure access guide](/blog/give-virtual-assistant-secure-access) for setup and offboarding.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How often should a small team clean its CRM?",
+        a: "Log notes and next steps daily, merge duplicates and review stale deals weekly, and run a broader field and permission audit once a month.",
+      },
+      {
+        q: "Can a virtual assistant manage CRM hygiene?",
+        a: "Yes. With a written checklist for required fields, naming rules and stale-deal criteria, a virtual assistant can handle daily updates, deduplication and weekly pipeline summaries.",
+      },
+      {
+        q: "How do I give a virtual assistant CRM access safely?",
+        a: "Create a separate user account for your assistant, enable two-factor authentication, and restrict bulk export, delete and billing permissions in your CRM settings.",
+      },
+    ],
+    relatedServices: ["/virtual-assistant", "/data-entry-virtual-assistant", "/appointment-setting"],
+    table: {
+      caption: "CRM hygiene cadence for small teams",
+      columns: ["Cadence", "Focus", "Key tasks"],
+      rows: [
+        ["Daily", "Active deals and new leads", "Log call/email notes, set next-step dates, fill required fields"],
+        ["Weekly", "Pipeline accuracy", "Merge duplicates, update or close stale deals, tag bounces/opt-outs"],
+        ["Monthly", "Structure and security", "Archive dead leads, clean unused tags, audit user logins and permissions"],
+      ],
+    },
+  },
+  {
     slug: "how-to-measure-virtual-assistant-performance",
     kind: "blog",
     title: "How to Measure a Virtual Assistant's Performance (Practical KPIs)",

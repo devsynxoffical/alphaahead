@@ -139,6 +139,10 @@ POSTS = {
     kicker='MANAGEMENT GUIDE', h1='How to Measure a Virtual Assistant\'s <em>Performance</em>',
     sub='Clear output metrics, quality checks, communication and weekly rhythm.',
     ctitle='WHAT TO TRACK', rows=nums([('1', 'Task completion', 'On time against SOP'), ('2', 'Accuracy & quality', 'Rework rate & errors'), ('3', 'Responsiveness', 'Check-ins & questions'), ('4', 'Review cadence', '30, 60 and 90 days')])),
+  'crm-hygiene-checklist-for-small-teams': dict(img='UiQ7orgwAdY.jpg', pos='55% 25%', fs=78, cardpos='right: 50px; bottom: 50px;',
+    kicker='CRM CHECKLIST', h1='CRM <em>Hygiene Checklist</em> for Small Teams',
+    sub='Weekly and monthly habits to keep contacts, deals and pipeline accurate.',
+    ctitle='HYGIENE ROUTINE', rows=nums([('1', 'Daily / weekly', 'Log notes & next steps'), ('2', 'Deduplicate', 'Merge duplicate contacts'), ('3', 'Deal stages', 'Close or update stale deals'), ('4', 'Access rules', 'Own logins, no exports')])),
 }
 
 for slug, p in POSTS.items():

@@ -22,7 +22,8 @@ const CrmSection: React.FC = () => (
           Your CRM is only useful if the data is right. A virtual assistant can own CRM management in tools such as HubSpot,
           Salesforce, Zoho or GoHighLevel, working inside your account with their own login. Pair it with{' '}
           <Link to="/appointment-setting" style={linkStyle}>appointment setting</Link> or <Link to="/lead-generation" style={linkStyle}>lead generation</Link> so new
-          leads are entered and followed up from day one.
+          leads are entered and followed up from day one, and use our{' '}
+          <Link to="/blog/crm-hygiene-checklist-for-small-teams" style={linkStyle}>CRM hygiene checklist</Link> to keep records clean.
         </p>
       </div>
       <div className="aa-grid">

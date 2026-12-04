@@ -121,7 +121,7 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - [ ] Data entry VA tasks and accuracy checks (supports /data-entry-virtual-assistant)
 - [x] 30 Nov: /blog/appointment-setter-kpis (C59)
 - [x] 30 Nov: /blog/cold-calling-vs-cold-email (C59)
-- [ ] CRM hygiene checklist for small teams (supports /virtual-assistant CRM section)
+- [x] 4 Dec: /blog/crm-hygiene-checklist-for-small-teams (C75)
 - [ ] US and Pakistan time zone overlap for remote teams (sourced)
 - [x] 30 Nov: /blog/executive-assistant-vs-personal-assistant (C59)
 - [ ] Insurance agency renewal checklist (supports insurance page; no licensed tasks)
