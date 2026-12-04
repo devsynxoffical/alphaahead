@@ -49,8 +49,8 @@ export const RICH_LANDINGS: RichLanding[] = [
         "We write or refine the call script with you, set up the qualification criteria and connect the setter to your CRM and calendar. Every call gets logged, so you can see what happened before the meeting starts.",
         "Appointment setting works for B2B services, agencies, SaaS, home services, coaching and consulting, anywhere a booked conversation is the step before a sale. Calls must follow the telemarketing rules for your market, including Do Not Call scrubbing in the US, and we build that into the process.",
       ],
-      image: "/aheadteam.jpg",
-      imageAlt: "Alpha Ahead appointment setting team at work",
+      image: "/services-appt/appointment-setting-day.webp",
+      imageAlt: "Appointment setting daily workflow: speed to lead, qualification, booked calls and weekly report",
     },
 
     features: [
@@ -219,8 +219,8 @@ export const RICH_LANDINGS: RichLanding[] = [
         "The work is done to a written checklist: what gets done daily, weekly and at month-end. Anything unclear is flagged for you or your accountant instead of guessed, so the books stay accurate.",
         "A bookkeeping virtual assistant is not a CPA and does not file taxes or give tax advice. The best setup pairs your VA for the day-to-day work with your accountant for review, tax and year-end.",
       ],
-      image: "/about-team.webp",
-      imageAlt: "Remote bookkeeping team collaborating",
+      image: "/services-book/bookkeeping-va-day.webp",
+      imageAlt: "Bookkeeping virtual assistant weekly workflow: daily coding, reconciliation, security and weekly summary",
     },
 
     features: [
@@ -413,8 +413,8 @@ export const RICH_LANDINGS: RichLanding[] = [
         "We match you with a VA for your role, document your processes as SOPs and keep a supervisor involved. Pakistan is not the right fit for every business, so we explain the trade-offs honestly before you commit.",
         "Typical offshore virtual assistant roles from Pakistan include admin support, [appointment setters](/appointment-setting), cold callers, [bookkeeping assistants](/bookkeeping-virtual-assistant), CRM management and marketing tasks. Start with one role and add hours or assistants once the processes are working.",
       ],
-      image: "/about-team.webp",
-      imageAlt: "Managed virtual assistant team collaborating",
+      image: "/services-pk/pakistan-va-day.webp",
+      imageAlt: "Pakistan virtual assistant support: specialist roles, US and UAE time zone overlap, managed agency setup",
     },
 
     features: [
@@ -591,8 +591,8 @@ export const RICH_LANDINGS: RichLanding[] = [
         "The work runs from a written guide: which fields are required, how names and dates are formatted, what counts as a duplicate and what to do with incomplete records. Questions are logged and sent to you rather than guessed, so accuracy stays high.",
         "Data entry often grows into wider admin. The same assistant can add [CRM management](/virtual-assistant), [bookkeeping data entry](/bookkeeping-virtual-assistant) or research as your needs change.",
       ],
-      image: "/about-team.webp",
-      imageAlt: "Remote team reviewing a spreadsheet",
+      image: "/services-data/data-entry-va-day.webp",
+      imageAlt: "Data entry virtual assistant workflow: CRM, spreadsheets, validation checks and daily delivery",
     },
 
     features: [

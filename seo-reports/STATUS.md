@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 4 Dec 2026 (C70: real human photos batch 4 — all blog posts now have unique images; earlier C63-C69). Every SEO run and every update to the owner must refresh this file.
+Updated: 4 Dec 2026 (C71: unique solution images for 4 rich landing pages; earlier C63-C70). Every SEO run and every update to the owner must refresh this file.
 
 ## Done
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
@@ -23,7 +23,7 @@ Updated: 4 Dec 2026 (C70: real human photos batch 4 — all blog posts now have 
 
 ## Design note (3 Dec)
 - /virtual-assistant (C64) and /personal-assistant (C65) redesigned with unique images. /business-assistant has its own solution image (C65). Other rich landings (appointment-setting, bookkeeping, data-entry, hire-pakistan) still share /about-team.webp and /aheadteam.jpg.
-- All 24 blog posts now have unique real-photo/designed hero images (C63, C65, C66, C67, C68, C69, C70). Next (Section 6 step 2): unique solution images for /appointment-setting, /bookkeeping-virtual-assistant, /data-entry-virtual-assistant, /hire-virtual-assistant-pakistan.
+- All 24 blog posts (C63–C70) and all 5 rich service landing pages (/business-assistant C65; /appointment-setting, /bookkeeping-virtual-assistant, /data-entry-virtual-assistant, /hire-virtual-assistant-pakistan C71) now have unique images. Next (Section 6 step 3): redesign /cold-calling and /lead-generation in the VaShowcase style.
 
 ## Remaining (blocked, needs management facts)
 - Reviews from clients, case studies with results, pricing, GA4
