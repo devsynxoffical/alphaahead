@@ -117,12 +117,12 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - [x] 30 Nov: /blog/virtual-assistant-interview-questions (C59)
 - [x] 3 Dec: /blog/signs-you-need-a-virtual-assistant (C63)
 - [x] 30 Nov: /blog/virtual-assistant-for-solo-lawyers (C59)
-- [ ] Coaching business admin: what a VA handles
-- [ ] Data entry VA tasks and accuracy checks (supports /data-entry-virtual-assistant)
+- [x] 4 Dec: /blog/coaching-business-admin-virtual-assistant (C77)
+- [x] 4 Dec: /blog/data-entry-va-tasks-and-accuracy-checks (C77)
 - [x] 30 Nov: /blog/appointment-setter-kpis (C59)
 - [x] 30 Nov: /blog/cold-calling-vs-cold-email (C59)
 - [x] 4 Dec: /blog/crm-hygiene-checklist-for-small-teams (C75)
-- [ ] US and Pakistan time zone overlap for remote teams (sourced)
+- [x] 4 Dec: /blog/us-and-pakistan-time-zone-overlap (C77)
 - [x] 30 Nov: /blog/executive-assistant-vs-personal-assistant (C59)
 - [ ] Insurance agency renewal checklist (supports insurance page; no licensed tasks)
 - [ ] Inbox zero for founders with an assistant

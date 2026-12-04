@@ -411,7 +411,7 @@ export const RICH_LANDINGS: RichLanding[] = [
       paragraphs: [
         "Most of our team works from our Islamabad office, and Alpha Ahead LLC is registered in the US. That means you get an offshore virtual assistant in Pakistan with a US agreement, local supervision and a team behind them.",
         "We match you with a VA for your role, document your processes as SOPs and keep a supervisor involved. Pakistan is not the right fit for every business, so we explain the trade-offs honestly before you commit.",
-        "Typical offshore virtual assistant roles from Pakistan include admin support, [appointment setters](/appointment-setting), cold callers, [bookkeeping assistants](/bookkeeping-virtual-assistant), CRM management and marketing tasks. Start with one role and add hours or assistants once the processes are working.",
+        "Typical offshore virtual assistant roles from Pakistan include admin support, [appointment setters](/appointment-setting), cold callers, [bookkeeping assistants](/bookkeeping-virtual-assistant), CRM management and marketing tasks. Start with one role and add hours or assistants once the processes are working. See our [US and Pakistan time zone overlap guide](/blog/us-and-pakistan-time-zone-overlap) for shift planning.",
       ],
       image: "/services-pk/pakistan-va-day.webp",
       imageAlt: "Pakistan virtual assistant support: specialist roles, US and UAE time zone overlap, managed agency setup",
@@ -589,7 +589,7 @@ export const RICH_LANDINGS: RichLanding[] = [
       paragraphs: [
         "A data entry VA works inside your own systems with their own login: your CRM, Google Sheets or Excel, accounting software, ecommerce platform or project tools. They enter new records, update existing ones and keep fields consistent with the format you set.",
         "The work runs from a written guide: which fields are required, how names and dates are formatted, what counts as a duplicate and what to do with incomplete records. Questions are logged and sent to you rather than guessed, so accuracy stays high.",
-        "Data entry often grows into wider admin. The same assistant can add [CRM management](/virtual-assistant), [bookkeeping data entry](/bookkeeping-virtual-assistant) or research as your needs change.",
+        "Data entry often grows into wider admin. The same assistant can add [CRM management](/virtual-assistant), [bookkeeping data entry](/bookkeeping-virtual-assistant) or research as your needs change. Read our guide on [data entry VA tasks and accuracy checks](/blog/data-entry-va-tasks-and-accuracy-checks).",
       ],
       image: "/services-data/data-entry-va-day.webp",
       imageAlt: "Data entry virtual assistant workflow: CRM, spreadsheets, validation checks and daily delivery",

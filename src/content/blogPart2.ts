@@ -2,6 +2,226 @@ import { Article } from './types';
 
 export const BLOG_PART_2: Article[] = [
   {
+    slug: "coaching-business-admin-virtual-assistant",
+    kind: "blog",
+    title: "Coaching Business Admin: What a Virtual Assistant Handles",
+    metaTitle: "Coaching Business Admin: What a Virtual Assistant Handles",
+    metaDescription: "20 admin tasks a virtual assistant can handle for coaches: discovery call booking, client onboarding, session prep, CRM updates, invoices and follow-ups.",
+    excerpt: "Free up hours for coaching and client work by handing discovery call booking, onboarding, session prep, inbox triage and invoicing to a virtual assistant.",
+    primaryKeyword: "coaching business admin virtual assistant",
+    datePublished: "2026-12-04",
+    image: "/blog/coaching-business-admin-virtual-assistant.webp",
+    imageAlt: "Coaching business admin: scheduling, client onboarding, inbox and CRM, and billing admin handled by a virtual assistant",
+    readMinutes: 6,
+    intro: [
+      "A virtual assistant for a coaching business handles the recurring admin around every client: booking discovery calls, sending intake forms and calendar invites, preparing session notes, updating your CRM, sending invoices and following up on renewals. That leaves you free to focus on coaching sessions, programs and client outcomes.",
+      "Below are the main admin areas coaches delegate first, plus how to keep client communication personal. Explore our [virtual assistant for coaches](/virtual-assistant-for-coaches) and [personal assistant](/personal-assistant) pages if you want support across both work and calendar.",
+    ],
+    sections: [
+      {
+        heading: "Scheduling and discovery calls",
+        bullets: [
+          "Manage your calendar and protect focus blocks for coaching sessions",
+          "Confirm discovery calls and send reminders to reduce no-shows",
+          "Reschedule sessions cleanly across US, UK or UAE time zones",
+          "Send prep questions before a call so you start informed",
+        ],
+      },
+      {
+        heading: "Client onboarding and session prep",
+        bullets: [
+          "Send welcome emails, intake forms and approved agreements after a client signs",
+          "Create the client folder and shared session-notes document",
+          "Send pre-session reminders and post-session action-item summaries",
+          "Track package sessions remaining and flag upcoming renewals",
+        ],
+      },
+      {
+        heading: "Inbox, CRM and content admin",
+        bullets: [
+          "Triage the inbox into Act, Read, Waiting and Archive using [safe email delegation](/blog/how-to-delegate-email-to-virtual-assistant-safely)",
+          "Log discovery leads, notes and follow-ups in your CRM",
+          "Schedule approved newsletter issues and social posts",
+          "Organize course materials, slides and client resources",
+        ],
+      },
+      {
+        heading: "Billing and renewal admin",
+        bullets: [
+          "Send invoices and payment-link reminders for coaching packages",
+          "Track overdue invoices and alert you before a session",
+          "Prepare a weekly summary of sessions held, new leads and open renewals",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How many hours a week does a coach need a virtual assistant?",
+        a: "Most solo coaches start part-time with 10 to 15 hours a week for scheduling, inbox triage, onboarding and invoicing, then add hours as client volume or group programs grow.",
+      },
+      {
+        q: "Will my coaching clients notice a virtual assistant is helping?",
+        a: "Your assistant handles logistics, reminders and drafted replies in your tone while you review sensitive messages and lead every coaching session personally.",
+      },
+      {
+        q: "What should a coach prepare before hiring a VA?",
+        a: "Write down your top five recurring admin tasks, your intake and welcome email templates, and your calendar availability rules using a simple SOP.",
+      },
+    ],
+    relatedServices: ["/virtual-assistant-for-coaches", "/personal-assistant", "/virtual-assistant"],
+    table: {
+      caption: "Coaching admin tasks by area",
+      columns: ["Area", "What the VA handles", "What stays with you"],
+      rows: [
+        ["Discovery & calendar", "Booking, confirmations, reminders, rescheduling", "Leading discovery and coaching calls"],
+        ["Onboarding", "Intake forms, welcome pack, shared notes folder", "Coaching plan and client goals"],
+        ["Inbox & CRM", "Triage, draft replies, CRM updates", "Personal or sensitive client replies"],
+        ["Billing", "Sending invoices and renewal reminders", "Pricing and payment approvals"],
+      ],
+    },
+  },
+  {
+    slug: "us-and-pakistan-time-zone-overlap",
+    kind: "blog",
+    title: "US and Pakistan Time Zone Overlap for Remote Teams",
+    metaTitle: "US and Pakistan Time Zone Overlap for Remote Teams",
+    metaDescription: "Exact hour differences between Pakistan (UTC+5) and US Eastern, Central and Pacific time, plus how remote teams schedule live overlap and async handoffs.",
+    excerpt: "Understand the exact time difference between Pakistan (UTC+5) and US time zones year-round, and how remote teams combine live overlap with async work.",
+    primaryKeyword: "US and Pakistan time zone overlap",
+    datePublished: "2026-12-04",
+    image: "/blog/us-and-pakistan-time-zone-overlap.webp",
+    imageAlt: "US and Pakistan time zone overlap: UTC+5 compared with US Eastern, Central and Pacific",
+    readMinutes: 5,
+    intro: [
+      "Pakistan runs on UTC+5 year-round with no daylight saving time. That puts Islamabad 9 hours ahead of US Eastern Time during Daylight Saving Time (EDT, UTC-4) and 10 hours ahead during Standard Time (EST, UTC-5), 10 to 11 hours ahead of US Central, and 12 to 13 hours ahead of US Pacific. Remote teams work around this either by running a dedicated US-hours shift or by pairing 3 to 4 hours of morning overlap with async handoffs.",
+      "Below is the exact offset table and practical ways US businesses structure schedules with a [virtual assistant in Pakistan](/hire-virtual-assistant-pakistan).",
+    ],
+    sections: [
+      {
+        heading: "Exact time difference (Pakistan vs US)",
+        paragraphs: [
+          "Because the US observes Daylight Saving Time from March to November and Pakistan stays on UTC+5 all year, the gap shifts by one hour twice a year:",
+        ],
+        bullets: [
+          "US Eastern (NY, Miami): +9 hours in summer (EDT), +10 hours in winter (EST)",
+          "US Central (Chicago, Dallas): +10 hours in summer (CDT), +11 hours in winter (CST)",
+          "US Mountain (Denver): +11 hours in summer (MDT), +12 hours in winter (MST)",
+          "US Pacific (LA, SF): +12 hours in summer (PDT), +13 hours in winter (PST)",
+        ],
+      },
+      {
+        heading: "Two ways US teams schedule remote assistants",
+        bullets: [
+          "1. Dedicated US-hours shift: common for [B2B cold calling](/cold-calling), [appointment setting](/appointment-setting) and live inbox coverage when your team needs real-time calls during 9 a.m. to 5 p.m. Eastern or Central.",
+          "2. Split or overlap shift: your assistant works late afternoon and evening in Pakistan (for example 4 p.m. to midnight PKT, which covers morning to early afternoon US Eastern), giving 4+ hours of live overlap plus quiet focus time for data entry, bookkeeping or research.",
+        ],
+      },
+      {
+        heading: "How to make async handoffs work smoothly",
+        bullets: [
+          "Agree on a fixed daily check-in window in your time zone",
+          "Use written SOPs and a shared task list so work does not wait on a live call",
+          "Ask for a 5-line end-of-day summary and a [weekly report](/blog/virtual-assistant-weekly-report-template) so you start your morning knowing what is done",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does Pakistan observe Daylight Saving Time?",
+        a: "No. Pakistan Standard Time (PKT) stays at UTC+5 year-round, so the hour difference with US time zones changes by one hour when the US switches clocks in March and November.",
+      },
+      {
+        q: "Can a virtual assistant in Pakistan work full US business hours?",
+        a: "Yes. Working US Eastern or Central hours is standard for managed agencies supporting US teams, especially for appointment setting, cold calling and live executive support.",
+      },
+      {
+        q: "What about UAE business hours from Pakistan?",
+        a: "Pakistan (UTC+5) is just 1 hour ahead of the UAE (UTC+4), so a Pakistani assistant can cover almost the entire Dubai workday during normal daytime hours.",
+      },
+    ],
+    relatedServices: ["/hire-virtual-assistant-pakistan", "/appointment-setting", "/virtual-assistant"],
+    table: {
+      caption: "Pakistan (UTC+5) vs US time zones",
+      columns: ["US Time Zone", "Summer (DST)", "Winter (Standard)", "9 AM US = PKT"],
+      rows: [
+        ["US Eastern (ET)", "+9 hours", "+10 hours", "6 PM (DST) / 7 PM (Std)"],
+        ["US Central (CT)", "+10 hours", "+11 hours", "7 PM (DST) / 8 PM (Std)"],
+        ["US Mountain (MT)", "+11 hours", "+12 hours", "8 PM (DST) / 9 PM (Std)"],
+        ["US Pacific (PT)", "+12 hours", "+13 hours", "9 PM (DST) / 10 PM (Std)"],
+      ],
+    },
+  },
+  {
+    slug: "data-entry-va-tasks-and-accuracy-checks",
+    kind: "blog",
+    title: "Data Entry VA Tasks and Accuracy Checks That Prevent Errors",
+    metaTitle: "Data Entry VA Tasks and Accuracy Checks (Practical Guide)",
+    metaDescription: "Common data entry virtual assistant tasks across CRM, spreadsheets and catalogs, plus 5 simple accuracy checks that keep your records clean.",
+    excerpt: "What a data entry virtual assistant handles across CRM, spreadsheets, catalogs and documents, and the simple validation and spot-check rules that prevent costly mistakes.",
+    primaryKeyword: "data entry va tasks",
+    datePublished: "2026-12-04",
+    image: "/blog/data-entry-va-tasks-and-accuracy-checks.webp",
+    imageAlt: "Data entry VA tasks and accuracy checks: field rules, deduplication, spot checks and no guessing",
+    readMinutes: 6,
+    intro: [
+      "A data entry virtual assistant handles recurring record work across your CRM, spreadsheets, ecommerce catalogs, invoices and documents: entering new contacts, cleaning duplicates, formatting fields, updating product listings and digitizing PDFs. Accuracy comes from three habits: written field rules, a 'never guess' escalation rule for unclear data, and a quick spot-check on every batch.",
+      "Below are the tasks teams delegate most often to a [data entry virtual assistant](/data-entry-virtual-assistant) and the five checks that keep error rates low.",
+    ],
+    sections: [
+      {
+        heading: "Common data entry VA tasks",
+        bullets: [
+          "CRM updates: new leads, contact details, company fields, deal stages and call notes",
+          "Spreadsheets: formatting, deduplication, data cleanup and weekly summary sheets",
+          "Ecommerce catalogs: titles, SKUs, prices, stock updates and product attributes",
+          "Documents and finance admin: entering bills, receipts and timesheets into your system",
+        ],
+      },
+      {
+        heading: "5 accuracy checks that prevent errors",
+        bullets: [
+          "1. Written field rules: define exact formats for dates, phone numbers, capitalization and required fields before work starts.",
+          "2. Data validation in sheets: use dropdowns, required columns and format checks so invalid entries are caught immediately.",
+          "3. Deduplication before adding: search by email, domain or phone before creating a new CRM record.",
+          "4. Never guess rule: any missing, conflicting or unreadable field goes into an 'open questions' list for your review.",
+          "5. Sample spot-checks: review 5 to 10 random rows from each completed batch during the first two weeks.",
+        ],
+      },
+      {
+        heading: "Keeping your data secure",
+        paragraphs: [
+          "Give your data entry assistant their own user login with role-based permissions (able to edit records, without bulk database export or delete rights). See our [secure access checklist](/blog/give-virtual-assistant-secure-access) and [CRM hygiene checklist](/blog/crm-hygiene-checklist-for-small-teams).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I test a data entry virtual assistant before hiring?",
+        a: "Give a short paid trial task using sample data, such as cleaning 30 messy spreadsheet rows or formatting 20 contact records against your written field rules, and check accuracy and speed.",
+      },
+      {
+        q: "Can a data entry VA work directly inside my CRM or ERP?",
+        a: "Yes. Most teams give the assistant their own login with two-factor authentication and role permissions limited to the records they maintain.",
+      },
+      {
+        q: "What should a VA do when source data is incomplete or unclear?",
+        a: "Never guess. Log the row and question in a shared open-questions tab so you can confirm the right value in one quick review.",
+      },
+    ],
+    relatedServices: ["/data-entry-virtual-assistant", "/virtual-assistant", "/bookkeeping-virtual-assistant"],
+    table: {
+      caption: "Data entry accuracy checklist",
+      columns: ["Check", "When it runs", "What it catches"],
+      rows: [
+        ["Field & format rules", "Before batch starts", "Inconsistent dates, phones and naming"],
+        ["Sheet validation", "During entry", "Typos, wrong dropdowns and blank required fields"],
+        ["Duplicate search", "Before adding records", "Duplicate contacts and companies in CRM"],
+        ["Open-questions log", "On unclear rows", "Guessed or invented data"],
+        ["Spot-check sample", "End of batch", "Pattern mistakes early in onboarding"],
+      ],
+    },
+  },
+  {
     slug: "how-to-delegate-email-to-virtual-assistant-safely",
     kind: "blog",
     title: "How to Delegate Email to a Virtual Assistant Safely",

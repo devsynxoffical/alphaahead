@@ -147,6 +147,18 @@ POSTS = {
     kicker='INBOX DELEGATION', h1='How to Delegate <em>Email</em> to a Virtual Assistant',
     sub='Gmail and Outlook delegation, triage rules, drafts and approval limits.',
     ctitle='SAFE INBOX SETUP', rows=nums([('1', 'Use delegation', 'Never share your password'), ('2', '4 inbox labels', 'Act, Read, Waiting, Archive'), ('3', 'Drafts first', 'Approve before sending'), ('4', 'Escalation rule', 'Money & legal stay yours')])),
+  'data-entry-va-tasks-and-accuracy-checks': dict(img='MYomVPpR5FU.jpg', pos='55% 30%', fs=80, cardpos='right: 50px; bottom: 50px;',
+    kicker='DATA ENTRY GUIDE', h1='Data Entry VA Tasks &amp; <em>Accuracy Checks</em>',
+    sub='CRM, spreadsheets, catalogs and simple checks that prevent errors.',
+    ctitle='ACCURACY SYSTEM', rows=nums([('1', 'Field rules', 'Dates, names & formats'), ('2', 'Deduplication', 'Merge & flag incomplete'), ('3', 'Spot checks', 'Sample batch review'), ('4', 'No guessing', 'Log edge cases for you')])),
+  'us-and-pakistan-time-zone-overlap': dict(img='1LyBcHrH4J8.jpg', pos='55% 25%', fs=80, cardpos='right: 50px; bottom: 50px;',
+    kicker='REMOTE SCHEDULING', h1='<em>US and Pakistan</em> Time Zone Overlap',
+    sub='How remote teams align US Eastern, Central and Pacific shifts with UTC+5.',
+    ctitle='TIME DIFFERENCES', rows=nums([('PK', 'Pakistan (UTC+5)', 'No daylight saving'), ('ET', 'US Eastern', '+9h EDT / +10h EST'), ('CT', 'US Central', '+10h CDT / +11h CST'), ('PT', 'US Pacific', '+12h PDT / +13h PST')])),
+  'coaching-business-admin-virtual-assistant': dict(img='JaoVGh5aJ3E.jpg', pos='55% 20%', fs=78, cardpos='right: 50px; bottom: 50px;',
+    kicker='COACHING ADMIN', h1='Coaching Business Admin: What a <em>VA Handles</em>',
+    sub='Discovery call booking, client onboarding, session prep and follow-ups.',
+    ctitle='WEEKLY ADMIN', rows=nums([('1', 'Scheduling', 'Discovery & client calls'), ('2', 'Onboarding', 'Intake forms & invites'), ('3', 'Inbox & CRM', 'Notes & session reminders'), ('4', 'Billing admin', 'Invoices & renewals')])),
 }
 
 for slug, p in POSTS.items():
