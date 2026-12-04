@@ -1,0 +1,57 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 860px; overflow: hidden; }
+  body { font-family: "Segoe UI", Arial, sans-serif; background: radial-gradient(circle at 80% 15%, #1e3a6e 0%, #0e1e38 62%, #091326 100%); color: #1f2430; position: relative; }
+  .grid { position: absolute; inset: 0; opacity: .07; background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px); background-size: 48px 48px; }
+  .card { position: absolute; background: #fff; border-radius: 26px; box-shadow: 0 32px 72px rgba(0,0,0,.38); padding: 28px 32px; }
+  .card h4 { font-size: 15px; letter-spacing: .12em; color: #DC520E; font-weight: 800; margin-bottom: 16px; }
+  .main { left: 56px; top: 56px; width: 650px; height: 470px; }
+  .call-top { display: flex; align-items: center; gap: 16px; padding-bottom: 18px; border-bottom: 2px solid #eef0f4; }
+  .dot { width: 16px; height: 16px; border-radius: 50%; background: #16a34a; box-shadow: 0 0 0 6px rgba(22,163,74,.18); }
+  .call-top b { font-size: 24px; color: #0f1f3a; }
+  .call-top span { margin-left: auto; background: #fdeee6; color: #DC520E; font-weight: 800; font-size: 14px; padding: 7px 14px; border-radius: 20px; }
+  .step { display: flex; align-items: center; gap: 16px; padding: 16px 0; border-bottom: 1px solid #eef0f4; }
+  .step:last-child { border: 0; }
+  .step i { flex: 0 0 38px; height: 38px; border-radius: 12px; background: #0f1f3a; color: #fff; font-style: normal; font-weight: 800; font-size: 18px; display: flex; align-items: center; justify-content: center; }
+  .step b { font-size: 20px; color: #0f1f3a; display: block; }
+  .step small { font-size: 15px; color: #6b7487; }
+  .side { right: 56px; top: 56px; width: 400px; height: 470px; }
+  .stat { background: #f7f8fa; border: 1px solid #eceff4; border-radius: 16px; padding: 16px 18px; margin-bottom: 12px; }
+  .stat b { display: block; font-size: 22px; color: #0f1f3a; }
+  .stat span { font-size: 15px; color: #6b7487; font-weight: 600; }
+  .stat.hi { background: #fdf4ef; border-color: #f8d5c1; }
+  .stat.hi b { color: #DC520E; }
+  .bot { left: 56px; right: 56px; bottom: 56px; height: 240px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .bot-left { flex: 1; }
+  .bot-left h3 { font-size: 24px; color: #0f1f3a; margin-bottom: 10px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 10px; }
+  .badges span { background: #e7f6ee; color: #1d7a4a; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 20px; }
+  .crm { background: #0f1f3a; color: #fff; border-radius: 18px; padding: 20px 26px; width: 340px; }
+  .crm small { color: #ffb27a; font-weight: 700; letter-spacing: .1em; font-size: 13px; display: block; margin-bottom: 6px; }
+  .crm b { font-size: 20px; display: block; }
+</style></head>
+<body><div class="grid"></div>
+  <div class="card main">
+    <h4>LIVE B2B CALL STRUCTURE</h4>
+    <div class="call-top"><i class="dot"></i><b>Outbound Call · US Hours</b><span>Live Caller</span></div>
+    <div class="step"><i>1</i><div><b>Opener &amp; honest disclosure</b><small>Who we are and why we are calling</small></div></div>
+    <div class="step"><i>2</i><div><b>2-3 discovery questions</b><small>Qualify against your exact criteria</small></div></div>
+    <div class="step"><i>3</i><div><b>Book the meeting</b><small>Calendar invite sent straight to your closer</small></div></div>
+  </div>
+  <div class="card side">
+    <h4>LOGGED IN YOUR CRM</h4>
+    <div class="stat hi"><b>Every dial logged</b><span>Notes, outcome &amp; next step</span></div>
+    <div class="stat"><b>Target accounts</b><span>Your list or built to criteria</span></div>
+    <div class="stat"><b>Objection notes</b><span>Used to refine the script weekly</span></div>
+  </div>
+  <div class="card bot">
+    <div class="bot-left">
+      <h4>COMPLIANCE BUILT IN</h4>
+      <h3>Federal &amp; state rules respected</h3>
+      <div class="badges"><span>8 a.m. – 9 p.m. local time</span><span>DNC scrubbed</span><span>No robocalls</span><span>Opt-outs honored</span></div>
+    </div>
+    <div class="crm"><small>WEEKLY SUMMARY</small><b>Dials, connects, qualified leads &amp; meetings held</b></div>
+  </div>
+</body></html>

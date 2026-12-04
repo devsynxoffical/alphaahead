@@ -5,10 +5,11 @@ import {
   FaListUl, FaFileAlt, FaPhoneAlt, FaChartBar, FaBalanceScale,
 } from 'react-icons/fa';
 import ServiceSummary from '../components/seo/ServiceSummary';
+import '../components/seo/VaShowcase.css';
 import './AboutPage.css';
 import './ColdCallingDetails.css';
 
-/** B2B cold calling service page (rewritten 30 Nov 2026: B2B only, no real estate, no unsupported claims). */
+/** B2B cold calling service page (VaShowcase visual redesign 4 Dec 2026: B2B only, compliance box preserved). */
 const INDUSTRIES = [
   { icon: <FaLaptopCode />, title: 'SaaS and software', text: 'Book demos with operations, finance or IT leads from your target accounts, and follow up trial sign-ups by phone.' },
   { icon: <FaBullhorn />, title: 'Marketing and creative agencies', text: 'Reach founders and marketing managers who fit your niche and book discovery calls for your account team.' },
@@ -35,26 +36,41 @@ const REPORT = [
 
 const ColdCallingDetails: React.FC = () => (
   <>
-    <section className="about-hero">
-      <div className="aa-container about-hero__inner">
-        <p className="aa-eyebrow" style={{ color: '#ffb48c' }}>Outsourced B2B cold calling</p>
-        <h1>B2B Cold Calling Services</h1>
-        <p className="about-hero__lead">
-          Trained callers who prospect your target accounts, qualify interest and book meetings for your sales team, working
-          your US or UAE business hours inside your CRM and dialer. We work with SaaS companies, agencies, insurance agencies,
-          solar installers and service businesses. Real estate calling is handled by our sister brand{' '}
-          <a href="https://zingoassist.us/" style={{ color: '#ffb48c' }}>Zingo Assist</a>.
-        </p>
-        <div style={{ display: 'flex', gap: '.8rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
-          <Link to="/contact" className="aa-btn aa-btn--primary">Get a free quote <span className="aa-arrow" aria-hidden="true">→</span></Link>
-          <a href="tel:+14245427170" className="aa-btn aa-btn--ghost"><FaPhoneAlt aria-hidden="true" /> +1 424-542-7170</a>
+    <section className="vah">
+      <div className="aa-container vah__inner">
+        <div>
+          <Link to="/services" className="vah__back">← All services</Link>
+          <div><span className="vah__eyebrow"><i aria-hidden="true" />Outsourced B2B cold calling</span></div>
+          <h1>B2B Cold Calling <em>Services</em></h1>
+          <p className="vah__lead">
+            Trained callers who prospect your target accounts, qualify interest and book meetings for your sales team,
+            working your US or UAE business hours inside your CRM and dialer. Real estate calling is handled by our
+            sister brand <a href="https://zingoassist.us/" style={{ color: '#ffb48c' }}>Zingo Assist</a>.
+          </p>
+          <div className="vah__ctas">
+            <Link to="/contact" className="aa-btn aa-btn--primary">Get a free quote <span className="aa-arrow" aria-hidden="true">→</span></Link>
+            <a href="tel:+14245427170" className="aa-btn aa-btn--ghost"><FaPhoneAlt aria-hidden="true" /> +1 424-542-7170</a>
+          </div>
+          <ul className="vah__chips">
+            <li><FaCheckCircle aria-hidden="true" /> US or UAE hours</li>
+            <li><FaCheckCircle aria-hidden="true" /> Live callers only</li>
+            <li><FaCheckCircle aria-hidden="true" /> DNC scrubbed</li>
+          </ul>
         </div>
+        <img
+          className="vah__img"
+          src="/services-cc/cold-calling-hero.webp"
+          alt="B2B cold calling structure: live US-hours caller, CRM logging, compliance checks and weekly summary"
+          width={1200}
+          height={860}
+          loading="eager"
+        />
       </div>
     </section>
 
     <ServiceSummary />
 
-    <section className="aa-section">
+    <section className="aa-section" id="who-it-is-for">
       <div className="aa-container">
         <div className="aa-head aa-center reveal">
           <p className="aa-eyebrow">Who it is for</p>
@@ -73,7 +89,7 @@ const ColdCallingDetails: React.FC = () => (
       </div>
     </section>
 
-    <section className="aa-section aa-section--soft">
+    <section className="aa-section aa-section--soft" id="how-it-works">
       <div className="aa-container">
         <div className="aa-head aa-center reveal">
           <p className="aa-eyebrow">How it works</p>
@@ -97,8 +113,16 @@ const ColdCallingDetails: React.FC = () => (
       </div>
     </section>
 
-    <section className="aa-section">
-      <div className="aa-container about-grid">
+    <section className="aa-section" id="reporting-and-compliance">
+      <div className="aa-container vad" style={{ marginBottom: '3rem' }}>
+        <img
+          className="vad__img reveal"
+          src="/services-cc/cold-calling-day.webp"
+          alt="B2B cold calling campaign flow: lists, scripts, calling, weekly reporting and CRM visibility"
+          width={1120}
+          height={840}
+          loading="lazy"
+        />
         <div className="reveal">
           <p className="aa-eyebrow">Calls and reporting</p>
           <h2 className="aa-h2">What you see every week</h2>
@@ -106,7 +130,7 @@ const ColdCallingDetails: React.FC = () => (
             Call volume depends on your dialer, list quality and how deep each qualification goes, so we agree targets with you
             after the first week of calling rather than promising a number up front. You always see the full activity.
           </p>
-          <ul className="about-list" style={{ marginTop: '1rem' }}>
+          <ul className="vad__list">
             {REPORT.map(r => <li key={r}><FaCheckCircle aria-hidden="true" /> <span>{r}</span></li>)}
           </ul>
           <p style={{ marginTop: '1rem' }}>
@@ -114,7 +138,10 @@ const ColdCallingDetails: React.FC = () => (
             the <Link to="/blog/appointment-setter-kpis" className="about-link">appointment setter KPIs</Link> we track.
           </p>
         </div>
-        <aside className="about-facts reveal reveal-d1" aria-label="Compliance">
+      </div>
+
+      <div className="aa-container">
+        <aside className="about-facts reveal" aria-label="Compliance">
           <h2><FaBalanceScale aria-hidden="true" /> Compliance basics</h2>
           <dl>
             <div><dt>Calling hours</dt><dd>8 a.m. to 9 p.m. in the prospect's local time under federal rules; some states are stricter.</dd></div>
@@ -127,6 +154,16 @@ const ColdCallingDetails: React.FC = () => (
           </p>
           <p style={{ fontSize: '.85rem', opacity: .8, marginTop: '.5rem' }}>General information, not legal advice.</p>
         </aside>
+      </div>
+    </section>
+
+    <section className="aa-section aa-section--soft">
+      <div className="aa-container">
+        <div className="vac reveal">
+          <h2>Ready to book more B2B sales conversations?</h2>
+          <p>Tell us your target market, calling hours and qualification criteria, and we will put together a clear plan.</p>
+          <Link to="/contact" className="aa-btn aa-btn--primary">Get a free quote <span className="aa-arrow" aria-hidden="true">→</span></Link>
+        </div>
       </div>
     </section>
   </>
