@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 4 Dec 2026 (C73: /cold-calling & /lead-generation VaShowcase redesign; C72 Bing verified + sitemap submitted; earlier C63-C71). Every SEO run and every update to the owner must refresh this file.
+Updated: 4 Dec 2026 (C74: new post /blog/how-to-measure-virtual-assistant-performance; C73 /cold-calling & /lead-generation redesign; C72 Bing verified + sitemap submitted; earlier C63-C71). Every SEO run and every update to the owner must refresh this file.
 
 ## Done
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
@@ -14,7 +14,7 @@ Updated: 4 Dec 2026 (C73: /cold-calling & /lead-generation VaShowcase redesign; 
 - PAUSED by the owner on 30 Nov 2026: 12-hour monitor, daily post, 7 Dec and 4 Jan runs are all disabled. Nothing runs automatically until the owner asks to resume.
 
 ## Remaining (paused, was automatic)
-- Daily post: 18 topics left in RUNBOOK section 0f queue (one per day)
+- Daily post: 17 topics left in RUNBOOK section 0f queue (one per day)
 - Ranking tuning from GSC data, twice a day (needs 3 to 8 weeks of data)
 
 ## Off-page (owner has company email since 1 Dec)

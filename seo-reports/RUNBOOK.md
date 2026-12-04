@@ -130,7 +130,7 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - [ ] Virtual assistant for UAE SMEs: WhatsApp Business workflows
 - [ ] Month-end close checklist for small businesses (bookkeeping VA)
 - [ ] QuickBooks Online vs Xero: what a bookkeeping VA needs from you
-- [ ] How to measure a virtual assistant's performance
+- [x] 4 Dec: /blog/how-to-measure-virtual-assistant-performance (C74)
 - [ ] Remote assistant onboarding checklist (security first)
 - [ ] Virtual assistant for consultants
 - [ ] Startup investor update template and how a VA prepares it

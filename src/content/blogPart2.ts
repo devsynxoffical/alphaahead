@@ -2,6 +2,94 @@ import { Article } from './types';
 
 export const BLOG_PART_2: Article[] = [
   {
+    slug: "how-to-measure-virtual-assistant-performance",
+    kind: "blog",
+    title: "How to Measure a Virtual Assistant's Performance (Practical KPIs)",
+    metaTitle: "How to Measure a Virtual Assistant's Performance (2026)",
+    metaDescription: "Learn how to measure a virtual assistant's performance with clear output metrics, accuracy checks, communication habits and 30/60/90-day reviews.",
+    excerpt: "Four practical metrics to measure a virtual assistant's performance without micromanaging: on-time completion, accuracy, responsiveness and SOP adherence, plus role-by-role KPIs.",
+    primaryKeyword: "how to measure virtual assistant performance",
+    datePublished: "2026-12-04",
+    image: "/blog/how-to-measure-virtual-assistant-performance.webp",
+    imageAlt: "Manager reviewing virtual assistant performance metrics: task completion, accuracy, responsiveness and review cadence",
+    readMinutes: 6,
+    intro: [
+      "You measure a virtual assistant's performance on four outputs: tasks completed on time against written SOPs, accuracy and rework rate, communication responsiveness during agreed hours, and consistency across weekly reports. Tracking outputs rather than online hours or keystrokes gives you a fair picture of whether the role is saving you time.",
+      "Below are the four core metrics, a role-by-role table for admin, bookkeeping, data entry and appointment setting, and a simple 30, 60 and 90-day review rhythm. If you are still setting up your assistant's routine, pair this guide with our [virtual assistant services](/virtual-assistant) page and our [weekly report template](/blog/virtual-assistant-weekly-report-template).",
+    ],
+    sections: [
+      {
+        heading: "Why output metrics beat tracking online hours",
+        paragraphs: [
+          "When someone works remotely, watching green status dots or counting hours tells you they were at a desk, not whether the inbox is clear or the CRM is clean. Output metrics focus on finished, verifiable work that removes tasks from your plate.",
+          "Clear metrics also help your assistant. When both sides agree on what good looks like in writing, your VA knows where to focus and how to flag blockers early.",
+        ],
+      },
+      {
+        heading: "The 4 core metrics for any virtual assistant",
+        bullets: [
+          "1. On-time task completion: share of recurring daily and weekly tasks finished by the agreed deadline.",
+          "2. Accuracy and rework rate: how often work needs to be corrected, such as misrouted emails, formatting errors or unflagged duplicates.",
+          "3. Responsiveness and communication: replying within the agreed window during working hours, asking questions before guessing and sending clean end-of-day updates.",
+          "4. SOP adherence and initiative: following your written checklists consistently and suggesting updates when a process changes. See [how to write SOPs for a VA](/blog/virtual-assistant-sop-template).",
+        ],
+      },
+      {
+        heading: "Performance metrics by role",
+        paragraphs: [
+          "Once the four core habits are in place, add two or three numbers specific to the role your assistant handles. For sales roles, our [appointment setter KPIs guide](/blog/appointment-setter-kpis) breaks down each funnel formula in detail.",
+        ],
+        bullets: [
+          "Executive or admin VA: inbox triaged on schedule, meetings booked accurately, zero double-booked calendar slots",
+          "Bookkeeping VA: transactions categorized daily, receipts matched, accounts reconciled cleanly for your CPA",
+          "Data entry VA: records entered or cleaned per day against field rules, spot-check sample accuracy, duplicates merged",
+          "Appointment setter: attempts, contact rate, qualified meetings booked, show rate and closer acceptance",
+        ],
+      },
+      {
+        heading: "How to review performance without micromanaging",
+        bullets: [
+          "Daily 5-line check-in: what got done, what is next and any blocker.",
+          "Weekly 15-minute review: read the Friday report, check the 3 to 5 key numbers and give quick feedback.",
+          "30-day review: confirm core SOPs are running smoothly and fix any unclear steps.",
+          "60-day review: measure how many hours the VA is saving you and add the next block of tasks.",
+          "90-day review: agree on expanded ownership, such as [executive assistant](/business-assistant) coordination or cross-team reporting.",
+        ],
+      },
+      {
+        heading: "What not to measure",
+        paragraphs: [
+          "Avoid judging performance by mouse movement, constant screenshot monitoring or raw message count. Invasive tracking erodes trust and encourages busy work instead of thoughtful execution. Start with a clear [7-day onboarding plan](/blog/onboard-virtual-assistant-7-days), written SOPs and a weekly report.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does it take to see if a virtual assistant is performing well?",
+        a: "You can see communication and reliability in the first week, and steady task speed by day 30 once your SOPs and tools are familiar. Give the first 2 to 4 weeks for learning your preferences before judging long-term pace.",
+      },
+      {
+        q: "What should I do if my virtual assistant misses deadlines or makes repeat mistakes?",
+        a: "First check whether the SOP or deadline was clear in writing. Review two or three specific examples together on a short call, clarify the expected standard, and track that metric for two weeks to see if it improves.",
+      },
+      {
+        q: "Should I use time-tracking software for a virtual assistant?",
+        a: "A simple log of hours worked alongside a daily task summary is enough for most teams. Pair time logs with output metrics so you know both how much time was spent and what was delivered.",
+      },
+    ],
+    relatedServices: ["/virtual-assistant", "/business-assistant", "/bookkeeping-virtual-assistant"],
+    table: {
+      caption: "Performance metrics by virtual assistant role",
+      columns: ["Role", "Primary output metrics", "Quality check"],
+      rows: [
+        ["Executive or admin VA", "Inbox triaged on schedule, meetings booked accurately, follow-ups sent", "Drafts match your tone; zero double-booked calendar slots"],
+        ["Bookkeeping VA", "Transactions categorized daily, receipts matched, invoices sent", "Accounts reconcile cleanly; unclear items flagged for your CPA"],
+        ["Data entry VA", "Records entered or cleaned per day against field rules", "Spot-check sample accuracy; duplicates merged"],
+        ["Appointment setter", "Attempts, contact rate, qualified meetings booked, show rate", "Closers accept booked meetings as qualified"],
+      ],
+    },
+  },
+  {
     slug: "virtual-assistant-weekly-report-template",
     kind: "blog",
     title: "Virtual Assistant Weekly Report Template (Free, Copy and Paste)",

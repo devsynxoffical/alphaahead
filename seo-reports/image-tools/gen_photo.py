@@ -135,6 +135,10 @@ POSTS = {
     kicker='LEGAL ADMIN', h1='Virtual Assistant for <em>Solo Lawyers</em>: 25 Tasks',
     sub='Intake, calendar, documents, billing and marketing within ethics rules.',
     ctitle='NON-LAWYER ADMIN', rows=nums([('5', 'Client intake', 'Consults & engagement'), ('5', 'Calendar', 'Deadlines & agendas'), ('5', 'Documents', 'Formatting & binders'), ('10', 'Billing & admin', 'ABA Rule 5.3 supervised')])),
+  'how-to-measure-virtual-assistant-performance': dict(img='xLBNRz5Fy78.jpg', pos='60% 30%', fs=76, cardpos='right: 50px; bottom: 50px;',
+    kicker='MANAGEMENT GUIDE', h1='How to Measure a Virtual Assistant\'s <em>Performance</em>',
+    sub='Clear output metrics, quality checks, communication and weekly rhythm.',
+    ctitle='WHAT TO TRACK', rows=nums([('1', 'Task completion', 'On time against SOP'), ('2', 'Accuracy & quality', 'Rework rate & errors'), ('3', 'Responsiveness', 'Check-ins & questions'), ('4', 'Review cadence', '30, 60 and 90 days')])),
 }
 
 for slug, p in POSTS.items():

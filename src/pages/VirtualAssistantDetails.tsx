@@ -91,7 +91,9 @@ const VirtualAssistantDetails: React.FC = () => (
           <p className="aa-lead">
             Your virtual administrative assistant follows a set routine in your time zone, so the small jobs stop piling up
             and you start each day knowing what is done. Copy our{' '}
-            <Link to="/blog/virtual-assistant-weekly-report-template" style={{ color: 'var(--aa-orange)', fontWeight: 700 }}>virtual assistant weekly report template</Link>.
+            <Link to="/blog/virtual-assistant-weekly-report-template" style={{ color: 'var(--aa-orange)', fontWeight: 700 }}>virtual assistant weekly report template</Link>{' '}
+            and see{' '}
+            <Link to="/blog/how-to-measure-virtual-assistant-performance" style={{ color: 'var(--aa-orange)', fontWeight: 700 }}>how to measure VA performance</Link>.
           </p>
           <ul className="vad__list">
             {DAY.map((d) => <li key={d}><FaCheckCircle aria-hidden="true" /> <span>{d}</span></li>)}
