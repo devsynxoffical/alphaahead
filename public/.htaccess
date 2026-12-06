@@ -38,7 +38,9 @@ ErrorDocument 410 /404.html
   RewriteRule ^about-us/?$ /about [NC,R=301,L]
   # US real estate pages moved to our real estate division, Zingo Assist (Nov 2026 site split)
   RewriteRule ^(real-estate-virtual-assistant|transaction-coordinator|real-estate-isa|cold-calling-for-real-estate-investors|virtual-assistant-tampa-st-petersburg)(\.html)?/?$ https://zingoassist.us/ [NC,R=301,L]
-  RewriteRule ^blog/(transaction-coordinator-cost|in-house-vs-outsourced-transaction-coordinator|real-estate-cold-calling-cost|is-real-estate-cold-calling-legal)(\.html)?/?$ https://zingoassist.us/ [NC,R=301,L]
+  RewriteRule ^blog/(transaction-coordinator-cost|in-house-vs-outsourced-transaction-coordinator|real-estate-cold-calling-cost)(\.html)?/?$ https://zingoassist.us/ [NC,R=301,L]
+  # Real estate legality post -> our general US cold calling legality guide (owner, 6 Dec 2026; was Zingo homepage)
+  RewriteRule ^blog/is-real-estate-cold-calling-legal(\.html)?/?$ /blog/is-cold-calling-illegal [NC,R=301,L]
   # Digital/IT service pages merged into one page (23 Nov 2026)
   RewriteRule ^(seo|web-development|digital-marketing|graphic-design|video-editing|it-support)(\.html)?/?$ /other-services#$1 [NC,R=301,L,NE]
   # Property management moved to our real estate division (guide 23 Nov, service page 24 Nov 2026)

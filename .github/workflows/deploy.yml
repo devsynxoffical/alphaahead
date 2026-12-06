@@ -119,7 +119,9 @@ jobs:
           check "https://alphaaheadllc.com/it-support" 301
           loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 "https://alphaaheadllc.com/property-management")
           if [ "$loc" = "301 https://zingoassist.us/virtual-property-management-services" ]; then echo "OK   $loc /property-management"; else echo "FAIL $loc /property-management"; FAIL=1; fi
-          for p in /transaction-coordinator /real-estate-isa /blog/is-real-estate-cold-calling-legal; do
+          loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 "https://alphaaheadllc.com/blog/is-real-estate-cold-calling-legal")
+          if [ "$loc" = "301 https://alphaaheadllc.com/blog/is-cold-calling-illegal" ]; then echo "OK   $loc /blog/is-real-estate-cold-calling-legal"; else echo "FAIL $loc (want 301 to /blog/is-cold-calling-illegal) /blog/is-real-estate-cold-calling-legal"; FAIL=1; fi
+          for p in /transaction-coordinator /real-estate-isa; do
             loc=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' --max-time 30 "https://alphaaheadllc.com$p")
             if [ "$loc" = "301 https://zingoassist.us/" ]; then echo "OK   $loc $p"; else echo "FAIL $loc (want 301 to Zingo) $p"; FAIL=1; fi
           done
