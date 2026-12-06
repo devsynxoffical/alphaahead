@@ -1,0 +1,403 @@
+{
+ "meta": {
+  "domain": "alphaaheadllc.com",
+  "url": "https://alphaaheadllc.com/",
+  "audit_date": "2026-12-06",
+  "pages_crawled": 64,
+  "html_pages": 64,
+  "sitemap_urls": 62,
+  "data_sources": [
+   "Google Search Console (OpenSEO, 6 Nov to 3 Dec)",
+   "GSC URL Inspection (20 URLs)",
+   "claude-seo page_checks on built HTML (byte-identical to deploy)",
+   "GitHub Actions deploy logs (live crawler checks)",
+   "claude-seo seo_updates ledger",
+   "Repo CHANGELOG (Semrush backlink export, Nov 2026)"
+  ],
+  "unavailable": [
+   "Live crawl from this container (egress proxy blocks the domain)",
+   "CrUX / PageSpeed",
+   "DataForSEO / OpenSEO paid research (2 credits left)",
+   "Common Crawl graph (blocked)",
+   "GA4 (not installed)"
+  ]
+ },
+ "summary": {
+  "health_score": 77,
+  "business_type": "Agency / B2B services (virtual assistants, appointment setting, cold calling)",
+  "top_findings": [
+   "Authority: about 2,200 referring domains, ~99% spam (AS 0-10), no clean links, no directory profiles; commercial pages sit at positions 45-80",
+   "Site is only 3 weeks old in Google: first impressions 16 Nov 2026",
+   "40 posts in 18 days during two Google core updates spreads thin authority and risks a scaled-content signal",
+   "Best-performing URL (198 impressions, pos 12.8) is a 301 to the Zingo homepage, so that demand is thrown away"
+  ],
+  "quick_wins": [
+   "Upload the disavow file",
+   "Bing Webmaster import",
+   "Clutch, GoodFirms, Crunchbase, Google Business Profile",
+   "Redirect the real-estate legality post to the matching Zingo article or to /blog/is-cold-calling-illegal"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 92,
+   "weight": 24.4,
+   "what_works": [
+    "All 20 key URLs inspected are 'Submitted and indexed', fetch SUCCESSFUL, crawled as mobile (GSC URL Inspection, 6 Dec)",
+    "Self canonicals match Google-selected canonicals on every inspected page",
+    "Googlebot, Bingbot, GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot all get HTTP 200 (deploy run #64 crawler check)",
+    "62-URL sitemap, prerendered static HTML, 301s for legacy URLs, 410 for spam URLs"
+   ],
+   "findings": [
+    {
+     "title": "Host bot challenge appears intermittently",
+     "severity": "Low",
+     "description": "The hosting firewall served 'One moment, please...' to GitHub's datacenter IPs in 1 of the last 23 deploys. Googlebot fetches are all SUCCESSFUL in GSC, so Google is not affected; AI crawlers also run from datacenters and could occasionally be served the challenge.",
+     "recommendation": "Ask the host (iHosting / LiteSpeed panel) to allowlist verified search and AI crawlers or lower the bot-protection level.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "Deploy logs show 0 'host bot challenge' attempts over the next 20 deploys"
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 58,
+   "weight": 25.6,
+   "what_works": [
+    "Answer-first 'In short' boxes, question H2s, tables and FAQs on every guide",
+    "Sourced facts, no invented prices or results"
+   ],
+   "findings": [
+    {
+     "title": "40 blog posts published in 18 days on a site with almost no authority",
+     "severity": "High",
+     "description": "datePublished counts: 6 on 17 Nov, 7 on 20 Nov, 6 on 27 Nov, 8 on 30 Nov, 6 on 4 Dec (40 posts, 17 Nov to 4 Dec). Google's November 2026 core update (10 Nov) and the pre-announced December core update (24 Nov) both overlap this window. A burst of similar how-to posts on a new, low-authority domain reads as scaled content and spreads the little authority the site has across many URLs.",
+     "recommendation": "Stop publishing volume. Max 1 to 2 posts per week, only for queries already showing in GSC. Put the effort into the 6 money pages and off-site authority.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "GSC: average position of the 6 money pages improves over 4 weeks while post count stays flat"
+    },
+    {
+     "title": "No first-hand proof on money pages (E-E-A-T)",
+     "severity": "High",
+     "description": "Commercial pages have no client reviews, no named results, no named team members with roles, no third-party ratings. Competitors ranking on page 1 (MyOutDesk, Stealth Agents, Wing, Belay) show reviews, client logos with outcomes and Clutch/Trustpilot ratings.",
+     "recommendation": "Owner supplies 3 to 5 real client quotes with permission, one or two real results, and team bios; add them to /virtual-assistant, /appointment-setting, /cold-calling, /bookkeeping-virtual-assistant.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Pages show at least one verifiable review or result"
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 86,
+   "weight": 22.2,
+   "what_works": [
+    "claude-seo page_checks on 64 built pages: titles and descriptions in range, one H1, self canonicals, no mixed content"
+   ],
+   "findings": [
+    {
+     "title": "Thin utility pages",
+     "severity": "Low",
+     "description": "page_checks flags /case-studies, /contact, /team, /sitemap under 200 words (/staff is intentionally noindex).",
+     "recommendation": "Add 100 to 200 words of real content to /case-studies and /team when the owner supplies facts.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "page_checks shows no thin-content flag"
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 90,
+   "weight": 11.1,
+   "what_works": [
+    "Organization/ProfessionalService, Service, WebPage, FAQPage, BreadcrumbList on landing pages; GSC rich results verdict PASS (Breadcrumbs) on every inspected page"
+   ],
+   "findings": [
+    {
+     "title": "sameAs lists only Facebook, Instagram and LinkedIn",
+     "severity": "Medium",
+     "description": "No Clutch, GoodFirms, Crunchbase, Trustpilot or Google Business Profile profile exists to link, so Google and AI engines cannot confirm the entity from third parties.",
+     "recommendation": "Create the profiles (directory kit is ready), then add each URL to sameAs.",
+     "effort": "Low",
+     "surface": "Off-Site Accounts",
+     "verify_check": "sameAs has 6+ third-party profiles"
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 55,
+   "weight": 11.1,
+   "what_works": [
+    "robots.txt explicitly allows GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended",
+    "llms.txt and llms-full.txt live",
+    "Answer-first blocks and speakable schema"
+   ],
+   "findings": [
+    {
+     "title": "No off-site entity footprint for AI engines to cite",
+     "severity": "High",
+     "description": "ChatGPT, Perplexity and Copilot answers for 'best virtual assistant agency' style prompts cite listicles, Clutch, G2, Reddit and Bing top results. Alpha Ahead has no profile on any of these and Bing Webmaster Tools is not set up, so there is nothing for an AI engine to retrieve and trust.",
+     "recommendation": "Bing Webmaster import, Clutch + GoodFirms + Crunchbase + Google Business Profile, 2 to 3 guest mentions or listicle inclusions.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Brand query in Perplexity/ChatGPT returns alphaaheadllc.com or its Clutch profile"
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 88,
+   "weight": 5.6,
+   "what_works": [
+    "Alt text and dimensions on all content images; real photos on recent posts"
+   ],
+   "findings": [
+    {
+     "title": "page_checks 'first image lazy loaded' flags are false positives",
+     "severity": "Info",
+     "description": "The first <img> on 15 pages is a below-the-fold logo strip, not the hero; heroes are CSS backgrounds.",
+     "recommendation": "No change needed.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "n/a"
+    }
+   ]
+  }
+ ],
+ "keyword_opportunities": {
+  "data_source": "gsc",
+  "note": "Queries from GSC 6 Nov to 3 Dec; positions are GSC averages.",
+  "items": [
+   {
+    "keyword": "is cold calling illegal",
+    "current_position": 40.7,
+    "impressions": 19,
+    "data_source": "gsc",
+    "page": "/blog/is-cold-calling-illegal"
+   },
+   {
+    "keyword": "virtual assistant for startups",
+    "current_position": 50.0,
+    "impressions": 23,
+    "data_source": "gsc",
+    "page": "/virtual-assistant-for-startups"
+   },
+   {
+    "keyword": "accounting virtual assistant",
+    "current_position": 70.1,
+    "impressions": 38,
+    "data_source": "gsc",
+    "page": "/virtual-assistant-for-accountants"
+   },
+   {
+    "keyword": "virtual staff for accounting firms",
+    "current_position": 66.2,
+    "impressions": 18,
+    "data_source": "gsc",
+    "page": "/virtual-assistant-for-accountants"
+   },
+   {
+    "keyword": "virtual assistant for accountants",
+    "current_position": 65.4,
+    "impressions": 13,
+    "data_source": "gsc",
+    "page": "/virtual-assistant-for-accountants"
+   },
+   {
+    "keyword": "virtual accounting assistant",
+    "current_position": 77.9,
+    "impressions": 14,
+    "data_source": "gsc",
+    "page": "/virtual-assistant-for-accountants"
+   },
+   {
+    "keyword": "startup virtual assistant",
+    "current_position": 54.6,
+    "impressions": 14,
+    "data_source": "gsc",
+    "page": "/virtual-assistant-for-startups"
+   },
+   {
+    "keyword": "virtual assistant for solo lawyers",
+    "current_position": 38.1,
+    "impressions": 12,
+    "data_source": "gsc",
+    "page": "/blog/virtual-assistant-for-solo-lawyers"
+   },
+   {
+    "keyword": "virtual assistant for entrepreneurs",
+    "current_position": 62.0,
+    "impressions": 12,
+    "data_source": "gsc",
+    "page": "/virtual-assistant-for-startups"
+   },
+   {
+    "keyword": "virtual assistant",
+    "current_position": 38.4,
+    "impressions": 11,
+    "data_source": "gsc",
+    "page": "/"
+   },
+   {
+    "keyword": "e-commerce appointment setter script",
+    "current_position": 19.4,
+    "impressions": 8,
+    "data_source": "gsc",
+    "page": "/blog/b2b-cold-calling-scripts"
+   },
+   {
+    "keyword": "interview questions for virtual assistant",
+    "current_position": 61.9,
+    "impressions": 8,
+    "data_source": "gsc",
+    "page": "/blog/virtual-assistant-interview-questions"
+   },
+   {
+    "keyword": "executive assistant tasks list",
+    "current_position": 13.3,
+    "impressions": 3,
+    "data_source": "gsc",
+    "page": "/blog/executive-assistant-tasks"
+   },
+   {
+    "keyword": "virtual assistant dubai",
+    "current_position": 63.5,
+    "impressions": 6,
+    "data_source": "gsc",
+    "page": "/virtual-assistant-dubai"
+   },
+   {
+    "keyword": "cheap virtual startup assistant",
+    "current_position": 27.5,
+    "impressions": 6,
+    "data_source": "gsc",
+    "page": "/virtual-assistant-for-startups"
+   }
+  ]
+ },
+ "limitations": [
+  "No live crawl from this container; built HTML audited instead (deploy uploads the same files)",
+  "No backlink refresh: last data is the owner's November Semrush export",
+  "No AI assistant visibility test (needs paid credits or manual prompts)",
+  "Core Web Vitals not measured",
+  "Performance (CWV) category not scored: no field or lab data could be collected; weights re-normalised over the 6 measured categories"
+ ],
+ "recheck": {
+  "target_date": "2027-01-05",
+  "checks": [
+   "GSC 28-day impressions vs 1,371 baseline (6 Nov-3 Dec) and clicks vs 24",
+   "Average position of /virtual-assistant-for-accountants and /virtual-assistant-for-startups (63.8 and 51.7 today)",
+   "Clean referring domains count (target 8+)",
+   "Bing Webmaster indexed pages",
+   "Manual prompts in ChatGPT, Perplexity, Gemini: 'virtual assistant agency for US small businesses', 'appointment setting services for insurance agents', 'B2B cold calling company'"
+  ]
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Critical Fixes",
+    "timeframe": "Week 1",
+    "items": [
+     "Upload disavow file (Semrush export -> scripts/build-disavow.py -> GSC disavow tool)",
+     "Bing Webmaster Tools import from GSC",
+     "Decide the real-estate legality post redirect target"
+    ]
+   },
+   {
+    "name": "Phase 2: High-Impact Improvements",
+    "timeframe": "Weeks 2-3",
+    "items": [
+     "Clutch, GoodFirms, Crunchbase, Google Business Profile, Trustpilot profiles",
+     "Real client reviews and results on the 4 money pages",
+     "Pause bulk blogging: max 1-2 posts a week"
+    ]
+   },
+   {
+    "name": "Phase 3: Content & Authority",
+    "timeframe": "Month 2",
+    "items": [
+     "3-5 clean links: partner/client sites, guest posts, listicle inclusions",
+     "Strengthen accountants and startups pages (already 100+ impressions each)"
+    ]
+   },
+   {
+    "name": "Phase 4: Monitoring & Iteration",
+    "timeframe": "Ongoing",
+    "items": [
+     "Weekly GSC review",
+     "30-day recheck on 5 Jan 2027"
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "findings_dir": "findings/",
+  "screenshots_dir": "screenshots/",
+  "fixes_dir": "fixes/"
+ },
+ "gsc": {
+  "period": "2026-11-06 to 2026-12-03",
+  "clicks": 24,
+  "queries": 158,
+  "pages": 68,
+  "first_impression_date": "2026-11-16",
+  "daily_impressions_first_week": "4-29",
+  "daily_impressions_last_3_days": "150-190",
+  "us_impressions": 691,
+  "us_clicks": 4,
+  "us_avg_position": 30.6,
+  "impressions": 1371
+ },
+ "paa_and_questions": {
+  "data_source": "GSC question queries",
+  "items": [
+   {
+    "question": "is cold calling illegal",
+    "answered_on_site": "Yes: /blog/is-cold-calling-illegal"
+   },
+   {
+    "question": "how much does a virtual assistant cost in the philippines",
+    "answered_on_site": "Yes: /blog/virtual-assistant-cost"
+   },
+   {
+    "question": "how long does it take to onboard a new virtual assistant",
+    "answered_on_site": "Yes: /blog/onboard-virtual-assistant-7-days"
+   },
+   {
+    "question": "executive assistant and personal assistant difference",
+    "answered_on_site": "Yes: /blog/executive-assistant-vs-personal-assistant"
+   },
+   {
+    "question": "is real estate cold calling legal",
+    "answered_on_site": "No: URL 301s to the Zingo homepage"
+   }
+  ]
+ },
+ "assistant_visibility": {
+  "tested_date": null,
+  "recheck_date": "2027-01-05",
+  "method": "Not run",
+  "disclaimer": "No assistant test was possible: paid credits exhausted and live fetches blocked from this environment. The owner should run the 3 prompts in recheck.checks by hand.",
+  "queries": []
+ },
+ "fix_kit": {
+  "fixes_dir": "fixes/",
+  "unconfirmed_facts": [
+   "Client reviews and permissions",
+   "Named results",
+   "Team bios",
+   "Directory profile URLs for sameAs"
+  ],
+  "files": [
+   {
+    "path": "fixes/README.md",
+    "ready_to_paste": false
+   }
+  ]
+ }
+}

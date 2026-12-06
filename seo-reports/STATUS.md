@@ -2,6 +2,14 @@
 
 Updated: 4 Dec 2026 (C77: 3 queue posts published; C74-C76 daily posts; C73 /cold-calling & /lead-generation redesign; C72 Bing verified + sitemap submitted; earlier C63-C71). Every SEO run and every update to the owner must refresh this file.
 
+## Audit 6 Dec 2026 (claude-seo v2.7.1): why results are low
+- Report: seo-reports/audit-2026-12-06/ (FULL-AUDIT-REPORT.md, ACTION-PLAN.md, PDF). Health score 77/100.
+- Not a technical problem: all key pages indexed, crawlers get 200, on-page clean.
+- Causes: (1) no clean authority, ~2,200 spam referring domains and no disavow; money pages at position 45-80;
+  (2) site visible in Google only since 16 Nov; (3) 40 posts in 18 days during two core updates;
+  (4) best URL (real estate legality post, 198 impressions, pos 12.8) redirects to the Zingo homepage.
+- GSC 6 Nov-3 Dec: 1,371 impressions, 24 clicks, daily impressions 4 -> 182.
+
 ## Done
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
 - Landing pages 30 Nov: /cold-calling rewritten as B2B with compliance box; /virtual-assistant small-business section; bookkeeping VA vs CPA + security sections
