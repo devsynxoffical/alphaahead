@@ -7,7 +7,7 @@ Updated: 4 Dec 2026 (C77: 3 queue posts published; C74-C76 daily posts; C73 /col
 - Not a technical problem: all key pages indexed, crawlers get 200, on-page clean.
 - Causes: (1) no clean authority, ~2,200 spam referring domains and no disavow; money pages at position 45-80;
   (2) site visible in Google only since 16 Nov; (3) 40 posts in 18 days during two core updates;
-  (4) best URL (real estate legality post, 198 impressions, pos 12.8) redirects to the Zingo homepage.
+  (4) best URL (real estate legality post, 198 impressions, pos 12.8) redirected to the Zingo homepage. FIXED 6 Dec (C78): now 301 to /blog/is-cold-calling-illegal.
 - GSC 6 Nov-3 Dec: 1,371 impressions, 24 clicks, daily impressions 4 -> 182.
 
 ## Done
