@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 7 Dec 2026 (C79: 3 queue posts published; C78 redirect; earlier C63-C77). Every SEO run and every update to the owner must refresh this file.
+Updated: 7 Dec 2026 (C80: 4 AEO/SEO/GEO queue posts published; C79 3 queue posts; C78 redirect; earlier C63-C77). Every SEO run and every update to the owner must refresh this file.
 
 ## Audit 6 Dec 2026 (claude-seo v2.7.1): why results are low
 - Report: seo-reports/audit-2026-12-06/ (FULL-AUDIT-REPORT.md, ACTION-PLAN.md, PDF). Health score 77/100.
@@ -22,7 +22,7 @@ Updated: 7 Dec 2026 (C79: 3 queue posts published; C78 redirect; earlier C63-C77
 - PAUSED by the owner on 30 Nov 2026: 12-hour monitor, daily post, 7 Dec and 4 Jan runs are all disabled. Nothing runs automatically until the owner asks to resume.
 
 ## Remaining (paused, was automatic)
-- Daily post: 9 topics left in RUNBOOK section 0f queue (one per day)
+- Daily post: 3 actionable topics left in RUNBOOK section 0f queue (plus VA cost in Dubai skipped until pricing is provided)
 - Ranking tuning from GSC data, twice a day (needs 3 to 8 weeks of data)
 
 ## Off-page (owner has company email since 1 Dec)

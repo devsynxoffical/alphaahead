@@ -81,7 +81,7 @@ export const SERVICE_FAQS: Record<string, Faq[]> = {
     },
     {
       q: "Do your teams work in US or UAE business hours?",
-      a: "Yes, our team works US business hours (Eastern and Pacific) as well as UAE business hours. We agree on the working schedule during onboarding so your assistant or team is online when you and your clients are. If you need a split or extended schedule, tell us and we will plan coverage around it.",
+      a: "Yes, our team works US business hours (Eastern and Pacific) as well as UAE business hours (including [WhatsApp Business workflows for UAE SMEs](/blog/virtual-assistant-uae-whatsapp-workflows)). We agree on the working schedule during onboarding so your assistant or team is online when you and your clients are, and founders can use our [inbox zero guide](/blog/inbox-zero-for-founders-with-assistant) for daily email triage.",
     },
     {
       q: "How does hiring a virtual assistant with Alpha Ahead work?",

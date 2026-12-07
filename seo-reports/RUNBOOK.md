@@ -125,13 +125,13 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - [x] 4 Dec: /blog/us-and-pakistan-time-zone-overlap (C77)
 - [x] 30 Nov: /blog/executive-assistant-vs-personal-assistant (C59)
 - [x] 7 Dec: /blog/insurance-agency-renewal-checklist (C78)
-- [ ] Inbox zero for founders with an assistant
+- [x] 7 Dec: /blog/inbox-zero-for-founders-with-assistant (C80)
 - [x] 4 Dec: /blog/how-to-delegate-email-to-virtual-assistant-safely (C76)
-- [ ] Virtual assistant for UAE SMEs: WhatsApp Business workflows
+- [x] 7 Dec: /blog/virtual-assistant-uae-whatsapp-workflows (C80)
 - [x] 7 Dec: /blog/month-end-close-checklist-small-business (C78)
-- [ ] QuickBooks Online vs Xero: what a bookkeeping VA needs from you
+- [x] 7 Dec: /blog/quickbooks-online-vs-xero-bookkeeping-va (C80)
 - [x] 4 Dec: /blog/how-to-measure-virtual-assistant-performance (C74)
-- [ ] Remote assistant onboarding checklist (security first)
+- [x] 7 Dec: /blog/remote-assistant-onboarding-checklist (C80)
 - [ ] Virtual assistant for consultants
 - [ ] Startup investor update template and how a VA prepares it
 - [ ] Lead list building: sources and data quality checks (supports /lead-generation)

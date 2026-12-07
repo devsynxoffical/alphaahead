@@ -171,6 +171,22 @@ POSTS = {
     kicker='BOOKKEEPING CHECKLIST', h1='Month-End Close <em>Checklist</em> for Small Businesses',
     sub='Bank reconciliations, receipts, AR/AP review and clean CPA handoff.',
     ctitle='CLOSE SEQUENCE', rows=nums([('1', 'Categorize & match', 'Bank, card & receipts'), ('2', 'Reconcile accounts', 'Every feed & gateway'), ('3', 'Review AR & AP', 'Overdue & bills due'), ('4', 'CPA handoff', 'Reports & questions')])),
+  'inbox-zero-for-founders-with-assistant': dict(img='CoFww0_QUHg.jpg', pos='55% 25%', fs=78, cardpos='right: 50px; bottom: 50px;',
+    kicker='INBOX SYSTEM', h1='<em>Inbox Zero</em> for Founders With an Assistant',
+    sub='Four labels, two daily triage windows and rules that keep mail under control.',
+    ctitle='DAILY RHYTHM', rows=nums([('1', 'Delegate access', 'No shared password'), ('2', '4-label triage', 'Act, Read, Waiting, Archive'), ('3', 'Two checks/day', 'Morning & afternoon'), ('4', 'Founder time', '10 min on Act folder')])),
+  'virtual-assistant-uae-whatsapp-workflows': dict(img='_W1iNE5B0gg.jpg', pos='55% 20%', fs=74, cardpos='right: 50px; bottom: 50px;',
+    kicker='UAE WORKFLOWS', h1='Virtual Assistant for <em>UAE SMEs</em>: WhatsApp Workflows',
+    sub='Fast replies, lead routing, CRM logging and booking during Dubai hours.',
+    ctitle='WHATSAPP FLOW', rows=nums([('1', 'New inquiry', 'Reply in UAE hours'), ('2', 'Qualify & route', 'FAQ vs sales vs urgent'), ('3', 'Log in CRM', 'Contact & next step'), ('4', 'Escalate', 'Quotes & approvals to you')])),
+  'quickbooks-online-vs-xero-bookkeeping-va': dict(img='744oGeqpxPQ.jpg', pos='55% 30%', fs=76, cardpos='right: 50px; bottom: 50px;',
+    kicker='BOOKKEEPING SETUP', h1='QuickBooks Online <em>vs</em> Xero for a Bookkeeping VA',
+    sub='What a virtual assistant needs in either tool before day one.',
+    ctitle='DAY-ONE SETUP', rows=nums([('1', 'Own user login', '2FA, no payment rights'), ('2', 'Chart of accounts', 'Coding rules & categories'), ('3', 'Receipt capture', 'Shared folder or app'), ('4', 'Open questions', 'Flag, never guess')])),
+  'remote-assistant-onboarding-checklist': dict(img='HJgaV1qjHS0.jpg', pos='55% 25%', fs=80, cardpos='right: 50px; bottom: 50px;',
+    kicker='SECURITY FIRST', h1='Remote Assistant <em>Onboarding</em> Checklist',
+    sub='Own logins, least privilege, 2FA, first 5 SOPs and day-one access log.',
+    ctitle='SECURITY CHECKLIST', rows=ticks(['Separate user login per tool', 'Two-factor authentication on', 'Password manager (no raw text)', 'Written access list for offboarding'])),
 }
 
 for slug, p in POSTS.items():

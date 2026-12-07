@@ -215,7 +215,7 @@ export const RICH_LANDINGS: RichLanding[] = [
     solution: {
       title: "Daily bookkeeping, handled remotely",
       paragraphs: [
-        "A bookkeeping VA works inside your own accounting software with their own user login. They categorize transactions, match receipts, reconcile bank and card accounts, raise invoices and enter bills, following the chart of accounts and rules your accountant sets.",
+        "A bookkeeping VA works inside your own accounting software with their own user login (see [QuickBooks Online vs Xero setup](/blog/quickbooks-online-vs-xero-bookkeeping-va)). They categorize transactions, match receipts, reconcile bank and card accounts, raise invoices and enter bills, following the chart of accounts and rules your accountant sets.",
         "The work is done to a written checklist: what gets done daily, weekly and at month-end (see our [month-end close checklist](/blog/month-end-close-checklist-small-business)). Anything unclear is flagged for you or your accountant instead of guessed, so the books stay accurate.",
         "A bookkeeping virtual assistant is not a CPA and does not file taxes or give tax advice. The best setup pairs your VA for the day-to-day work with your accountant for review, tax and year-end.",
       ],
@@ -410,7 +410,7 @@ export const RICH_LANDINGS: RichLanding[] = [
       title: "A Pakistan virtual assistant agency with a US contract",
       paragraphs: [
         "Most of our team works from our Islamabad office, and Alpha Ahead LLC is registered in the US. That means you get an offshore virtual assistant in Pakistan with a US agreement, local supervision and a team behind them.",
-        "We match you with a VA for your role, document your processes as SOPs and keep a supervisor involved. Pakistan is not the right fit for every business, so we explain the trade-offs honestly before you commit.",
+        "We match you with a VA for your role, document your processes as SOPs and keep a supervisor involved. Follow our [remote assistant onboarding checklist](/blog/remote-assistant-onboarding-checklist) for a security-first day one. Pakistan is not the right fit for every business, so we explain the trade-offs honestly before you commit.",
         "Typical offshore virtual assistant roles from Pakistan include admin support, [appointment setters](/appointment-setting), cold callers, [bookkeeping assistants](/bookkeeping-virtual-assistant), CRM management and marketing tasks. Start with one role and add hours or assistants once the processes are working. See our [US and Pakistan time zone overlap guide](/blog/us-and-pakistan-time-zone-overlap) for shift planning.",
       ],
       image: "/services-pk/pakistan-va-day.webp",
