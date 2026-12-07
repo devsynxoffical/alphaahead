@@ -216,7 +216,7 @@ export const RICH_LANDINGS: RichLanding[] = [
       title: "Daily bookkeeping, handled remotely",
       paragraphs: [
         "A bookkeeping VA works inside your own accounting software with their own user login. They categorize transactions, match receipts, reconcile bank and card accounts, raise invoices and enter bills, following the chart of accounts and rules your accountant sets.",
-        "The work is done to a written checklist: what gets done daily, weekly and at month-end. Anything unclear is flagged for you or your accountant instead of guessed, so the books stay accurate.",
+        "The work is done to a written checklist: what gets done daily, weekly and at month-end (see our [month-end close checklist](/blog/month-end-close-checklist-small-business)). Anything unclear is flagged for you or your accountant instead of guessed, so the books stay accurate.",
         "A bookkeeping virtual assistant is not a CPA and does not file taxes or give tax advice. The best setup pairs your VA for the day-to-day work with your accountant for review, tax and year-end.",
       ],
       image: "/services-book/bookkeeping-va-day.webp",

@@ -2,6 +2,243 @@ import { Article } from './types';
 
 export const BLOG_PART_2: Article[] = [
   {
+    slug: "month-end-close-checklist-small-business",
+    kind: "blog",
+    title: "Month-End Close Checklist for Small Businesses",
+    metaTitle: "Month-End Close Checklist for Small Businesses (Free)",
+    metaDescription: "A step-by-step month-end close checklist for small businesses: categorize transactions, match receipts, reconcile accounts, review AR/AP and hand off to your CPA.",
+    excerpt: "Use this month-end close checklist to keep your books accurate every month, speed up your CPA review and catch missing receipts or overdue invoices early.",
+    primaryKeyword: "month-end close checklist",
+    datePublished: "2026-12-07",
+    image: "/blog/month-end-close-checklist-small-business.webp",
+    imageAlt: "Month-end close checklist for small businesses: categorize, reconcile, review AR/AP and CPA handoff",
+    readMinutes: 6,
+    intro: [
+      "A month-end close checklist ensures every bank, credit card and payment account is categorized, matched to receipts and reconciled before your accountant reviews the books. For most small businesses, running the close in four steps (categorize and match, reconcile accounts, review receivables and payables, and package open questions) turns year-end stress into a calm monthly routine.",
+      "Below is the checklist your [bookkeeping virtual assistant](/bookkeeping-virtual-assistant) can run in QuickBooks Online or Xero, leaving tax and final sign-off with your CPA.",
+    ],
+    sections: [
+      {
+        heading: "Step 1: categorize transactions and match receipts",
+        bullets: [
+          "Categorize all bank, credit card and payment-gateway transactions for the month",
+          "Attach receipts and vendor bills to expenses according to your chart of accounts",
+          "Move unclear transactions to an 'open questions' list instead of guessing",
+          "Confirm payroll and owner-draw entries match your payroll reports",
+        ],
+      },
+      {
+        heading: "Step 2: reconcile every account",
+        bullets: [
+          "Reconcile checking, savings, credit card and loan accounts against monthly statements",
+          "Reconcile payment processors (such as Stripe or PayPal) including fees and refunds",
+          "Confirm ending balances match statements to the cent with no duplicate entries",
+        ],
+      },
+      {
+        heading: "Step 3: review receivables (AR) and payables (AP)",
+        bullets: [
+          "Run the accounts receivable aging report and flag overdue customer invoices",
+          "Confirm all customer payments received are applied to the right invoices",
+          "Run the accounts payable aging report and list vendor bills due next month",
+          "Check for unbilled work or recurring invoices that did not go out",
+        ],
+      },
+      {
+        heading: "Step 4: prepare the CPA handoff",
+        bullets: [
+          "Generate Profit and Loss, Balance Sheet and cash summary reports",
+          "Send the open-questions sheet to the business owner or CPA",
+          "Lock the closed period in QuickBooks or Xero once reviewed",
+        ],
+        paragraphs: [
+          "For daily and weekly habits that make month-end fast, pair this with our [bookkeeping VA checklist](/blog/bookkeeping-virtual-assistant-checklist) and [bookkeeping VA vs accountant guide](/blog/bookkeeping-virtual-assistant-vs-accountant).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long should a small business month-end close take?",
+        a: "When daily categorizing and receipt matching stay current each week, most small businesses can finish month-end close in a few days after bank statements arrive.",
+      },
+      {
+        q: "Can a bookkeeping virtual assistant do the month-end close?",
+        a: "Yes, for the preparation and reconciliation steps inside QuickBooks Online or Xero using their own login. Your CPA or accountant handles tax filings, adjusting entries and formal sign-off.",
+      },
+      {
+        q: "What if receipts are missing at month-end?",
+        a: "Log missing receipts in a shared open-questions tab with the date, vendor and amount so the owner can forward or confirm them before the period is locked.",
+      },
+    ],
+    relatedServices: ["/bookkeeping-virtual-assistant", "/data-entry-virtual-assistant", "/virtual-assistant"],
+    table: {
+      caption: "Month-end close sequence",
+      columns: ["Stage", "Tasks", "Owner"],
+      rows: [
+        ["1. Categorize & match", "Code feeds, attach receipts, log questions", "Bookkeeping VA"],
+        ["2. Reconcile", "Match bank, card and gateway statements", "Bookkeeping VA"],
+        ["3. Review AR/AP", "Check overdue invoices and upcoming bills", "Bookkeeping VA + Owner"],
+        ["4. CPA handoff", "Review statements, adjusting entries, tax", "Accountant / CPA"],
+      ],
+    },
+  },
+  {
+    slug: "insurance-agency-renewal-checklist",
+    kind: "blog",
+    title: "Insurance Agency Renewal Checklist (Non-Licensed VA Workflow)",
+    metaTitle: "Insurance Agency Renewal Checklist for Virtual Assistants",
+    metaDescription: "A 90-to-30-day insurance agency renewal checklist a virtual assistant can run: renewal lists, reminders, document collection and producer handoff.",
+    excerpt: "How insurance agencies use a virtual assistant to run the 90, 60 and 30-day renewal admin workflow while keeping quoting, coverage advice and binding with licensed staff.",
+    primaryKeyword: "insurance agency renewal checklist",
+    datePublished: "2026-12-07",
+    image: "/blog/insurance-agency-renewal-checklist.webp",
+    imageAlt: "Insurance agency renewal checklist: 90d pull list, 60d reminders, 30d prep file and licensed producer work",
+    readMinutes: 6,
+    intro: [
+      "An insurance agency renewal checklist keeps upcoming policies from slipping by splitting the timeline into three non-licensed admin stages: pulling the renewal list 90 days ahead, sending client reminders and collecting updated details at 60 days, and assembling a clean review file for your licensed producer at 30 days. Quoting, coverage recommendations and binding always stay with licensed staff.",
+      "Use this workflow with our [insurance virtual assistant services](/virtual-assistant-for-insurance-agents) and our list of [25 tasks for an insurance VA](/blog/insurance-virtual-assistant-tasks).",
+    ],
+    sections: [
+      {
+        heading: "90 days before renewal: pull and organize the list",
+        bullets: [
+          "Export upcoming renewals 60 to 90 days out from your agency management system or CRM",
+          "Group policies by producer and line of business",
+          "Verify client contact details (email, phone, mailing address) are current",
+          "Create or update the renewal tracking task for each account",
+        ],
+      },
+      {
+        heading: "60 days before renewal: reminders and document collection",
+        bullets: [
+          "Send approved renewal check-in emails or reminder calls to clients",
+          "Collect updated exposure details (drivers, vehicles, payroll, revenue or locations) using your intake form",
+          "Download current policy documents or loss runs from carrier portals where access is granted",
+          "Log every client reply and missing item in your CRM",
+        ],
+      },
+      {
+        heading: "30 days before renewal: hand a complete file to the producer",
+        bullets: [
+          "Assemble current policy, updated client info and carrier documents in one matter folder",
+          "Flag accounts with missing responses so the producer can prioritize outreach",
+          "Schedule the producer's renewal review call with the client",
+        ],
+      },
+      {
+        heading: "What stays strictly with licensed producers",
+        paragraphs: [
+          "Under state producer licensing rules built on the NAIC model, a non-licensed assistant must never quote rates, recommend coverage changes, negotiate terms or bind policies. Keep those steps strictly with your licensed team.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Does a virtual assistant need an insurance license for renewal prep?",
+        a: "Clerical and administrative work such as pulling lists, sending approved reminders, collecting documents and organizing files generally does not require a license, while selling, soliciting or negotiating does. Always check your state insurance department rules.",
+      },
+      {
+        q: "How far ahead should an agency start renewal prep?",
+        a: "Most agencies pull upcoming renewals 60 to 90 days ahead so there is enough time to collect updated client information and remarket if needed.",
+      },
+      {
+        q: "Can a VA follow up with clients for missing renewal documents?",
+        a: "Yes. Using your approved email templates and call scripts, a VA can remind clients to return intake forms or updated details and log responses in your CRM.",
+      },
+    ],
+    relatedServices: ["/virtual-assistant-for-insurance-agents", "/appointment-setting", "/virtual-assistant"],
+    table: {
+      caption: "Insurance renewal timeline",
+      columns: ["Timing", "Admin task (VA)", "Licensed task (Producer)"],
+      rows: [
+        ["90 days out", "Pull renewal list and verify contact info", "Flag priority accounts"],
+        ["60 days out", "Send reminders and collect updated info", "Review complex exposure changes"],
+        ["30 days out", "Assemble review file and book call", "Quote, recommend coverage and bind"],
+      ],
+    },
+  },
+  {
+    slug: "virtual-assistant-for-entrepreneurs",
+    kind: "blog",
+    title: "Virtual Assistant for Entrepreneurs: What to Delegate First",
+    metaTitle: "Virtual Assistant for Entrepreneurs: What to Delegate First",
+    metaDescription: "The first 5 tasks entrepreneurs should delegate to a virtual assistant: inbox triage, calendar, lead follow-up, invoicing and weekly reporting.",
+    excerpt: "Stop spending your best hours on routine admin. Here are the first five tasks entrepreneurs should hand to a virtual assistant, plus how to start lean in week one.",
+    primaryKeyword: "virtual assistant for entrepreneurs",
+    datePublished: "2026-12-07",
+    image: "/blog/virtual-assistant-for-entrepreneurs.webp",
+    imageAlt: "Virtual assistant for entrepreneurs: inbox triage, calendar and calls, lead follow-up, invoices and admin",
+    readMinutes: 6,
+    intro: [
+      "The best first tasks for an entrepreneur to delegate to a virtual assistant are inbox triage, calendar and meeting scheduling, inbound lead follow-up, basic invoicing and a weekly summary report. Handing off these five repeatable routines first frees several hours every week without requiring your assistant to make strategic decisions.",
+      "Start with a focused part-time scope using our [virtual assistant services](/virtual-assistant) or [startup VA](/virtual-assistant-for-startups) setup.",
+    ],
+    sections: [
+      {
+        heading: "1. Inbox triage and draft replies",
+        paragraphs: [
+          "Use Gmail or Outlook delegation so your assistant sorts incoming mail into Act, Read, Waiting and Archive without ever needing your password. See our [email delegation guide](/blog/how-to-delegate-email-to-virtual-assistant-safely).",
+        ],
+      },
+      {
+        heading: "2. Calendar and meeting scheduling",
+        bullets: [
+          "Book client, partner and hiring calls inside your preferred hours",
+          "Send confirmations, agendas and reminders to cut no-shows",
+          "Protect focus blocks so your day does not fragment",
+        ],
+      },
+      {
+        heading: "3. Lead follow-up and CRM updates",
+        bullets: [
+          "Respond quickly to website inquiries using your approved templates",
+          "Log every contact, call note and next step in your CRM",
+          "Book qualified discovery calls directly onto your calendar",
+        ],
+      },
+      {
+        heading: "4. Invoicing, receipts and basic admin",
+        bullets: [
+          "Send customer invoices and polite overdue reminders",
+          "Match receipts and prepare vendor bills for your approval",
+          "Organize shared folders and recurring document templates",
+        ],
+      },
+      {
+        heading: "5. A Friday weekly report",
+        paragraphs: [
+          "Ask for a one-page summary every Friday covering what was done, what is in progress, what needs your approval and next week's top priorities. Copy our free [virtual assistant weekly report template](/blog/virtual-assistant-weekly-report-template).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How many hours should an entrepreneur start with?",
+        a: "Most founders start part-time with 10 to 20 hours a week across three to five documented tasks, then expand hours once those workflows run smoothly.",
+      },
+      {
+        q: "What should an entrepreneur not delegate at the start?",
+        a: "Keep pricing decisions, final contract approvals, payment authorization and core product or sales strategy with yourself while your assistant handles preparation and follow-up.",
+      },
+      {
+        q: "How fast can an entrepreneur onboard a virtual assistant?",
+        a: "With three to five short SOPs and proper delegated logins, most entrepreneurs can onboard an assistant in about seven days.",
+      },
+    ],
+    relatedServices: ["/virtual-assistant", "/virtual-assistant-for-startups", "/business-assistant"],
+    table: {
+      caption: "First 5 tasks for entrepreneurs to delegate",
+      columns: ["Task", "What the VA handles", "Approval stays with you"],
+      rows: [
+        ["Inbox triage", "Labels, archiving, draft replies", "Sensitive or financial emails"],
+        ["Calendar", "Booking, confirmations, reminders", "Priority exceptions"],
+        ["Lead follow-up", "Fast replies, CRM notes, call booking", "Closing and pricing"],
+        ["Invoicing & receipts", "Sending invoices, matching receipts", "Approving payments"],
+        ["Weekly report", "Done, in progress, blockers, numbers", "Next week priorities"],
+      ],
+    },
+  },
+  {
     slug: "coaching-business-admin-virtual-assistant",
     kind: "blog",
     title: "Coaching Business Admin: What a Virtual Assistant Handles",

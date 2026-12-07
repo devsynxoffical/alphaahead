@@ -58,7 +58,7 @@ export const SERVICE_FAQS: Record<string, Faq[]> = {
     },
     {
       q: "What kind of businesses does Alpha Ahead work with?",
-      a: "Founders, executives and small teams in the US and UAE, with industry pages for [insurance agents](/virtual-assistant-for-insurance-agents), [startups](/virtual-assistant-for-startups), [coaches](/virtual-assistant-for-coaches), [lawyers](/virtual-assistant-for-lawyers) and [accountants](/virtual-assistant-for-accountants).",
+      a: "Founders, executives and small teams in the US and UAE, with industry pages for [insurance agents](/virtual-assistant-for-insurance-agents) (plus our [insurance renewal checklist](/blog/insurance-agency-renewal-checklist)), [startups](/virtual-assistant-for-startups) (and [VA tasks for entrepreneurs](/blog/virtual-assistant-for-entrepreneurs)), [coaches](/virtual-assistant-for-coaches), [lawyers](/virtual-assistant-for-lawyers) and [accountants](/virtual-assistant-for-accountants).",
     },
     {
       q: "How are Zingo Assist and Alpha Medi Assist related to Alpha Ahead?",

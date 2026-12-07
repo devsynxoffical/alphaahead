@@ -109,7 +109,7 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - [x] 29 Nov: /blog/startup-virtual-assistant-tasks (C55)
 - [ ] Virtual assistant cost in Dubai (sourced; supports /virtual-assistant-dubai)
 - [x] 30 Nov: covered on /virtual-assistant-for-accountants (C57); no separate post (would cannibalize)
-- [ ] Virtual assistant for entrepreneurs: what to delegate first (GSC 4+2 impr; supports startups page)
+- [x] 7 Dec: /blog/virtual-assistant-for-entrepreneurs (C78)
 - [x] 30 Nov: /blog/virtual-assistant-vs-freelancer-vs-employee (C59)
 - [x] 30 Nov: /blog/how-many-hours-virtual-assistant (C59)
 - [x] 30 Nov: /blog/virtual-assistant-sop-template (C59)
@@ -124,11 +124,11 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - [x] 4 Dec: /blog/crm-hygiene-checklist-for-small-teams (C75)
 - [x] 4 Dec: /blog/us-and-pakistan-time-zone-overlap (C77)
 - [x] 30 Nov: /blog/executive-assistant-vs-personal-assistant (C59)
-- [ ] Insurance agency renewal checklist (supports insurance page; no licensed tasks)
+- [x] 7 Dec: /blog/insurance-agency-renewal-checklist (C78)
 - [ ] Inbox zero for founders with an assistant
 - [x] 4 Dec: /blog/how-to-delegate-email-to-virtual-assistant-safely (C76)
 - [ ] Virtual assistant for UAE SMEs: WhatsApp Business workflows
-- [ ] Month-end close checklist for small businesses (bookkeeping VA)
+- [x] 7 Dec: /blog/month-end-close-checklist-small-business (C78)
 - [ ] QuickBooks Online vs Xero: what a bookkeeping VA needs from you
 - [x] 4 Dec: /blog/how-to-measure-virtual-assistant-performance (C74)
 - [ ] Remote assistant onboarding checklist (security first)

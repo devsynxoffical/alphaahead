@@ -159,6 +159,18 @@ POSTS = {
     kicker='COACHING ADMIN', h1='Coaching Business Admin: What a <em>VA Handles</em>',
     sub='Discovery call booking, client onboarding, session prep and follow-ups.',
     ctitle='WEEKLY ADMIN', rows=nums([('1', 'Scheduling', 'Discovery & client calls'), ('2', 'Onboarding', 'Intake forms & invites'), ('3', 'Inbox & CRM', 'Notes & session reminders'), ('4', 'Billing admin', 'Invoices & renewals')])),
+  'virtual-assistant-for-entrepreneurs': dict(img='T1JKAour2Lo.jpg', pos='55% 20%', fs=74, cardpos='right: 50px; bottom: 50px;',
+    kicker='FOUNDER GUIDE', h1='Virtual Assistant for <em>Entrepreneurs</em>: What to Delegate First',
+    sub='The first five tasks to hand off so you get hours back every week.',
+    ctitle='DELEGATE FIRST', rows=nums([('1', 'Inbox triage', 'Drafts & 4 labels'), ('2', 'Calendar & calls', 'Booking & reminders'), ('3', 'Lead follow-up', 'CRM & replies'), ('4', 'Invoices & admin', 'Weekly summary')])),
+  'insurance-agency-renewal-checklist': dict(img='Vvn0OD0IxBM.jpg', pos='55% 20%', fs=80, cardpos='right: 50px; bottom: 50px;',
+    kicker='INSURANCE ADMIN', h1='Insurance Agency <em>Renewal Checklist</em>',
+    sub='60 to 90-day prep, reminders and carrier portal admin without licensed tasks.',
+    ctitle='RENEWAL TIMELINE', rows=nums([('90d', 'Pull renewal list', 'Flag upcoming policies'), ('60d', 'Send reminders', 'Collect updated info'), ('30d', 'Prep review file', 'Ready for producer'), ('0d', 'Licensed work', 'Producer quotes & binds')])),
+  'month-end-close-checklist-small-business': dict(img='9PwLeZA-RGc.jpg', pos='55% 30%', fs=76, cardpos='right: 50px; bottom: 50px;',
+    kicker='BOOKKEEPING CHECKLIST', h1='Month-End Close <em>Checklist</em> for Small Businesses',
+    sub='Bank reconciliations, receipts, AR/AP review and clean CPA handoff.',
+    ctitle='CLOSE SEQUENCE', rows=nums([('1', 'Categorize & match', 'Bank, card & receipts'), ('2', 'Reconcile accounts', 'Every feed & gateway'), ('3', 'Review AR & AP', 'Overdue & bills due'), ('4', 'CPA handoff', 'Reports & questions')])),
 }
 
 for slug, p in POSTS.items():
