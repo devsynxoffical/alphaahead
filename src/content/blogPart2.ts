@@ -2,6 +2,222 @@ import { Article } from './types';
 
 export const BLOG_PART_2: Article[] = [
   {
+    slug: "lead-list-building-sources-quality-checks",
+    kind: "blog",
+    title: "Lead List Building: Sources and Data Quality Checks",
+    metaTitle: "Lead List Building: Sources and Data Quality Checks",
+    metaDescription: "How to build clean B2B lead lists: ideal customer criteria, verified email and phone sources, CRM deduplication and Do Not Call scrubbing.",
+    excerpt: "A practical lead list building workflow for B2B teams: defining your ideal customer profile, verifying emails and direct numbers, deduplicating against your CRM and scrubbing for DNC rules.",
+    primaryKeyword: "lead list building",
+    datePublished: "2026-12-07",
+    image: "/blog/lead-list-building-sources-quality-checks.webp",
+    imageAlt: "Lead list building: exact ICP role match, verified contact, CRM deduplication and DNC scrubbed",
+    readMinutes: 6,
+    intro: [
+      "Clean B2B lead list building starts with written ideal customer criteria (industry, company size, geography and decision-maker title), pulls contacts from verified business databases and company websites, verifies email deliverability, deduplicates against your existing CRM, and scrubs personal or mobile numbers against Do Not Call lists before outreach starts. Spending time on list quality before dialing or emailing prevents wasted rep hours and protects your sender reputation.",
+      "Use this checklist with our [B2B lead generation services](/lead-generation) and [B2B cold calling services](/cold-calling).",
+    ],
+    sections: [
+      {
+        heading: "1. Define your ideal customer profile (ICP) in writing",
+        bullets: [
+          "Target industries and any exclusions (for example, company size floor or excluded verticals)",
+          "Geography and time zones your team serves",
+          "Decision-maker titles and backup buyer titles",
+          "Required fields before a record enters your CRM (name, title, company, domain, email, phone, source)",
+        ],
+      },
+      {
+        heading: "2. Common B2B list sources",
+        bullets: [
+          "B2B contact databases filtered by industry, headcount and role",
+          "Company websites, team pages and press releases for decision-maker verification",
+          "Industry directories, trade association member lists and conference exhibitor lists",
+          "Your own CRM archive of past inquiries or closed-lost deals worth revisiting",
+        ],
+      },
+      {
+        heading: "3. Four data quality checks before outreach",
+        bullets: [
+          "Email verification: run addresses through a verification check so hard bounces stay low",
+          "CRM deduplication: check company domain and email against existing accounts so you do not double-pitch active clients",
+          "Title and company check: confirm the person still works at the company and fits your buyer role",
+          "Do Not Call (DNC) scrubbing: scrub personal and mobile phone numbers against the National Do Not Call Registry and your internal opt-out list before calling. See [US cold calling rules](/blog/is-cold-calling-illegal).",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why does lead list quality matter more than list size?",
+        a: "Outdated titles, bounced emails and unverified numbers waste caller time and hurt email deliverability. A smaller, verified list matched to your ICP consistently produces better conversations.",
+      },
+      {
+        q: "Can a virtual assistant build and clean lead lists?",
+        a: "Yes. A trained data entry or lead research VA can build lists against your ICP criteria, verify contacts, format fields and deduplicate against your CRM before outreach begins.",
+      },
+      {
+        q: "Do B2B cold callers still need to scrub Do Not Call lists?",
+        a: "Yes, especially when calling small business owners whose numbers are personal or mobile lines, and always honor internal opt-out requests immediately.",
+      },
+    ],
+    relatedServices: ["/lead-generation", "/cold-calling", "/appointment-setting"],
+    table: {
+      caption: "Lead list quality checks before outreach",
+      columns: ["Check", "What it catches", "When to run"],
+      rows: [
+        ["ICP filter", "Wrong industry, size or non-buyers", "Before exporting list"],
+        ["Email verification", "Invalid or risky addresses", "Before email sequences"],
+        ["CRM deduplication", "Active clients or open deals", "Before CRM import"],
+        ["DNC & opt-out scrub", "Restricted numbers and opt-outs", "Before cold calling"],
+      ],
+    },
+  },
+  {
+    slug: "startup-investor-update-template-va",
+    kind: "blog",
+    title: "Startup Investor Update Template and How a VA Prepares It",
+    metaTitle: "Startup Investor Update Template (How a VA Prepares It)",
+    metaDescription: "A copy-and-paste monthly startup investor update template (highlights, metrics, cash, blockers and asks), plus how a virtual assistant gathers the draft.",
+    excerpt: "Send consistent monthly investor updates in 20 minutes: a clean copy-and-paste template and how a virtual assistant gathers metrics and drafts it for your review.",
+    primaryKeyword: "startup investor update template",
+    datePublished: "2026-12-07",
+    image: "/blog/startup-investor-update-template-va.webp",
+    imageAlt: "Startup investor update template: gather metrics, draft update, founder review, send and log",
+    readMinutes: 5,
+    intro: [
+      "A monthly startup investor update works best when it fits on one screen with five parts: top highlights, key metrics, cash and runway, current blockers, and specific asks where investors can help. A virtual assistant can gather the raw numbers from your CRM and accounting tool, fill in your template and leave a clean draft ready for your 15-minute founder review.",
+      "Pair this template with our [startup virtual assistant services](/virtual-assistant-for-startups) and [25 startup VA tasks](/blog/startup-virtual-assistant-tasks).",
+    ],
+    sections: [
+      {
+        heading: "Monthly investor update template (copy and paste)",
+        bullets: [
+          "Subject: [Company] Investor Update | [Month Year]",
+          "TL;DR (2-3 lines): biggest win, key number and main focus for next month",
+          "Key metrics: Revenue / MRR, burn, cash on hand, runway months, new customers or pipeline",
+          "Highlights: 3 bullet points on product, customers or team",
+          "Challenges / blockers: 1-2 honest issues and what you are testing",
+          "Asks: 2 specific requests (intros, hiring referrals, customer feedback)",
+        ],
+      },
+      {
+        heading: "What your virtual assistant prepares before you review",
+        bullets: [
+          "Pull monthly pipeline and customer counts from your CRM",
+          "Pull cash balance and monthly expenses from your [bookkeeping VA](/bookkeeping-virtual-assistant) summary",
+          "Collect 1-line highlights from team leads if you have a small team",
+          "Drop everything into your saved Google Doc or email draft two days before your send date",
+        ],
+      },
+      {
+        heading: "What stays strictly with the founder",
+        paragraphs: [
+          "You always review the numbers, write the honest context on challenges, personalize the asks and click send. Using a [weekly report template](/blog/virtual-assistant-weekly-report-template) during the month makes pulling the monthly update even faster.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How often should startups send investor updates?",
+        a: "Most early-stage startups send a short update monthly, or quarterly once operations are steadier, on a consistent date each period.",
+      },
+      {
+        q: "Can a virtual assistant send the investor update directly?",
+        a: "Have your VA gather metrics and prepare the draft, while the founder always reviews the final numbers, adds personal context and sends the email.",
+      },
+      {
+        q: "How does a VA access financial numbers safely?",
+        a: "Use separate read-only or standard logins without payment approval rights, or have your VA pull from the monthly summary prepared by your bookkeeping assistant.",
+      },
+    ],
+    relatedServices: ["/virtual-assistant-for-startups", "/business-assistant", "/bookkeeping-virtual-assistant"],
+    table: {
+      caption: "Investor update prep split",
+      columns: ["Step", "Virtual Assistant", "Founder"],
+      rows: [
+        ["Metrics", "Pulls CRM & monthly summary numbers", "Verifies accuracy"],
+        ["Draft", "Fills highlights, metrics & formatting", "Adds context on wins & blockers"],
+        ["Asks & send", "Formats recipient list / BCC", "Writes asks & clicks send"],
+      ],
+    },
+  },
+  {
+    slug: "virtual-assistant-for-consultants",
+    kind: "blog",
+    title: "Virtual Assistant for Consultants: What to Delegate First",
+    metaTitle: "Virtual Assistant for Consultants: What to Delegate First",
+    metaDescription: "How solo consultants and boutique firms use a virtual assistant for client scheduling, proposal formatting, research briefs, CRM updates and billing admin.",
+    excerpt: "Spend more hours on billable client work by delegating scheduling, proposal formatting, research briefs, CRM updates and invoicing to a virtual assistant.",
+    primaryKeyword: "virtual assistant for consultants",
+    datePublished: "2026-12-07",
+    image: "/blog/virtual-assistant-for-consultants.webp",
+    imageAlt: "Virtual assistant for consultants: calendar and calls, proposals and decks, research and billing admin",
+    readMinutes: 6,
+    intro: [
+      "A virtual assistant for consultants handles the non-billable work around every engagement: scheduling discovery and client calls, formatting proposals and slide decks from your templates, preparing background research briefs, keeping your CRM current, and sending invoices and follow-ups. That lets you protect billable client hours and business development without hiring full-time local admin staff.",
+      "Explore our [executive virtual assistant](/business-assistant) and [virtual assistant services](/virtual-assistant) pages to see how managed support works.",
+    ],
+    sections: [
+      {
+        heading: "1. Client scheduling and calendar protection",
+        bullets: [
+          "Book discovery calls, stakeholder interviews and recurring client check-ins",
+          "Send calendar invites, agendas and pre-call reading links",
+          "Protect deep-work blocks for analysis, writing and deliverables",
+        ],
+      },
+      {
+        heading: "2. Proposals, slide decks and documents",
+        bullets: [
+          "Format proposals and statements of work using your approved templates",
+          "Clean up slide decks, charts and tables for client presentations",
+          "Organize client folders with consistent file naming and version dates",
+        ],
+      },
+      {
+        heading: "3. Research briefs and CRM follow-up",
+        bullets: [
+          "Prepare company and stakeholder background briefs before discovery calls",
+          "Log notes, proposals sent and follow-up reminders in your CRM",
+          "Draft follow-up emails and post-meeting action summaries for your review",
+        ],
+      },
+      {
+        heading: "4. Timesheets, invoicing and expense tracking",
+        bullets: [
+          "Compile monthly billable hours or milestone checklists for your approval",
+          "Send client invoices and polite payment reminders",
+          "Match travel receipts and expenses in QuickBooks Online or Xero",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How many hours do solo consultants usually need a VA?",
+        a: "Most solo consultants start part-time with 10 to 15 hours a week for scheduling, proposal formatting, CRM follow-ups and invoicing, and adjust as project load changes.",
+      },
+      {
+        q: "Can a virtual assistant help prepare client deliverables?",
+        a: "Yes, for formatting slides, cleaning spreadsheets, transcribing interview notes and compiling background research, while consulting analysis and recommendations stay with you.",
+      },
+      {
+        q: "How do I keep client files confidential with a VA?",
+        a: "Use separate user logins with 2FA, share only the specific client folders needed for active work, and work under a written NDA and service agreement.",
+      },
+    ],
+    relatedServices: ["/business-assistant", "/virtual-assistant", "/bookkeeping-virtual-assistant"],
+    table: {
+      caption: "Consulting admin delegation",
+      columns: ["Area", "Delegated to VA", "Stays with Consultant"],
+      rows: [
+        ["Scheduling", "Invites, agendas, reminders, rescheduling", "Leading client calls"],
+        ["Deliverables", "Deck formatting, data cleanup, research", "Analysis & recommendations"],
+        ["Pipeline", "CRM updates, follow-up drafts", "Scoping & pricing"],
+        ["Billing", "Invoice prep, reminders, receipts", "Fee approvals & taxes"],
+      ],
+    },
+  },
+  {
     slug: "remote-assistant-onboarding-checklist",
     kind: "blog",
     title: "Remote Assistant Onboarding Checklist (Security First)",

@@ -187,6 +187,18 @@ POSTS = {
     kicker='SECURITY FIRST', h1='Remote Assistant <em>Onboarding</em> Checklist',
     sub='Own logins, least privilege, 2FA, first 5 SOPs and day-one access log.',
     ctitle='SECURITY CHECKLIST', rows=ticks(['Separate user login per tool', 'Two-factor authentication on', 'Password manager (no raw text)', 'Written access list for offboarding'])),
+  'virtual-assistant-for-consultants': dict(img='CvyRP10doo0.jpg', pos='55% 20%', fs=82, cardpos='right: 50px; bottom: 50px;',
+    kicker='CONSULTING ADMIN', h1='Virtual Assistant for <em>Consultants</em>',
+    sub='Proposals, client scheduling, research, billing and follow-ups.',
+    ctitle='WHAT TO DELEGATE', rows=nums([('1', 'Calendar & calls', 'Discovery & client syncs'), ('2', 'Proposals & decks', 'Formatting from templates'), ('3', 'Research', 'Briefs & competitor notes'), ('4', 'Billing admin', 'Timesheets & invoices')])),
+  'startup-investor-update-template-va': dict(img='wD1LRb9OeEo.jpg', pos='55% 25%', fs=76, cardpos='right: 50px; bottom: 50px;',
+    kicker='STARTUP TEMPLATE', h1='Startup <em>Investor Update</em> Template + VA Prep',
+    sub='Highlights, metrics, cash & runway, blockers and asks, drafted monthly.',
+    ctitle='HOW A VA HELPS', rows=nums([('1', 'Gather metrics', 'Pull CRM & finance numbers'), ('2', 'Draft update', 'Fill your monthly template'), ('3', 'Founder review', 'Add context & tone'), ('4', 'Send & log', 'Track replies & intros')])),
+  'lead-list-building-sources-quality-checks': dict(img='FfKEDyKdYuQ.jpg', pos='55% 20%', fs=78, cardpos='right: 50px; bottom: 50px;',
+    kicker='LEAD RESEARCH', h1='Lead List Building: <em>Sources &amp; Quality</em> Checks',
+    sub='ICP criteria, verification, deduplication and DNC prep before outreach.',
+    ctitle='QUALITY CHECKS', rows=ticks(['Exact ICP role & industry match', 'Email & direct contact verified', 'Deduplicated against your CRM', 'Personal phones DNC scrubbed'])),
 }
 
 for slug, p in POSTS.items():

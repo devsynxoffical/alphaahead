@@ -123,7 +123,8 @@ const LeadGenerationDetails: React.FC = () => (
           <p className="aa-eyebrow">How it works</p>
           <h2 className="aa-h2">Lists, outreach and qualified handoff</h2>
           <p className="aa-lead">
-            Choosing between phone and email? Read our guide on <Link to="/blog/cold-calling-vs-cold-email">cold calling vs cold email for B2B</Link>.
+            Choosing between phone and email? Read our guide on <Link to="/blog/cold-calling-vs-cold-email">cold calling vs cold email for B2B</Link> and our{' '}
+            <Link to="/blog/lead-list-building-sources-quality-checks">lead list building quality checks</Link>.
           </p>
           <ul className="vad__list">
             {WORKFLOW.map((d) => <li key={d}><FaCheckCircle aria-hidden="true" /> <span>{d}</span></li>)}

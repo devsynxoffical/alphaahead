@@ -132,9 +132,9 @@ once a GA4 property exists, (c) monthly manual check of 10 prompts in ChatGPT/Pe
 - [x] 7 Dec: /blog/quickbooks-online-vs-xero-bookkeeping-va (C80)
 - [x] 4 Dec: /blog/how-to-measure-virtual-assistant-performance (C74)
 - [x] 7 Dec: /blog/remote-assistant-onboarding-checklist (C80)
-- [ ] Virtual assistant for consultants
-- [ ] Startup investor update template and how a VA prepares it
-- [ ] Lead list building: sources and data quality checks (supports /lead-generation)
+- [x] 7 Dec: /blog/virtual-assistant-for-consultants (C81)
+- [x] 7 Dec: /blog/startup-investor-update-template-va (C81)
+- [x] 7 Dec: /blog/lead-list-building-sources-quality-checks (C81)
 
 ## 1. Collect
 - Index status for all sitemap URLs is printed by the "Submit sitemap to Google Search Console" step of each deploy run (service account, Search Console API).
