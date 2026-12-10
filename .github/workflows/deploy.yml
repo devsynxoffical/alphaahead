@@ -39,6 +39,8 @@ jobs:
           # Don't fail the build on ESLint warnings
           CI: false
           GENERATE_SOURCEMAP: false
+          # GA4 web stream for alphaaheadllc.com (property 568991177). Public ID, not a secret.
+          REACT_APP_GA4_ID: G-H86JC7223X
 
       - name: Install Playwright (uses the runner's preinstalled Chrome)
         env:

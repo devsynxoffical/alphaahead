@@ -11,6 +11,7 @@ Updated: 7 Dec 2026 (C81: final 3 actionable queue posts published — Section 6
 - GSC 6 Nov-3 Dec: 1,371 impressions, 24 clicks, daily impressions 4 -> 182.
 
 ## Done
+- 10 Dec: GA4 installed sitewide (G-H86JC7223X, property 568991177, C82). Lead, call, email and WhatsApp clicks are now sent as GA4 events
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
 - Landing pages 30 Nov: /cold-calling rewritten as B2B with compliance box; /virtual-assistant small-business section; bookkeeping VA vs CPA + security sections
 - On-page: homepage, 10 service pages, 5 industry pages + hub, About, Services, executive VA page (priority)
@@ -37,6 +38,7 @@ Updated: 7 Dec 2026 (C81: final 3 actionable queue posts published — Section 6
 - Reviews from clients, case studies with results, pricing, GA4
 
 ## Owner: next steps
+0. GA4 (10 Dec): open https://analytics.google.com/ > Reports > Realtime and visit the site to see yourself. Then Admin > Events: mark `generate_lead` as a key event (it appears after the first form send). Admin > Product links > Search Console links: link alphaaheadllc.com
 1. Search Console > Sitemaps: submit `sitemap.xml` again (one time, no daily limit)
 2. Bing Webmaster Tools: import from Search Console, submit the new URLs (one time)
 3. Request indexing (max 10 per day). Done 30 Nov: /business-assistant, /virtual-assistant, /virtual-assistant-cost-calculator,
