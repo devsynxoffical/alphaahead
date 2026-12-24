@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 17 Dec 2026 (C83: Step 5 low-CTR title tuning from 17 Dec GSC export: 3.61K impr, 43 clicks, 1.2% CTR, pos 23; earlier C63-C82). Every SEO run and every update to the owner must refresh this file.
+Updated: 24 Dec 2026 (on-page re-audit: 72 indexable pages clean; 1 meta description shortened). Previous: 17 Dec 2026 (C83: Step 5 low-CTR title tuning from 17 Dec GSC export: 3.61K impr, 43 clicks, 1.2% CTR, pos 23; earlier C63-C82). Every SEO run and every update to the owner must refresh this file.
 
 ## Audit 6 Dec 2026 (claude-seo v2.7.1): why results are low
 - Report: seo-reports/audit-2026-12-06/ (FULL-AUDIT-REPORT.md, ACTION-PLAN.md, PDF). Health score 77/100.

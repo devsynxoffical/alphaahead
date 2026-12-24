@@ -520,7 +520,7 @@ export const BLOG_PART_2: Article[] = [
     kind: "blog",
     title: "Month-End Close Checklist for Small Businesses",
     metaTitle: "Month-End Close Checklist for Small Businesses (Free)",
-    metaDescription: "A step-by-step month-end close checklist for small businesses: categorize transactions, match receipts, reconcile accounts, review AR/AP and hand off to your CPA.",
+    metaDescription: "A step-by-step month-end close checklist for small businesses: categorize transactions, match receipts, reconcile accounts, review AR/AP, hand off to your CPA.",
     excerpt: "Use this month-end close checklist to keep your books accurate every month, speed up your CPA review and catch missing receipts or overdue invoices early.",
     primaryKeyword: "month-end close checklist",
     datePublished: "2026-12-07",
