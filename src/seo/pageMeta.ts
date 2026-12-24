@@ -51,7 +51,7 @@ export const PAGE_META: Record<string, PageMeta> = {
     breadcrumb: 'About Us',
   },
   '/virtual-assistant-cost-calculator': {
-    title: 'Virtual Assistant Cost Calculator: In-House vs VA',
+    title: 'Virtual Assistant Cost Calculator: How Much Does a VA Cost?',
     description:
       'Free calculator: compare the yearly cost of an in-house assistant (wages plus benefits) with a virtual assistant for the same hours, using BLS data.',
     type: 'page',

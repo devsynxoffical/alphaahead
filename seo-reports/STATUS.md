@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 24 Dec 2026 (on-page re-audit: 72 indexable pages clean; 1 meta description shortened). Previous: 17 Dec 2026 (C83: Step 5 low-CTR title tuning from 17 Dec GSC export: 3.61K impr, 43 clicks, 1.2% CTR, pos 23; earlier C63-C82). Every SEO run and every update to the owner must refresh this file.
+Updated: 24 Dec 2026 (C85: 5 pages tuned from GSC data; on-page re-audit: 72 indexable pages clean; 1 meta description shortened). Previous: 17 Dec 2026 (C83: Step 5 low-CTR title tuning from 17 Dec GSC export: 3.61K impr, 43 clicks, 1.2% CTR, pos 23; earlier C63-C82). Every SEO run and every update to the owner must refresh this file.
 
 ## Audit 6 Dec 2026 (claude-seo v2.7.1): why results are low
 - Report: seo-reports/audit-2026-12-06/ (FULL-AUDIT-REPORT.md, ACTION-PLAN.md, PDF). Health score 77/100.
@@ -41,7 +41,7 @@ Updated: 24 Dec 2026 (on-page re-audit: 72 indexable pages clean; 1 meta descrip
 - Reviews from clients, case studies with results, pricing, GA4
 
 ## Owner: next steps
-1. Indexing: DONE for every page published up to 24 Dec 2026 (owner confirmed). From now on, only request indexing for the new or changed URLs listed in each weekly report.
+1. Indexing: DONE for every page published up to 24 Dec 2026 (owner confirmed). Request again for the 5 pages changed on 24 Dec (C85): /virtual-assistant-for-accountants, /virtual-assistant-for-startups, /blog/virtual-assistant-interview-questions, /virtual-assistant-cost-calculator, /virtual-assistant-for-lawyers. From now on, only request indexing for the new or changed URLs listed in each weekly report.
 2. Search Console > Sitemaps: submit `sitemap.xml` again if not done yet (one time, no daily limit).
 3. GA4 (optional): Admin > Events: mark `generate_lead` as a key event; Admin > Product links: link Search Console.
 4. Every Wednesday: read the weekly report (seo-reports/weekly-YYYY-MM-DD.md or the message in chat) and request indexing for its listed URLs.

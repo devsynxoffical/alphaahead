@@ -1513,6 +1513,10 @@ export const BLOG_PART_2: Article[] = [
     ],
     faqs: [
       {
+        q: "How many hours does a solo lawyer need from a virtual assistant?",
+        a: "Many solo attorneys start with a few hours a day on intake scheduling, calendar and billing follow-up, then add hours as more admin is handed over. Our guide on [how many hours a week a virtual assistant needs](/blog/how-many-hours-virtual-assistant) shows how to estimate it, and the [virtual assistant cost calculator](/virtual-assistant-cost-calculator) compares the cost with an in-house hire.",
+      },
+      {
         q: "Can a virtual assistant work for a solo lawyer?",
         a: "Yes, for administrative work such as intake scheduling, calendar management, document formatting, billing and client updates. The lawyer supervises the assistant and keeps all legal work, advice and filings.",
       },
@@ -2035,8 +2039,8 @@ export const BLOG_PART_2: Article[] = [
   {
     slug: "virtual-assistant-interview-questions",
     kind: "blog",
-    title: "20 Interview Questions for Hiring a Virtual Assistant",
-    metaTitle: "20 Interview Questions for Hiring a Virtual Assistant",
+    title: "Virtual Assistant Interview Questions: 20 Questions to Ask",
+    metaTitle: "Virtual Assistant Interview Questions: 20 to Ask When Hiring",
     metaDescription: "20 interview questions for hiring a virtual assistant, grouped by experience, communication, tools, security and work style, with what to listen for.",
     excerpt: "Twenty interview questions to ask a virtual assistant candidate, what to listen for in the answers and a paid trial task to finish the process.",
     primaryKeyword: "virtual assistant interview questions",

@@ -125,14 +125,14 @@ export const INDUSTRY_PAGES: RichLanding[] = [
     servicePath: '/virtual-assistant',
     serviceName: 'Virtual Assistant for Startups',
     primaryKeyword: 'virtual assistant for startups',
-    metaTitle: 'Virtual Assistant for Startups and Entrepreneurs',
+    metaTitle: 'Virtual Assistant for Startups | Startup VA for Founders',
     metaDescription:
       'Virtual assistants for startups, founders and entrepreneurs: inbox and calendar, investor update prep, CRM and pipeline, recruiting and back-office tasks.',
     datePublished: '2026-11-24',
     dateModified: '2026-11-29',
     hero: {
       eyebrow: 'Support for early-stage teams',
-      title: 'Virtual Assistants for Startups and Founders',
+      title: 'Virtual Assistant for Startups and Founders',
       subtitle:
         'A startup virtual assistant takes the operational work off the founders: inbox and calendar, investor update prep, CRM upkeep, recruiting coordination and back-office tasks. You get a dedicated assistant without adding a full-time hire before you are ready.',
       bullets: [
@@ -368,6 +368,7 @@ export const INDUSTRY_PAGES: RichLanding[] = [
       paragraphs: [
         'A legal virtual assistant does administrative work only. They do not give legal advice, sign filings or practice law. Your attorneys assign and supervise the work, as professional conduct rules require for nonlawyer assistants ([ABA Model Rule 5.3](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_5_3_responsibilities_regarding_nonlawyer_assistant/)).',
         'Confidentiality is built into the setup: individual logins with limited access, two-factor authentication, confidentiality terms in our agreement and your own policies. The ABA has addressed outsourcing support services in Formal Opinion 08-451; check your state bar guidance before you start. This is not legal advice.',
+        'Running a practice on your own? Our guide lists [25 tasks a solo lawyer can delegate to a virtual assistant](/blog/virtual-assistant-for-solo-lawyers), grouped by intake, calendar, documents, billing and client updates.',
       ],
       image: '/aheadteam.jpg',
       imageAlt: 'Alpha Ahead team members at work',
@@ -438,14 +439,14 @@ export const INDUSTRY_PAGES: RichLanding[] = [
     servicePath: '/bookkeeping-virtual-assistant',
     serviceName: 'Virtual Assistant for Accountants',
     primaryKeyword: 'virtual assistant for accountants',
-    metaTitle: 'Virtual Assistant for Accountants and CPAs | Alpha Ahead',
+    metaTitle: 'Accounting Virtual Assistant for Accountants and CPAs',
     metaDescription:
       'Virtual assistants for accountants, CPAs and CPA firms: client document collection, bookkeeping data entry, scheduling and tax season support.',
     datePublished: '2026-11-24',
     dateModified: '2026-11-30',
     hero: {
       eyebrow: 'Support for accounting firms',
-      title: 'Virtual Assistants for Accountants and CPA Firms',
+      title: 'Accounting Virtual Assistant for Accountants and CPA Firms',
       subtitle:
         'A virtual assistant for an accounting firm collects client documents, enters bookkeeping data, schedules meetings, sends engagement letters and keeps tax season moving. Your accountants keep review, advice and sign-off; your assistant handles the volume work around it.',
       bullets: [
