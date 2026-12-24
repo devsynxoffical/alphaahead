@@ -220,8 +220,12 @@ const Seo: React.FC = () => {
       <meta data-seo="" property="og:description" content={meta.description} />
       <meta data-seo="" property="og:url" content={url} />
       <meta data-seo="" property="og:image" content={image} />
-      {meta.article && (
-        <meta data-seo="" property="article:modified_time" content={meta.article.dateModified || meta.article.datePublished} />
+      {(meta.article || meta.dateModified) && (
+        <meta
+          data-seo=""
+          property="article:modified_time"
+          content={meta.article ? meta.article.dateModified || meta.article.datePublished : meta.dateModified}
+        />
       )}
       <meta data-seo="" name="twitter:card" content="summary_large_image" />
       <meta data-seo="" name="twitter:title" content={meta.title} />

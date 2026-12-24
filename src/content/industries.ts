@@ -129,7 +129,7 @@ export const INDUSTRY_PAGES: RichLanding[] = [
     metaDescription:
       'Virtual assistants for startups, founders and entrepreneurs: inbox and calendar, investor update prep, CRM and pipeline, recruiting and back-office tasks.',
     datePublished: '2026-11-24',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-24',
     hero: {
       eyebrow: 'Support for early-stage teams',
       title: 'Virtual Assistant for Startups and Founders',
@@ -338,7 +338,7 @@ export const INDUSTRY_PAGES: RichLanding[] = [
     metaDescription:
       'Virtual assistants for lawyers and small law firms: intake scheduling, calendar and deadline tracking, document formatting and billing support.',
     datePublished: '2026-11-24',
-    dateModified: '2026-11-29',
+    dateModified: '2026-12-24',
     hero: {
       eyebrow: 'Admin support for law practices',
       title: 'Virtual Assistants for Lawyers and Small Law Firms',
@@ -443,7 +443,7 @@ export const INDUSTRY_PAGES: RichLanding[] = [
     metaDescription:
       'Virtual assistants for accountants, CPAs and CPA firms: client document collection, bookkeeping data entry, scheduling and tax season support.',
     datePublished: '2026-11-24',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-24',
     hero: {
       eyebrow: 'Support for accounting firms',
       title: 'Accounting Virtual Assistant for Accountants and CPA Firms',
