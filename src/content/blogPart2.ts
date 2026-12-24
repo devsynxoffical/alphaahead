@@ -524,6 +524,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "Use this month-end close checklist to keep your books accurate every month, speed up your CPA review and catch missing receipts or overdue invoices early.",
     primaryKeyword: "month-end close checklist",
     datePublished: "2026-12-07",
+    dateModified: "2026-12-24",
     image: "/blog/month-end-close-checklist-small-business.webp",
     imageAlt: "Month-end close checklist for small businesses: categorize, reconcile, review AR/AP and CPA handoff",
     readMinutes: 6,
@@ -571,6 +572,10 @@ export const BLOG_PART_2: Article[] = [
       },
     ],
     faqs: [
+      {
+        q: "What is on an accounts payable month-end close checklist?",
+        a: "Enter every vendor bill received in the month, match bills to purchase orders or receipts, check for duplicates, review the AP aging report for overdue and disputed bills, record payments made, and reconcile the AP balance to the aging report before handing off to your CPA.",
+      },
       {
         q: "How long should a small business month-end close take?",
         a: "When daily categorizing and receipt matching stay current each week, most small businesses can finish month-end close in a few days after bank statements arrive.",
@@ -755,12 +760,13 @@ export const BLOG_PART_2: Article[] = [
   {
     slug: "coaching-business-admin-virtual-assistant",
     kind: "blog",
-    title: "Coaching Business Admin: What a Virtual Assistant Handles",
-    metaTitle: "Coaching Business Admin: What a Virtual Assistant Handles",
+    title: "Coaching Virtual Assistant: What a VA Handles in a Coaching Business",
+    metaTitle: "Coaching Virtual Assistant: Admin Tasks to Hand Off",
     metaDescription: "20 admin tasks a virtual assistant can handle for coaches: discovery call booking, client onboarding, session prep, CRM updates, invoices and follow-ups.",
     excerpt: "Free up hours for coaching and client work by handing discovery call booking, onboarding, session prep, inbox triage and invoicing to a virtual assistant.",
     primaryKeyword: "coaching business admin virtual assistant",
     datePublished: "2026-12-04",
+    dateModified: "2026-12-24",
     image: "/blog/coaching-business-admin-virtual-assistant.webp",
     imageAlt: "Coaching business admin: scheduling, client onboarding, inbox and CRM, and billing admin handled by a virtual assistant",
     readMinutes: 6,
@@ -1338,6 +1344,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "Not sure when to hire a virtual assistant? Check your business against 10 clear signs, see the first task to delegate for each one, and learn when a VA is not the answer yet.",
     primaryKeyword: "signs you need a virtual assistant",
     datePublished: "2026-12-03",
+    dateModified: "2026-12-24",
     image: "/blog/signs-you-need-a-virtual-assistant.webp",
     imageAlt: "Do you need a virtual assistant? Self-check card showing inbox, lead reply and invoice signs ticked",
     readMinutes: 7,
@@ -1423,6 +1430,10 @@ export const BLOG_PART_2: Article[] = [
       {
         q: "What should a small business delegate to a virtual assistant first?",
         a: "The task that repeats every week, takes the most time and is easy to check, usually inbox triage, lead replies, calendar booking or invoicing. Start with one area, write a short checklist and review daily in the first week.",
+      },
+      {
+        q: "When should a small business hire a virtual assistant?",
+        a: "When the owner or team spends 10 or more hours a week on repeatable admin such as email, scheduling, data entry or follow-ups, and those tasks can be written down as steps. Start part-time and add hours once the routine works.",
       },
       {
         q: "When should you not hire a virtual assistant?",
@@ -1973,6 +1984,7 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "How an executive assistant and a personal assistant differ in focus, tasks and skills, with examples and a quick way to decide which one you need.",
     primaryKeyword: "executive assistant vs personal assistant",
     datePublished: "2026-11-30",
+    dateModified: "2026-12-24",
     image: "/blog/executive-assistant-vs-personal-assistant.webp",
     imageAlt: "Executive assistant and personal assistant tasks compared",
     readMinutes: 5,
@@ -2031,6 +2043,10 @@ export const BLOG_PART_2: Article[] = [
         a: "Yes, for tasks that can be done remotely. Agree which tasks belong to each side and keep business and personal accounts separate.",
       },
       {
+        q: "What is the difference between a lifestyle manager and a personal assistant?",
+        a: "A lifestyle manager focuses on someone's personal life at a high level, such as planning travel, events, memberships and household services, often like a private concierge. A personal assistant covers broader day-to-day admin, from appointments and errands to bills and bookings. Many people need a mix of both.",
+      },
+      {
         q: "Which pays more, executive assistant or personal assistant?",
         a: "It depends on the employer, location and scope of the role, so compare specific job offers or quotes rather than titles.",
       },
@@ -2040,10 +2056,10 @@ export const BLOG_PART_2: Article[] = [
   {
     slug: "virtual-assistant-interview-questions",
     kind: "blog",
-    title: "Virtual Assistant Interview Questions: 20 Questions to Ask",
-    metaTitle: "Virtual Assistant Interview Questions: 20 to Ask When Hiring",
-    metaDescription: "20 interview questions for hiring a virtual assistant, grouped by experience, communication, tools, security and work style, with what to listen for.",
-    excerpt: "Twenty interview questions to ask a virtual assistant candidate, what to listen for in the answers and a paid trial task to finish the process.",
+    title: "Virtual Assistant Interview Questions: 30 Questions to Ask",
+    metaTitle: "Virtual Assistant Interview Questions: 30 to Ask When Hiring",
+    metaDescription: "30 interview questions for hiring a virtual assistant, grouped by experience, communication, tools, security and role, with what to listen for.",
+    excerpt: "Thirty interview questions to ask a virtual assistant candidate, what to listen for in the answers and a paid trial task to finish the process.",
     primaryKeyword: "virtual assistant interview questions",
     datePublished: "2026-11-30",
     dateModified: "2026-12-24",
@@ -2051,7 +2067,7 @@ export const BLOG_PART_2: Article[] = [
     imageAlt: "Business owner interviewing a virtual assistant on a video call",
     readMinutes: 6,
     intro: [
-      "The best virtual assistant interviews test three things: whether the candidate has done similar work, how clearly they communicate, and how they handle access to your accounts and information. Use the 20 questions below, listen for specific examples rather than general claims, and finish with a short paid trial task.",
+      "The best virtual assistant interviews test three things: whether the candidate has done similar work, how clearly they communicate, and how they handle access to your accounts and information. Use the 30 questions below, listen for specific examples rather than general claims, and finish with a short paid trial task.",
     ],
     sections: [
       {
@@ -2106,6 +2122,24 @@ export const BLOG_PART_2: Article[] = [
           "18. How do you handle several urgent tasks at once?",
           "19. Tell me about a mistake you made and how you fixed it.",
           "20. What do you need from me to do your best work?",
+        ],
+      },
+      {
+        heading: "Role-specific questions (questions 21 to 30)",
+        bullets: [
+          "21. Executive support: how do you decide which emails need my attention today?",
+          "22. Executive support: how would you schedule a meeting across three time zones?",
+          "23. Bookkeeping: walk me through how you reconcile a bank account in QuickBooks Online or Xero.",
+          "24. Bookkeeping: what do you do with a transaction you cannot categorize?",
+          "25. Data entry: how do you check your own work for accuracy?",
+          "26. Data entry: how do you handle duplicate or incomplete records?",
+          "27. Appointment setting: how do you qualify a lead before booking a meeting?",
+          "28. Appointment setting: how do you reduce no-shows for booked meetings?",
+          "29. Customer emails: how do you reply to an upset customer?",
+          "30. Any role: which task from my list would you start with in week one, and why?",
+        ],
+        paragraphs: [
+          "Pick the questions that match the role you are hiring for, and ask the candidate to show rather than describe where possible, for example by sharing their screen while they explain a reconciliation.",
         ],
       },
       {
@@ -3373,11 +3407,12 @@ export const BLOG_PART_2: Article[] = [
     slug: "onboard-virtual-assistant-7-days",
     kind: "blog",
     title: "How to Onboard a Virtual Assistant in 7 Days",
-    metaTitle: "How to Onboard a Virtual Assistant in 7 Days",
+    metaTitle: "How to Onboard a Virtual Assistant: 7-Day Onboarding Process",
     metaDescription: "A day-by-day plan to onboard a virtual assistant in 7 days: task list, SOPs, secure tool access, first assignments, feedback and a simple weekly rhythm.",
     excerpt: "A practical, day-by-day plan to get a new virtual assistant productive in their first week, without losing control of your tools or your time.",
     primaryKeyword: "how to onboard a virtual assistant",
     datePublished: "2026-11-20",
+    dateModified: "2026-12-24",
     image: "/blog/onboard-virtual-assistant-7-days.webp",
     imageAlt: "7-day plan to onboard a virtual assistant, from day 1 access to a day 7 review",
     readMinutes: 7,
