@@ -23,7 +23,7 @@ Updated: 24 Dec 2026 (on-page re-audit: 72 indexable pages clean; 1 meta descrip
 - Owner works on ON-PAGE SEO ONLY (Dec 2026). Off-page sections below are parked; do not remind the owner about them.
 
 ## Automation
-- PAUSED by the owner on 30 Nov 2026: 12-hour monitor, daily post, 7 Dec and 4 Jan runs are all disabled. Nothing runs automatically until the owner asks to resume.
+- RESUMED 24 Dec 2026 (owner): weekly on-page SEO run every Wednesday 11:47 (Asia/Karachi), first run 30 Dec 2026. On-page only: Search Console check, title/meta/FAQ/internal-link fixes (max 5 per week), at most 1 post per week for a real query, report in Roman Urdu ending with Remaining and Next steps.
 
 ## Remaining (paused, was automatic)
 - Daily post: ALL actionable topics in RUNBOOK section 0f queue are published (C81). Only "Virtual assistant cost in Dubai" remains skipped until owner provides pricing.
@@ -41,16 +41,7 @@ Updated: 24 Dec 2026 (on-page re-audit: 72 indexable pages clean; 1 meta descrip
 - Reviews from clients, case studies with results, pricing, GA4
 
 ## Owner: next steps
-0. GA4 (10 Dec): open https://analytics.google.com/ > Reports > Realtime and visit the site to see yourself. Then Admin > Events: mark `generate_lead` as a key event (it appears after the first form send). Admin > Product links > Search Console links: link alphaaheadllc.com
-1. Search Console > Sitemaps: submit `sitemap.xml` again (one time, no daily limit)
-2. Bing Webmaster Tools: import from Search Console, submit the new URLs (one time)
-3. Request indexing (max 10 per day). Done 30 Nov: /business-assistant, /virtual-assistant, /virtual-assistant-cost-calculator,
-   /virtual-assistant-for-accountants, /blog/bookkeeping-virtual-assistant-vs-accountant, /blog/give-virtual-assistant-secure-access
-   (earlier: /services, /industries, /about, /blog/startup-virtual-assistant-tasks, /data-entry-virtual-assistant, /blog/b2b-cold-calling-scripts).
-   New 3 Dec: /blog/signs-you-need-a-virtual-assistant (done 3 Dec), /blog/virtual-assistant-weekly-report-template and /personal-assistant (request next).
-   Still to do (9, then the 3 updated landing pages /cold-calling, /bookkeeping-virtual-assistant, /virtual-assistant):
-   - /blog/hire-virtual-assistant-from-pakistan-safely, /blog/virtual-assistant-for-solo-lawyers, /blog/appointment-setter-kpis,
-     /blog/cold-calling-vs-cold-email, /blog/executive-assistant-vs-personal-assistant, /blog/virtual-assistant-vs-freelancer-vs-employee,
-     /blog/how-many-hours-virtual-assistant, /blog/virtual-assistant-sop-template, /blog/virtual-assistant-interview-questions
-4. Daily after that: do the "Owner action" list at the bottom of the newest report in seo-reports/
-5. Check-in around 14 Dec: compare Search Console impressions with 712 (10-30 Nov; record day 116 on 29 Nov). /about indexed 30 Nov.
+1. Indexing: DONE for every page published up to 24 Dec 2026 (owner confirmed). From now on, only request indexing for the new or changed URLs listed in each weekly report.
+2. Search Console > Sitemaps: submit `sitemap.xml` again if not done yet (one time, no daily limit).
+3. GA4 (optional): Admin > Events: mark `generate_lead` as a key event; Admin > Product links: link Search Console.
+4. Every Wednesday: read the weekly report (seo-reports/weekly-YYYY-MM-DD.md or the message in chat) and request indexing for its listed URLs.
