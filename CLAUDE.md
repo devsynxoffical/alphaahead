@@ -17,3 +17,7 @@
 ## Reporting to the owner
 - Every update must end with **Remaining** (what is still left) and **Next steps** (what the owner should do next, with exact URLs).
 - Keep `seo-reports/STATUS.md` current (Done / Remaining / Owner next steps) whenever SEO work is done.
+
+## Scope (owner, Dec 2026)
+- The owner works on **on-page SEO only** for this site: titles, descriptions, headings, content, FAQs, internal links, images/alt, schema, technical page health.
+- Do not plan, remind about or report off-page items (backlinks, directories, reviews, disavow, Google Business Profile) unless the owner asks.

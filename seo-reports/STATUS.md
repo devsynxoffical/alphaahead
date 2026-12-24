@@ -19,6 +19,9 @@ Updated: 24 Dec 2026 (on-page re-audit: 72 indexable pages clean; 1 meta descrip
 - AEO/GEO: Organization/Service/FAQ schema, llms.txt, llms-full.txt
 - Keyword research, competitor analysis, directory listing kit (seo-reports/directory-kit.md)
 
+## Scope
+- Owner works on ON-PAGE SEO ONLY (Dec 2026). Off-page sections below are parked; do not remind the owner about them.
+
 ## Automation
 - PAUSED by the owner on 30 Nov 2026: 12-hour monitor, daily post, 7 Dec and 4 Jan runs are all disabled. Nothing runs automatically until the owner asks to resume.
 
