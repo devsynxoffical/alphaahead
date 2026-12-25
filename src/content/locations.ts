@@ -101,12 +101,12 @@ export const LOCATION_PAGES: Article[] = [
     slug: "virtual-assistant-dubai",
     kind: "location",
     title: "Virtual Assistant Services Dubai: Remote Staffing for UAE SMEs and Startups",
-    metaTitle: "Virtual Assistant in Dubai and UAE: Remote Admin Support",
+    metaTitle: "Virtual Assistant Dubai & UAE: Remote Admin and PA Support",
     metaDescription: "Virtual assistant services in Dubai for UAE SMEs: admin, appointment setting, bookkeeping support and customer service on UAE hours, with a Dubai office.",
     excerpt: "Remote staffing for UAE free zone and mainland companies: admin, customer support, bookkeeping support, social media and IT help, with a Dubai office.",
     primaryKeyword: "virtual assistant services Dubai",
     datePublished: "2026-11-17",
-    dateModified: "2026-11-20",
+    dateModified: "2026-12-25",
     image: "/Services/Virtual Assistant.jpg",
     imageAlt: "Remote virtual assistant supporting a Dubai small business",
     readMinutes: 6,
@@ -137,6 +137,13 @@ export const LOCATION_PAGES: Article[] = [
           "Social media: scheduling posts, replying to comments and messages, and basic content preparation",
           "Digital marketing support: campaign reporting, listings and simple website updates",
           "IT support: user accounts, device setup questions and help-desk tickets",
+        ],
+      },
+      {
+        heading: "Remote personal assistant and front-desk cover in Dubai",
+        paragraphs: [
+          "Many Dubai founders and executives search for a personal assistant when what they need is someone to run their calendar, inbox and bookings. A remote [personal virtual assistant](/personal-assistant) handles that from a distance: scheduling meetings across time zones, booking travel and restaurants, managing renewals and reminders, and keeping personal and business admin from piling up.",
+          "A remote assistant can also act as a virtual front desk for written channels: answering website chat, email and WhatsApp inquiries on UAE hours, logging each request and passing urgent ones to the right person. What a remote assistant cannot do is work in person, such as running errands in Dubai, greeting visitors at your office or handling physical documents. For those tasks you still need someone on the ground.",
         ],
       },
       {
@@ -194,6 +201,10 @@ export const LOCATION_PAGES: Article[] = [
       ],
     },
     faqs: [
+      {
+        q: "Can a remote virtual assistant work as my personal assistant in Dubai?",
+        a: "Yes, for anything done online: calendar and inbox management, travel and restaurant bookings, reminders, renewals and WhatsApp follow-up on UAE hours. Tasks that need someone physically in Dubai, such as errands or greeting visitors, still need a local person.",
+      },
       {
         q: "Do I need to sponsor a visa for a remote virtual assistant?",
         a: "Not for staff who work remotely through Alpha Ahead, because they are not employed in the UAE by your company. Check with your own advisor if you plan to bring anyone into the country.",

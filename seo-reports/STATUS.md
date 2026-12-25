@@ -1,6 +1,6 @@
 # SEO status: what is done, what is remaining, what to do next
 
-Updated: 24 Dec 2026 (C85+C87: 11 pages tuned from GSC data, C86 sitemap lastmod; on-page re-audit: 72 indexable pages clean; 1 meta description shortened). Previous: 17 Dec 2026 (C83: Step 5 low-CTR title tuning from 17 Dec GSC export: 3.61K impr, 43 clicks, 1.2% CTR, pos 23; earlier C63-C82). Every SEO run and every update to the owner must refresh this file.
+Updated: 25 Dec 2026 (C88: dropped pages fixed (cold calling laws guide, cost/startup/Dubai posts separated from their landing pages, Dubai page PA section) + 6 near-page-1 posts improved). Previous: 24 Dec 2026 (C85+C87: 11 pages tuned from GSC data, C86 sitemap lastmod; on-page re-audit: 72 indexable pages clean; 1 meta description shortened). Previous: 17 Dec 2026 (C83: Step 5 low-CTR title tuning from 17 Dec GSC export: 3.61K impr, 43 clicks, 1.2% CTR, pos 23; earlier C63-C82). Every SEO run and every update to the owner must refresh this file.
 
 ## Audit 6 Dec 2026 (claude-seo v2.7.1): why results are low
 - Report: seo-reports/audit-2026-12-06/ (FULL-AUDIT-REPORT.md, ACTION-PLAN.md, PDF). Health score 77/100.
@@ -11,6 +11,7 @@ Updated: 24 Dec 2026 (C85+C87: 11 pages tuned from GSC data, C86 sitemap lastmod
 - GSC 6 Nov-3 Dec: 1,371 impressions, 24 clicks, daily impressions 4 -> 182.
 
 ## Done
+- 25 Dec (C88): pages that dropped in Search Console fixed. Cause: blog posts competing with our own service pages for the same searches; each now targets its own search intent. /blog/is-cold-calling-illegal expanded (state laws, penalties, door-to-door). 6 more posts tuned for queries at positions 6-55
 - 10 Dec: GA4 installed sitewide (G-H86JC7223X, property 568991177, C82). Lead, call, email and WhatsApp clicks are now sent as GA4 events
 - Technical SEO: speed, images, mobile, redirects, sitemap, schema, live deploy checks
 - Landing pages 30 Nov: /cold-calling rewritten as B2B with compliance box; /virtual-assistant small-business section; bookkeeping VA vs CPA + security sections
@@ -41,6 +42,7 @@ Updated: 24 Dec 2026 (C85+C87: 11 pages tuned from GSC data, C86 sitemap lastmod
 - Reviews from clients, case studies with results, pricing, GA4
 
 ## Owner: next steps
+0. (25 Dec, C88) Request indexing in Search Console URL Inspection for these 10 URLs (max 10/day): /blog/is-cold-calling-illegal, /blog/virtual-assistant-cost, /virtual-assistant-dubai, /blog/startup-virtual-assistant-tasks, /blog/hiring-virtual-assistant-dubai, /blog/lead-list-building-sources-quality-checks, /blog/startup-investor-update-template-va, /blog/insurance-agency-renewal-checklist, /blog/us-and-pakistan-time-zone-overlap, /blog/give-virtual-assistant-secure-access
 1. Indexing: DONE for every page published up to 24 Dec 2026 (owner confirmed). Request again for the 5 pages changed on 24 Dec (C85): /virtual-assistant-for-accountants, /virtual-assistant-for-startups, /blog/virtual-assistant-interview-questions, /virtual-assistant-cost-calculator, /virtual-assistant-for-lawyers; and the 6 posts changed in C87: /blog/coaching-business-admin-virtual-assistant, /blog/month-end-close-checklist-small-business, /blog/onboard-virtual-assistant-7-days, /blog/signs-you-need-a-virtual-assistant, /blog/executive-assistant-vs-personal-assistant (interview post already listed). URL Inspection 24 Dec: all 10 are indexed, fetched SUCCESSFULLY by Googlebot (no bot challenge), and most were recrawled within the last 24 h; manual requests are optional. From now on, only request indexing for the new or changed URLs listed in each weekly report.
 2. Search Console > Sitemaps: submit `sitemap.xml` again if not done yet (one time, no daily limit).
 3. GA4 (optional): Admin > Events: mark `generate_lead` as a key event; Admin > Product links: link Search Console.
