@@ -78,3 +78,10 @@
 @media (prefers-reduced-motion: reduce) {
   .home-hero__title, .home-hero__sub, .home-hero__ctas { animation: none; }
 }
+
+/* ---------- In short answer box (AEO) ---------- */
+.home-answer { padding: clamp(1.25rem, 3vw, 2rem) 0 0; background: #fff; }
+.home-answer__box { border-left: 4px solid var(--aa-orange); background: #fff7f2; border-radius: 10px; padding: 1rem 1.25rem; max-width: 980px; margin: 0 auto; }
+.home-answer__box p { margin: 0; line-height: 1.7; color: #2a3140; font-size: 1.05rem; }
+.home-answer__box a { color: var(--aa-orange); font-weight: 700; }
+.home-answer__label { font-size: .75rem !important; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--aa-orange) !important; margin: 0 0 .4rem !important; }

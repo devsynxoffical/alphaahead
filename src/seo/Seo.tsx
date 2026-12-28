@@ -111,6 +111,16 @@ function buildGraph(meta: ResolvedMeta): object[] {
 
   if (meta.type === 'home') {
     graph.push(organization(), website());
+    graph.push({
+      '@type': 'WebPage',
+      '@id': `${url}#webpage`,
+      url,
+      name: meta.title,
+      description: meta.description,
+      about: { '@id': ORG_ID },
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', '#quick-answer'] },
+    });
   }
   if (meta.type === 'about') {
     graph.push(organization());

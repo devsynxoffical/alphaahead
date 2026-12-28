@@ -78,6 +78,22 @@ const HomePage: React.FC = () => {
         </div>
       </section>
 
+      {/* IN SHORT (AEO/GEO): answer-first summary for search and AI answers (#quick-answer is the speakable target) */}
+      <section className="home-answer" aria-label="In short">
+        <div className="aa-container">
+          <div className="home-answer__box" id="quick-answer">
+            <p className="home-answer__label">In short</p>
+            <p>
+              Alpha Ahead is a US-registered virtual assistant agency that places dedicated, managed assistants with founders,
+              executives and small teams in the US and UAE. Services include <Link to="/business-assistant">executive virtual assistants</Link>,{' '}
+              <Link to="/virtual-assistant">virtual assistants for small businesses</Link>, <Link to="/bookkeeping-virtual-assistant">bookkeeping</Link>{' '}
+              and <Link to="/data-entry-virtual-assistant">data entry</Link> assistants, <Link to="/appointment-setting">appointment setting</Link>{' '}
+              and <Link to="/cold-calling">B2B cold calling</Link>, all on your US (EST/PST) or UAE business hours.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* RESULTS */}
       <section className="home-results">
         <div className="aa-container">
