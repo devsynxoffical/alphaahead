@@ -2042,8 +2042,8 @@ export const BLOG_PART_2: Article[] = [
     slug: "executive-assistant-vs-personal-assistant",
     kind: "blog",
     title: "Executive Assistant vs Personal Assistant: What Is the Difference?",
-    metaTitle: "Executive Assistant vs Personal Assistant: The Difference",
-    metaDescription: "An executive assistant supports a leader's work; a personal assistant supports their personal life. Compare tasks, skills and when you need each.",
+    metaTitle: "Difference Between an Executive and Personal Assistant",
+    metaDescription: "The difference: an executive assistant runs a leader's business work, a personal assistant runs their personal life. See tasks, skills and which you need.",
     excerpt: "How an executive assistant and a personal assistant differ in focus, tasks and skills, with examples and a quick way to decide which one you need.",
     primaryKeyword: "executive assistant vs personal assistant",
     datePublished: "2026-11-30",
@@ -2100,6 +2100,10 @@ export const BLOG_PART_2: Article[] = [
       {
         q: "Is an executive assistant the same as a personal assistant?",
         a: "No. An executive assistant supports a leader's business work; a personal assistant supports their personal life. The roles overlap in scheduling and travel, and one person can do both with a clear split.",
+      },
+      {
+        q: "What is an executive personal assistant?",
+        a: "An executive personal assistant combines both roles for one leader: business support such as inbox, calendar, meetings and travel, plus personal tasks such as appointments, bookings and household admin. It suits founders and executives whose work and personal schedules overlap.",
       },
       {
         q: "Can a virtual assistant be both an executive and personal assistant?",
