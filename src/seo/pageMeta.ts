@@ -130,6 +130,7 @@ export const PAGE_META: Record<string, PageMeta> = {
     breadcrumb: 'Virtual Assistant Services',
     serviceName: 'Virtual Assistant Services',
     serviceType: 'Virtual assistant',
+    dateModified: '2026-12-28',
   },
   '/cold-calling': {
     title: 'B2B Cold Calling Services With Trained US-Hours Callers',
@@ -139,6 +140,7 @@ export const PAGE_META: Record<string, PageMeta> = {
     breadcrumb: 'Cold Calling Services',
     serviceName: 'Cold Calling Services',
     serviceType: 'Telemarketing and appointment setting',
+    dateModified: '2026-12-28',
   },
   '/personal-assistant': {
     title: 'Personal Virtual Assistant Services | Alpha Ahead',
@@ -148,6 +150,7 @@ export const PAGE_META: Record<string, PageMeta> = {
     breadcrumb: 'Personal Assistant Services',
     serviceName: 'Personal Assistant Services',
     serviceType: 'Personal assistant',
+    dateModified: '2026-12-28',
   },
   '/lead-generation': {
     title: 'Lead Generation Services | B2B Outsourced Lead Gen',
@@ -157,5 +160,6 @@ export const PAGE_META: Record<string, PageMeta> = {
     breadcrumb: 'Lead Generation Services',
     serviceName: 'Lead Generation Services',
     serviceType: 'Lead generation',
+    dateModified: '2026-12-28',
   },
 };

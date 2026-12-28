@@ -11,3 +11,8 @@
 .svc-sum__cols li { display: flex; gap: .55rem; align-items: flex-start; color: var(--aa-ink); line-height: 1.5; font-size: .97rem; }
 .svc-sum__cols svg { color: #16a34a; margin-top: .25rem; flex-shrink: 0; }
 @media (max-width: 860px) { .svc-sum__card { grid-template-columns: 1fr; } }
+
+/* AEO answer box (target of the speakable #quick-answer selector) */
+.svc-sum__answer { border-left: 4px solid var(--aa-orange, #DC520E); background: #fff7f2; border-radius: 10px; padding: 1rem 1.2rem; margin: 0 0 1.25rem; }
+.svc-sum__answer .svc-sum__def { margin: 0; }
+.svc-sum__label { font-size: .75rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--aa-orange, #DC520E); margin: 0 0 .4rem; }

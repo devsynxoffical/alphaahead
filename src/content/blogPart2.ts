@@ -1959,8 +1959,22 @@ export const BLOG_PART_2: Article[] = [
     excerpt: "A practical comparison of B2B cold calling and cold email on reach, speed, cost, scale and compliance, and a simple way to combine both.",
     primaryKeyword: "cold calling vs cold email",
     datePublished: "2026-11-30",
+    dateModified: "2026-12-28",
     image: "/blog/cold-calling-vs-cold-email.webp",
     imageAlt: "Sales rep using phone and email for B2B outreach",
+    table: {
+      caption: "Cold calling vs cold email for B2B",
+      columns: ["", "Cold calling", "Cold email"],
+      rows: [
+        ["Speed of answer", "Minutes, during the call", "Hours to days"],
+        ["Scale per person", "Limited by call time", "High"],
+        ["Personal touch", "Hear objections and adjust live", "Depends on the copy"],
+        ["Cost per touch", "Higher: trained callers and time", "Lower per contact"],
+        ["Data you need", "Accurate phone numbers", "Verified email addresses"],
+        ["Best for", "Complex or high-value offers", "Wide reach and nurturing"],
+        ["US rules", "Calling hours, Do Not Call, autodialer consent", "CAN-SPAM: honest headers, address, opt-out"],
+      ],
+    },
     readMinutes: 6,
     intro: [
       "Cold calling gets faster answers and real conversations, but each call takes a person's time. Cold email scales cheaply and lets prospects reply when it suits them, but it is easy to ignore. For most B2B teams the best results come from combining them: email to introduce, a call to start the conversation, and email again to follow up.",
@@ -1968,14 +1982,15 @@ export const BLOG_PART_2: Article[] = [
     ],
     sections: [
       {
-        heading: "Side-by-side comparison",
-        bullets: [
-          "Speed: a call gives an answer in minutes; email replies can take days",
-          "Scale: one person can send far more emails than they can make calls",
-          "Personal touch: a call lets you hear objections and adjust; email relies on the copy",
-          "Cost per touch: email is cheaper per contact; calling needs trained people and time",
-          "Data needs: calling needs accurate phone numbers; email needs verified addresses",
-          "Best for: calls for complex or high-value offers; email for wide reach and nurturing",
+        heading: "What is the difference between cold calling and cold email?",
+        paragraphs: [
+          "Cold calling is a live phone conversation with a prospect who did not expect your call; cold email is a written message they can read and answer when it suits them. Calling trades scale for speed and depth; email trades depth for reach.",
+        ],
+      },
+      {
+        heading: "Cold calling vs cold email: side-by-side comparison",
+        paragraphs: [
+          "The table compares the two channels on the points that usually decide which one to use first.",
         ],
       },
       {

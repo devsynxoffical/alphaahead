@@ -27,7 +27,10 @@ const ServiceSummary: React.FC = () => {
           <div className="svc-sum__lead">
             <p className="aa-eyebrow">At a glance</p>
             <h2 id="svc-sum-title" className="svc-sum__title">{QUESTIONS[path] || service.name}</h2>
-            <p className="svc-sum__def">{summary.definition}</p>
+            <div className="svc-sum__answer" id="quick-answer">
+              <p className="svc-sum__label">In short</p>
+              <p className="svc-sum__def">{summary.definition}</p>
+            </div>
             <div className="svc-sum__meta">
               <p><FaClock aria-hidden="true" /> {summary.hours}</p>
               <p><FaRocket aria-hidden="true" /> {summary.howToStart}</p>

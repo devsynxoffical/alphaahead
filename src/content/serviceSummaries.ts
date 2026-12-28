@@ -13,7 +13,7 @@ export interface ServiceSummary {
 export const SERVICE_SUMMARIES: Record<string, ServiceSummary> = {
   "/virtual-assistant": {
     definition:
-      "A dedicated virtual assistant is a remote professional who handles your recurring administrative work, such as email, scheduling, data entry, research and customer queries, as part of your team. Alpha Ahead matches you with a managed virtual assistant who learns your processes and supports you during your US or UAE business hours.",
+      "A virtual assistant for a small business is a remote professional who handles recurring admin work, such as email, scheduling, data entry, research and customer queries, so the owner and team can focus on sales and clients. Alpha Ahead matches you with a dedicated, managed virtual assistant who learns your processes and works your US or UAE business hours.",
     bestFor: [
       "Entrepreneurs and startups",
       "Small and medium businesses",
@@ -35,7 +35,7 @@ export const SERVICE_SUMMARIES: Record<string, ServiceSummary> = {
   },
   "/cold-calling": {
     definition:
-      "Cold calling services are outsourced phone prospecting, where trained callers contact business prospects to find interest and book appointments. Alpha Ahead provides callers for B2B and service-business outreach who work from scripts tailored to your brand, qualify leads against your criteria and log results in your CRM.",
+      "B2B cold calling services are outsourced phone prospecting, where trained callers contact business prospects to find interest and book appointments. Alpha Ahead provides callers for B2B and service-business outreach who work from scripts tailored to your brand, qualify leads against your criteria and log results in your CRM.",
     bestFor: [
       "B2B sales teams",
       "Agencies and consultancies",
@@ -101,7 +101,7 @@ export const SERVICE_SUMMARIES: Record<string, ServiceSummary> = {
   },
   "/lead-generation": {
     definition:
-      "Outsourced lead generation is hiring an external team to find, contact and qualify potential customers for your sales pipeline. Alpha Ahead runs real estate and B2B lead generation through targeted list building, cold calling, email and social outreach, then sets appointments or passes warm leads to your team with ongoing reporting.",
+      "Outsourced lead generation means hiring an external team to find, contact and qualify potential customers for your sales pipeline. Alpha Ahead runs B2B lead generation through targeted list building, cold calling, email and social outreach, then books appointments or passes warm leads to your team, with ongoing reporting.",
     bestFor: [
       "Real estate agents and investors",
       "B2B sales teams",
