@@ -338,7 +338,7 @@ export const INDUSTRY_PAGES: RichLanding[] = [
     metaDescription:
       'Virtual assistants for lawyers and small law firms: intake scheduling, calendar and deadline tracking, document formatting and billing support.',
     datePublished: '2026-11-24',
-    dateModified: '2026-12-24',
+    dateModified: '2026-12-30',
     hero: {
       eyebrow: 'Admin support for law practices',
       title: 'Virtual Assistants for Lawyers and Small Law Firms',
@@ -418,6 +418,7 @@ export const INDUSTRY_PAGES: RichLanding[] = [
       { q: 'Can a virtual assistant give legal advice or draft legal documents on their own?', a: 'No. A VA is a nonlawyer and does not practice law. They can prepare template-based drafts and formatting under attorney instruction, and your attorneys review and are responsible for all legal work.' },
       { q: 'How is client confidentiality protected?', a: 'Individual logins with limited permissions, two-factor authentication, confidentiality terms in our agreement and your firm policies. Check your state bar guidance on outsourcing before you start.' },
       { q: 'Can the assistant work in our practice management software?', a: 'Yes. Your assistant works in the practice management, document and billing tools you already use, with their own login.' },
+      { q: 'Are there templates for hiring a virtual assistant at a small law firm?', a: 'Yes. Use our [30 virtual assistant interview questions](/blog/virtual-assistant-interview-questions) to screen candidates, then document each task with our free [virtual assistant SOP template](/blog/virtual-assistant-sop-template) before the assistant starts. Our list of [25 tasks a solo lawyer can delegate](/blog/virtual-assistant-for-solo-lawyers) helps you choose the first tasks.' },
       { q: 'How much does a legal virtual assistant cost?', a: 'It depends on hours and tasks. [Contact us](/contact) or use the form on this page for a quote, and see our [virtual assistant cost guide](/blog/virtual-assistant-cost).' },
     ],
     related: [
